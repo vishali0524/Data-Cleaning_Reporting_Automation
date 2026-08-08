@@ -1,0 +1,1651 @@
+OrderID,OrderDate,CustomerID,CustomerName,ProductCategory,Product,Region,Quantity,UnitPrice,Discount,Sales,CustomerType,PaymentMethod
+ORD-10000,2023-08-17,CUST-1025,Customer_1759,Office Supplies,Pens, South,5,1107.34,20.3,4412.75,New,Bank Transfer
+ORD-10001,2023-03-07,CUST-1030,Customer_1095,furniture ,Chair,north,18,306.27,19.5,4437.85,Returning,Debit Card
+ORD-10002,2025-07-08,CUST-1603,Customer_1284,Electronics,Smartphone,West,11,424.03,6.46,4363.01,Returning,credit card
+ORD-10003,2023-07-09,CUST-1389,Customer_1099,Office Supplies,Stapler,East ,2,1097.3,16.09,1841.49,Returning,credit card
+ORD-10004,Not a date,CUST-1849,Customer_1643,Office Supplies,Pens,north,2,995.28,23.19,1528.95,New,Debit Card
+ORD-10005,2023-07-26,CUST-1389,Customer_1284,Clothing,Jacket, South,12,539.35,20.11,5170.64,New,Debit Card
+ORD-10006,2025-12-29,CUST-1746,Customer_1250,furniture ,Table,West,9,1484.39,19.2,10794.48,New,paypal
+ORD-10007,2023-04-25,CUST-1234,Customer_1841,Electronics,Tablet,West,9,108.62,27.39,709.82,Returning,Debit Card
+ORD-10008,2025-10-19,CUST-1405,Customer_1905,Clothing,Jeans,East ,5,377.47,16.84,1569.52,Returning,Bank Transfer
+ORD-10009,2025-03-28,CUST-1370,Customer_1224,furniture ,Table,north,2,1293.04,4.59,2467.38,New,Bank Transfer
+ORD-10010,2023-05-11,CUST-1394,Customer_1390,Clothing,Jacket,,4,1025.75,16.11,3442.01,Returning,paypal
+ORD-10011,2023-08-17,CUST-1300,Customer_1445,furniture ,Table,north,9,1458.11,22.86,10123.07,New,paypal
+ORD-10012,2025-11-05,CUST-1623,Customer_1203,furniture ,Sofa, South,18,1430.71,27.67,18626.99,New,
+ORD-10013,2025-09-27,CUST-1019,Customer_1114,Office Supplies,Stapler, South,2,368.9,17.02,612.23,New,credit card
+ORD-10014,2025-09-22,CUST-1835,Customer_1070,furniture ,Chair,West,18,256.04,15.83,3879.16,Returning,Debit Card
+ORD-10015,2024-02-16,CUST-1730,Customer_1319,Clothing,Jacket,West,17,682.71,7.44,10742.58,New,paypal
+ORD-10016,2024/15/30,CUST-1602,Customer_1567,furniture ,Chair,north,3,1064.68,1.77,3137.51,New,credit card
+ORD-10017,2024-11-07,CUST-1072,Customer_1526,furniture ,Sofa,West,7,813.46,21.7,4458.57,,Debit Card
+ORD-10018,2025-08-26,CUST-1826,Customer_1416,furniture ,Desk,north,14,537.9,12.33,6602.08,New,credit card
+ORD-10019,2023-05-05,CUST-1412,Customer_1745,Office Supplies,Paper, South,7,293.41,13.46,1777.42,Returning,Debit Card
+ORD-10020,2024-07-24,CUST-1473,Customer_1255,Electronics,Monitor,north,2,981.7,16.22,1644.94,New,credit card
+ORD-10021,2024-04-29,CUST-1170,Customer_1416,Clothing,Sweater, South,13,1354.64,4.94,16740.37,New,Bank Transfer
+ORD-10022,2024-06-27,CUST-1948,Customer_1802,Clothing,Jacket,West,18,996.19,14.6,15313.43,New,paypal
+ORD-10023,2024-03-21,CUST-1991,Customer_1059,Electronics,Tablet,north,2,880.42,15.09,1495.13,,credit card
+ORD-10024,2025-11-06,CUST-1082,Customer_1871,furniture ,Desk,north,8,611.63,28.25,3510.76,New,credit card
+ORD-10025,2023-06-17,CUST-1429,Customer_1673,Office Supplies,Stapler, South,11,365.64,11.87,3544.62,Returning,Bank Transfer
+ORD-10026,2024-10-09,CUST-1951,Customer_1769,Electronics,Laptop,West,20,1497.7,29.88,21003.74,New,Debit Card
+ORD-10027,2025-11-02,CUST-1271,Customer_1135,Office Supplies,Paper, South,12,434.63,13.15,4529.71,Returning,credit card
+ORD-10028,2024-09-05,CUST-1954,Customer_1679,Electronics,Smartphone,East ,4,1335.67,22.27,4152.87,New,paypal
+ORD-10029,2024-07-31,CUST-1619,Customer_1215,Office Supplies,Pens,,17,737.91,27.16,9137.39,New,credit card
+ORD-10030,2025-05-17,CUST-1849,Customer_1283,Electronics,Laptop,East ,5,959.3,7.86,4419.5,Returning,Bank Transfer
+ORD-10031,Not a date,CUST-1114,Customer_1077,furniture ,Desk,East ,19,$833.26,12.89,13791.2,New,paypal
+ORD-10032,2025-01-16,CUST-1920,Customer_1955,Electronics,Tablet, South,8,1003.73,10.61,7177.87,Returning,Debit Card
+ORD-10033,2024-04-29,CUST-1885,Customer_1166,furniture ,Table,north,6,1107.48,9.97,5982.39,Returning,Debit Card
+ORD-10034,2024-06-30,CUST-1163,Customer_1806,Electronics,Monitor,north,16,341.43,24.5,4124.47,Returning,paypal
+ORD-10035,2024-09-17,CUST-1840,Customer_1814,furniture ,Chair,north,7,603.71,8.36,3872.68,New,paypal
+ORD-10036,2024-12-20,CUST-1656,Customer_1521,Clothing,Jacket,north,4,1316.79,-10.0,4854.21,Returning,credit card
+ORD-99999,2023-08-11,CUST-1610,Customer_1444,Office Supplies,Stapler,West,20,1476.51,3.47,28505.5,New,paypal
+ORD-10038,2023-04-01,CUST-1725,Customer_1446,Electronics,Smartphone,East ,14,114.26,150.0,1280.83,Returning,
+ORD-10039,2023-09-13,CUST-1737,Customer_1921,Office Supplies,Stapler,West,11,609.58,8.87,6110.61,New,Debit Card
+ORD-10040,2025-05-11,CUST-1680,Customer_1962,Clothing,Jeans,East ,13,826.43,0.01,10742.52,Returning,Debit Card
+ORD-10041,2025-05-30,CUST-1804,Customer_1593,Office Supplies,Binders,West,15,1016.68,15.34,12910.82,New,credit card
+ORD-10042,2024-08-04,CUST-1527,Customer_1679,Office Supplies,Paper,,10,344.71,5.97,3241.31,New,credit card
+ORD-10043,2024-05-16,CUST-1486,Customer_1625,Electronics,Monitor,West,19,299.71,20.89,4504.91,Returning,
+ORD-10044,2024-05-14,CUST-1151,Customer_1671,Electronics,Laptop,West,8,272.07,28.74,1551.02,Returning,credit card
+ORD-10045,2024-05-25,CUST-1939,Customer_1868,Electronics,Monitor, South,15,1004.69,29.64,10603.5,Returning,Bank Transfer
+ORD-10046,2025-10-30,CUST-1436,Customer_1850,Clothing,Jeans,West,15,396.2,7.42,5502.03,Returning,Bank Transfer
+ORD-10047,2024-05-04,CUST-1281,Customer_1450,Electronics,Tablet, South,9,510.41,26.79,3363.04,New,Debit Card
+ORD-10048,2023-11-05,CUST-1236,Customer_1392,furniture ,Chair,north,14,617.32,16.28,7235.48,Returning,credit card
+ORD-10049,2024-02-28,CUST-1852,Customer_1430,Clothing,T-Shirt,West,16,18.79,10.55,268.92,Returning,Bank Transfer
+ORD-10050,2024-03-27,CUST-1499,Customer_1224,Office Supplies,Binders,West,1,589.4,,471.11,Returning,Debit Card
+ORD-10051,2025-08-15,CUST-1941,Customer_1130,Electronics,Monitor,north,3,967.7,4.07,2784.94,Returning,Debit Card
+ORD-10052,2023-04-13,CUST-1266,Customer_1388,Office Supplies,Pens,West,11,512.88,26.39,4152.84,Returning,Bank Transfer
+ORD-10053,2024-05-31,CUST-1854,Customer_1083,Clothing,T-Shirt,north,12,344.09,2.06,4044.02,New,credit card
+ORD-10054,2024-05-21,CUST-1204,Customer_1859,Electronics,Smartphone, South,5,715.61,3.43,3455.32,New,Bank Transfer
+ORD-10055,2024-06-08,CUST-1785,Customer_1377,furniture ,Desk, South,10,171.07,0.77,1697.53,Returning,Bank Transfer
+ORD-10056,2025-03-23,CUST-1964,Customer_1732,furniture ,Desk, South,4,1048.82,9.05%,3815.61,New,credit card
+ORD-10057,2024-12-12,CUST-1545,Customer_1438,Office Supplies,Paper,East ,1,$1275.87,24.67,961.11,New,Bank Transfer
+ORD-10058,2025-01-11,CUST-1650,Customer_1912,Clothing,Jeans,,6,1103.36,28.96,4702.96,Returning,Bank Transfer
+ORD-10059,2025-08-10,CUST-1446,Customer_1845,Office Supplies,Stapler, South,3,425.6,13.52,1104.18,Returning,Bank Transfer
+ORD-10060,2024-11-19,CUST-1029,Customer_1506,Office Supplies,Pens,West,7,538.69,7.75,3478.59,Returning,paypal
+ORD-10061,2023-01-21,CUST-1529,Customer_1970,furniture ,Desk, South,14,737.98,22.74,7982.29,Returning,Bank Transfer
+ORD-10062,2025-07-06,CUST-1811,Customer_1017,Electronics,Tablet, South,13,1040.76,9.19,12286.48,Returning,Bank Transfer
+ORD-10063,2025-12-23,CUST-1352,Customer_1435,Office Supplies,Stapler,West,9,466.87,6.92,3911.06,,paypal
+ORD-10064,2023-09-02,CUST-1760,Customer_1548,furniture ,Chair, South,16,421.98,-10.0,5557.31,Returning,credit card
+ORD-10065,2024-02-02,CUST-1303,Customer_1232,Office Supplies,Pens,East ,1,1064.95,3.8,1024.48,New,credit card
+ORD-10066,2024-08-21,CUST-1714,Customer_1966,furniture ,Table,north,1,865.36,14.08,743.52,Returning,paypal
+ORD-10067,2024-01-13,CUST-1988,Customer_1052,Office Supplies,Binders,north,3,607.05,2.22,1780.72,New,Debit Card
+ORD-10068,2023-11-02,CUST-1830,Customer_1576,Office Supplies,Paper, South,4,841.53,12.49,2945.69,New,Bank Transfer
+ORD-10069,2025-07-11,CUST-1930,Customer_1453,Office Supplies,Binders,East ,19,935.33,18.29,14520.9,New,Debit Card
+ORD-10070,Not a date,CUST-1270,Customer_1676,Electronics,Smartphone, South,6,$832.47,4.7,4760.06,Returning,Bank Transfer
+ORD-10071,2025-08-20,CUST-1298,Customer_1033,furniture ,Sofa,East ,15,116.06,7.0,1619.04,,Debit Card
+ORD-10072,2025-05-20,CUST-1117,Customer_1557,furniture ,Chair,,5,116.4,4.98,553.02,Returning,paypal
+ORD-10073,2025-06-18,CUST-1127,Customer_1479,Office Supplies,Binders,East ,17,814.57,13.13,12029.49,New,Bank Transfer
+ORD-10074,2024-10-22,CUST-1618,Customer_1256,Electronics,Laptop, South,19,884.81,0.62,16707.16,Returning,credit card
+ORD-10075,2023-12-25,CUST-1481,Customer_1531,Clothing,Jacket, South,19,659.47,24.43,9468.87,New,Bank Transfer
+ORD-10076,2024-12-13,CUST-1418,Customer_1341,Office Supplies,Paper, South,11,623.35,14.86,5837.92,Returning,credit card
+ORD-10077,2025-07-20,CUST-1090,Customer_1322,Office Supplies,Stapler,north,13,1298.72,24.75,12704.73,New,Bank Transfer
+ORD-10078,2025-04-26,CUST-1055,Customer_1192,Office Supplies,Binders,West,2,313.3,16.48,523.34,Returning,Bank Transfer
+ORD-10079,2025-09-19,CUST-1124,Customer_1029,furniture ,Chair,East ,18,30.37,12.24,479.75,New,credit card
+ORD-10080,2025-08-03,CUST-1969,Customer_1120,furniture ,Table,East ,17,1061.06,12.46,15790.48,Returning,Bank Transfer
+ORD-10081,2024-05-14,CUST-1467,Customer_1564,furniture ,Table, South,20,-100.0,26.38,11297.43,New,paypal
+ORD-10082,2025-04-29,CUST-1348,Customer_1956,Office Supplies,Paper,East ,10,1257.84,17.4,10389.76,Returning,Debit Card
+ORD-10083,2024/15/30,CUST-1551,Customer_1495,Office Supplies,Stapler,West,15,1399.95,26.09,15520.55,New,Bank Transfer
+ORD-10084,2024-04-23,CUST-1876,Customer_1794,Clothing,T-Shirt,East ,16,1060.79,24.34,12841.5,Returning,Debit Card
+ORD-10085,2025-10-11,CUST-1987,Customer_1037,furniture ,Sofa,north,15,158.57,27.31,1728.97,New,Debit Card
+ORD-10086,2025-04-19,CUST-1891,Customer_1670,furniture ,Desk,West,9,514.46,20.78,3668.0,New,paypal
+ORD-10087,2025-12-28,CUST-1389,Customer_1977,Office Supplies,Binders,north,20,$111.95,18.93,1815.16,Returning,Debit Card
+ORD-10088,2023-07-05,CUST-1444,Customer_1100,Electronics,Monitor, South,10,1356.1,1.38,13373.86,New,
+ORD-10089,2025-01-04,CUST-1383,Customer_1441,furniture ,Chair,West,19,1025.88,5.4,18439.17,New,credit card
+ORD-10090,2025-02-22,CUST-1634,Customer_1699,furniture ,Table, South,8,697.11,7.62,5151.92,Returning,credit card
+ORD-10091,2025-08-10,CUST-1922,Customer_1294,furniture ,Desk,West,12,1481.6,8.97,16184.41,Returning,paypal
+ORD-10092,2025-07-24,CUST-1865,Customer_1309,furniture ,Table,West,4,363.44,17.16,1204.29,Returning,paypal
+ORD-10093,2023-02-14,CUST-1849,Customer_1674,Clothing,Jacket,north,19,1298.95,23.35%,18917.26,New,Bank Transfer
+ORD-10094,2024-08-09,CUST-1794,Customer_1818,furniture ,Sofa, South,7,935.13,20.33,5215.13,New,credit card
+ORD-10095,2023-03-22,CUST-1316,Customer_1807,Clothing,T-Shirt,East ,5,144.3,8.85,657.65,Returning,Debit Card
+ORD-10096,2024-02-16,CUST-1135,Customer_1805,Office Supplies,Stapler, South,9,1371.93,,8849.36,Returning,paypal
+ORD-10097,2023-08-24,CUST-1479,Customer_1986,Electronics,Smartphone, South,13,1451.23,24.14,14311.74,Returning,credit card
+ORD-10098,2025-03-19,CUST-1014,Customer_1270,Electronics,Monitor,,9,880.99,24.67,5972.85,Returning,credit card
+ORD-10099,2024-04-23,CUST-1482,Customer_1025,Office Supplies,Pens,north,15,1364.99,9.07,18617.78,Returning,credit card
+ORD-10100,2023-10-14,CUST-1046,Customer_1968,Electronics,Tablet,,4,154.82,26.62,454.43,New,
+ORD-10101,2025-07-18,CUST-1379,Customer_1686,Clothing,Jeans,West,4,1252.2,18.47,4083.67,Returning,credit card
+ORD-10102,2025-01-28,CUST-1222,Customer_1454,Clothing,Jeans,East ,4,1471.58,11.02,5237.65,Returning,credit card
+ORD-10103,2024/15/30,CUST-1282,Customer_1194,Electronics,Monitor,north,7,966.14,17.91,5551.73,New,credit card
+ORD-10104,2024-11-14,CUST-1249,Customer_1128,furniture ,Desk, South,19,331.77,26.09,4659.01,Returning,Debit Card
+ORD-10105,2023-01-06,CUST-1283,Customer_1879,furniture ,Chair,East ,6,173.79,25.99,771.73,New,credit card
+ORD-10106,2025-01-03,CUST-1808,Customer_1807,furniture ,Sofa,north,6,405.4,3.8,2339.97,Returning,credit card
+ORD-10107,2023-05-11,CUST-1487,Customer_1459,Office Supplies,Paper,West,17,340.11,18.45,4715.11,Returning,Bank Transfer
+ORD-10108,2023-03-05,CUST-1062,Customer_1490,Clothing,Sweater,north,16,1071.48,13.31,14861.86,New,paypal
+ORD-10109,2023-10-31,CUST-1067,Customer_1129,Office Supplies,Stapler,West,20,800.53,13.61,13831.56,Returning,credit card
+ORD-10110,2023-08-23,CUST-1873,Customer_1670,furniture ,Table,West,8,626.58,24.82,3768.5,Returning,Bank Transfer
+ORD-10111,2023-07-14,CUST-1320,Customer_1437,Office Supplies,Stapler,East ,5,1033.36,14.23%,4431.56,New,credit card
+ORD-10112,2023-07-10,CUST-1442,Customer_1098,Office Supplies,Pens,north,19,1435.37,16.85,22676.69,New,Bank Transfer
+ORD-10113,2024-12-25,CUST-1894,Customer_1681,Clothing,T-Shirt,East ,20,475.55,3.11,9215.21,,Debit Card
+ORD-10114,2025-09-14,CUST-1229,Customer_1867,Electronics,Tablet,East ,4,1146.28,17.22,3795.56,Returning,credit card
+ORD-10115,2024-07-01,CUST-1029,Customer_1184,Office Supplies,Stapler,East ,12,19.1,26.1,169.38,Returning,credit card
+ORD-10116,2023-10-18,CUST-1758,Customer_1648,Electronics,Laptop, South,13,635.55,10.23,7416.93,Returning,paypal
+ORD-10117,2024-10-26,CUST-1795,Customer_1964,Electronics,Laptop, South,-5,1134.11,1.49,6703.27,,paypal
+ORD-10118,2025-06-26,CUST-1677,Customer_1434,Clothing,Sweater,West,9,331.2,15.37,2522.65,Returning,Bank Transfer
+ORD-10119,2023-08-16,CUST-1290,Customer_1694,Clothing,Jacket,north,8,598.94,17.98,3930.0,New,Debit Card
+ORD-10120,2024-09-09,CUST-1968,Customer_1216,furniture ,Sofa,East ,11,188.78,14.92,1766.75,Returning,Debit Card
+ORD-10121,2023-09-22,CUST-1389,Customer_1545,furniture ,Sofa,north,13,1294.03,1.27,16608.75,New,Bank Transfer
+ORD-10122,2023-06-09,CUST-1882,Customer_1320,Clothing,Sweater,West,5000,99999.99,0.63,1804.66,Returning,Debit Card
+ORD-99999,2025-07-31,CUST-1851,Customer_1706,Office Supplies,Paper,West,4,372.54,-10.0,1226.85,New,Bank Transfer
+ORD-10124,2024-09-27,CUST-1763,Customer_1347,furniture ,Sofa, South,3,770.62,3.42,2232.79,New,
+ORD-10125,2024-12-20,CUST-1744,Customer_1981,furniture ,Chair,north,5,391.39,5.2,1855.19,New,credit card
+ORD-10126,2023-12-29,CUST-1974,Customer_1791,Clothing,Sweater,West,19,968.06,29.6,12948.77,Returning,paypal
+ORD-10127,2023-11-06,CUST-1450,Customer_1069,Clothing,Sweater,East ,9,891.22,10.56,7173.96,New,paypal
+ORD-10128,2025-08-03,CUST-1462,Customer_1038,Electronics,Tablet,,3,970.55,29.32,2057.95,New,Bank Transfer
+ORD-10129,2025-08-05,CUST-1594,Customer_1567,Electronics,Monitor, South,11,911.46,15.04,8518.14,New,Bank Transfer
+ORD-10130,2023-07-31,CUST-1830,Customer_1920,Office Supplies,Paper, South,2,379.14,13.13,658.72,Returning,Debit Card
+ORD-10131,2025-01-15,CUST-1381,Customer_1939,Office Supplies,Binders,West,11,1021.56,1.57,11060.74,Returning,credit card
+ORD-10132,2024-11-06,CUST-1096,Customer_1571,Clothing,Jacket,East ,20,$1311.19,10.0,23601.42,New,paypal
+ORD-10133,2024-09-27,CUST-1990,Customer_1671,Clothing,Jeans,north,10,842.79,19.3,6801.32,Returning,Debit Card
+ORD-10134,2025-12-14,CUST-1095,Customer_1661,Clothing,Jacket,north,12,470.21,28.54,4032.14,Returning,Bank Transfer
+ORD-10135,2024-01-29,CUST-1231,Customer_1140,furniture ,Desk,East ,4,766.46,16.19,2569.48,New,paypal
+ORD-10136,2023-09-26,CUST-1611,Customer_1385,furniture ,Chair, South,20,1215.48,4.97,23101.41,Returning,credit card
+ORD-10137,2025-04-21,CUST-1373,Customer_1692,furniture ,Table,East ,15,358.66,7.18,4993.62,Returning,Debit Card
+ORD-10138,2025-01-23,CUST-1694,Customer_1969,Clothing,Sweater,East ,13,759.33,12.56,8631.46,New,Debit Card
+ORD-10139,2023-10-11,CUST-1893,Customer_1256,Electronics,Monitor,East ,18,1402.1,21.34,19852.05,New,paypal
+ORD-10140,2023-06-21,CUST-1781,Customer_1164,Office Supplies,Binders, South,14,146.65,27.32,1492.19,Returning,paypal
+ORD-10141,2023-02-24,CUST-1424,Customer_1054,Clothing,Jacket, South,13,1491.84,11.25,17212.1,New,paypal
+ORD-10142,2023-07-22,CUST-1859,Customer_1731,Office Supplies,Pens, South,2,437.45,24.89,657.14,New,Bank Transfer
+ORD-10143,2025-07-07,CUST-1630,Customer_1005,Electronics,Laptop,East ,7,1254.1,,7333.73,Returning,credit card
+ORD-10144,2024-08-13,CUST-1243,Customer_1308,Electronics,Laptop, South,14,962.04,18.68,10952.63,New,credit card
+ORD-99999,2025-10-20,CUST-1611,Customer_1548,Electronics,Smartphone,,10,649.57,18.44,5297.89,New,Bank Transfer
+ORD-10146,2024-01-19,CUST-1680,Customer_1684,Electronics,Tablet,north,17,820.68,,10660.39,New,Bank Transfer
+ORD-10147,2024/15/30,CUST-1044,Customer_1650,Clothing,Jacket,East ,1,542.07,2.03,531.07,New,credit card
+ORD-10148,2024-11-11,CUST-1136,Customer_1045,Office Supplies,Stapler, South,15,1471.42,14.36,18901.86,New,Debit Card
+ORD-10149,2023-05-10,CUST-1733,Customer_1794,Clothing,T-Shirt,East ,7,75.27,5.98,495.38,New,paypal
+ORD-10150,2024-09-27,CUST-1527,Customer_1407,Clothing,Jacket,north,7,436.31,25.86,2264.36,New,paypal
+ORD-10151,2024-07-13,CUST-1127,Customer_1818,Office Supplies,Binders,West,15,1343.01,11.6,17808.31,New,Bank Transfer
+ORD-10152,2025-10-15,CUST-1376,Customer_1946,Office Supplies,Paper,West,3,651.6,,1371.29,New,paypal
+ORD-10153,2024-10-19,CUST-1105,Customer_1081,Office Supplies,Stapler,East ,15,907.91,12.78,11878.19,Returning,paypal
+ORD-10154,2025-07-04,CUST-1043,Customer_1744,Office Supplies,Binders,East ,2,121.81,19.13,197.02,Returning,Debit Card
+ORD-10155,2023-03-05,CUST-1146,Customer_1869,Clothing,T-Shirt, South,3,361.63,19.35,874.96,Returning,Bank Transfer
+ORD-10156,2023-03-08,CUST-1619,Customer_1157,Clothing,Jacket,East ,15,1147.0,17.22,14242.3,Returning,Bank Transfer
+ORD-10157,2024-10-05,CUST-1665,Customer_1285,furniture ,Desk,north,6,753.58,11.61,3996.54,New,paypal
+ORD-10158,2024-06-17,CUST-1720,Customer_1456,furniture ,Sofa,West,7,192.73,25.58,1004.01,Returning,Debit Card
+ORD-10159,2025-06-30,CUST-1089,Customer_1829,Office Supplies,Stapler,north,18,817.84,26.74,10784.69,New,Debit Card
+ORD-10160,2025-01-10,CUST-1520,Customer_1229,Electronics,Smartphone, South,8,1187.66,0.79,9426.22,Returning,Bank Transfer
+ORD-10161,2023-09-23,CUST-1626,Customer_1905,Electronics,Laptop,East ,13,1499.4,21.57,15287.73,Returning,Bank Transfer
+ORD-10162,2023-06-01,CUST-1128,Customer_1995,Office Supplies,Paper,West,15,$1023.36,10.34,13763.17,New,Debit Card
+ORD-10163,2025-06-05,CUST-1514,Customer_1932,Electronics,Laptop, South,10,$255.34,9.68,2306.23,New,paypal
+ORD-10164,2025-11-28,CUST-1916,Customer_1290,Electronics,Tablet, South,18,418.93,18.75,6126.85,New,Debit Card
+ORD-10165,2023-11-12,CUST-1175,Customer_1674,Office Supplies,Paper,north,3,77.74,19.24,188.35,Returning,Debit Card
+ORD-10166,2025-05-03,CUST-1632,Customer_1654,Electronics,Monitor,East ,10,-100.0,24.14,5534.67,Returning,paypal
+ORD-10167,2025-07-17,CUST-1074,Customer_1705,Electronics,Smartphone,West,14,731.53,6.12,9614.65,New,paypal
+ORD-10168,2024/15/30,CUST-1751,Customer_1881,Office Supplies,Binders,,12,777.32,3.19,9030.28,New,Bank Transfer
+ORD-10169,2023-09-08,CUST-1273,Customer_1460,furniture ,Chair,north,2,442.42,11.52,782.91,Returning,Debit Card
+ORD-10170,31-12-2023,CUST-1833,Customer_1335,Office Supplies,Pens, South,16,1493.99,14.0,20557.3,Returning,Bank Transfer
+ORD-10171,2023-02-17,CUST-1092,Customer_1967,Clothing,Sweater,,7,879.18,1.46,6064.41,Returning,Bank Transfer
+ORD-10172,2025-08-21,CUST-1292,Customer_1549,Electronics,Laptop,West,5,1324.86,21.83,5178.22,Returning,paypal
+ORD-10173,2023-04-03,CUST-1410,Customer_1052,furniture ,Sofa,East ,3,585.66,13.51,1519.61,Returning,credit card
+ORD-10174,2023-09-21,CUST-1998,Customer_1099,Clothing,Jacket,East ,18,1409.03,22.65,19617.92,New,Bank Transfer
+ORD-10175,2025-10-21,CUST-1041,Customer_1046,Electronics,Smartphone,East ,16,783.81,4.47,11980.38,New,paypal
+ORD-10176,2024-10-14,CUST-1166,Customer_1402,Office Supplies,Stapler,West,19,456.69,24.47,6553.82,Returning,paypal
+ORD-10177,2023-08-13,CUST-1426,Customer_1597,Office Supplies,Paper,West,9,1450.94,23.49,9991.03,New,credit card
+ORD-10178,2025-09-10,CUST-1174,Customer_1536,Clothing,Jeans, South,2,$863.13,21.02%,1363.4,New,
+ORD-10179,2025-06-22,CUST-1321,Customer_1428,furniture ,Table, South,14,757.71,18.34,8662.44,Returning,
+ORD-10180,2023-10-10,CUST-1531,Customer_1212,Office Supplies,Binders,West,11,1435.46,,13612.61,Returning,paypal
+ORD-10181,2024-06-25,CUST-1624,Customer_1495,furniture ,Chair,East ,18,454.76,28.24,5874.04,Returning,paypal
+ORD-10182,2024-02-29,CUST-1706,Customer_1721,Clothing,Jacket,West,12,845.13,28.03,7298.88,,paypal
+ORD-10183,2023-09-07,CUST-1587,Customer_1692,Clothing,Sweater,East ,5,442.77,8.63,2022.79,New,paypal
+ORD-10184,2025-06-24,CUST-1671,Customer_1262,Clothing,Jeans, South,18 units,413.99,16.86,6195.44,,Debit Card
+ORD-10185,2023-08-12,CUST-1630,Customer_1758,furniture ,Chair,north,17,346.25,6.99,5474.8,New,Bank Transfer
+ORD-10186,2024-11-07,CUST-1734,Customer_1483,Electronics,Smartphone,north,18,1467.09,4.74,25155.9,Returning,Bank Transfer
+ORD-10187,2024-02-13,CUST-1774,Customer_1987,Office Supplies,Stapler,East ,2,1362.83,2.68,2652.61,New,credit card
+ORD-10188,2023-12-25,CUST-1427,Customer_1903,furniture ,Desk,West,-5,287.6,22.47,3567.62,,credit card
+ORD-10189,2023-01-19,CUST-1305,Customer_1581,Electronics,Tablet,East ,15,1483.76,16.3,18628.61,Returning,Debit Card
+ORD-10190,2025-10-29,CUST-1479,Customer_1279,furniture ,Desk,East ,6,1099.37,19.45,5313.26,New,credit card
+ORD-10191,2024-11-21,CUST-1809,Customer_1302,furniture ,Chair,West,14,777.77,2.6,10605.67,New,Debit Card
+ORD-10192,2023-10-15,CUST-1488,Customer_1331,furniture ,Desk,East ,13,360.93,22.61,3631.21,Returning,paypal
+ORD-10193,2023-01-24,CUST-1267,Customer_1669,Office Supplies,Pens,north,4,703.44,4.79,2678.98,Returning,credit card
+ORD-10194,2024-08-27,CUST-1376,Customer_1629,furniture ,Chair, South,16,238.25,,2956.97,Returning,Bank Transfer
+ORD-10195,2025-08-22,CUST-1775,Customer_1550,furniture ,Chair,north,17,675.65,21.11,9061.34,New,credit card
+ORD-10196,2023-05-07,CUST-1848,Customer_1560,furniture ,Chair, South,11,1283.18,13.26,12243.33,New,Bank Transfer
+ORD-99999,2023-07-06,CUST-1920,Customer_1522,Clothing,T-Shirt,West,5,774.74,13.7,3343.0,New,Bank Transfer
+ORD-10198,2024-09-23,CUST-1740,Customer_1022,Clothing,Jacket,north,7,871.68,1.36,6018.78,Returning,credit card
+ORD-10199,2023-05-04,CUST-1957,Customer_1915,Electronics,Monitor,north,10,619.21,,4763.58,Returning,paypal
+ORD-10200,2025-02-22,CUST-1459,Customer_1890,Clothing,Sweater,north,18,208.15,25.81,2779.68,New,Debit Card
+ORD-10201,2025-03-15,CUST-1541,Customer_1130,furniture ,Desk,north,10,699.88,21.57,5489.16,Returning,Bank Transfer
+ORD-10202,2024-04-15,CUST-1253,Customer_1471,Office Supplies,Pens,East ,7,1406.74,21.75,7705.42,New,credit card
+ORD-10203,2025-05-08,CUST-1629,Customer_1784,Electronics,Smartphone, South,3,160.34,1.01,476.16,New,Debit Card
+ORD-10204,2023-04-01,CUST-1411,Customer_1449,furniture ,Chair,north,5,760.8,8.68,3473.81,Returning,paypal
+ORD-10205,2024-04-30,CUST-1309,Customer_1897,furniture ,Chair,,10,419.98,16.7,3498.43,New,Bank Transfer
+ORD-10206,2025-10-12,CUST-1048,Customer_1995,Office Supplies,Binders,East ,14,618.31,9.0,7877.27,New,Bank Transfer
+ORD-10207,2024-05-08,CUST-1869,Customer_1230,Office Supplies,Pens,West,2,847.96,29.03,1203.59,New,Bank Transfer
+ORD-10208,2024-05-12,CUST-1261,Customer_1208,Office Supplies,Paper,,12,147.77,21.74,1387.74,New,credit card
+ORD-10209,2024-07-03,CUST-1386,Customer_1689,Electronics,Laptop, South,19,1089.21,16.77,17224.44,,Debit Card
+ORD-10210,2024-11-12,CUST-1310,Customer_1979,Electronics,Smartphone, South,4,1122.85,22.63,3475.0,New,Debit Card
+ORD-10211,2025-03-23,CUST-1937,Customer_1245,Office Supplies,Stapler,West,15,805.14,10.78,10775.19,Returning,paypal
+ORD-10212,2025-11-16,CUST-1903,Customer_1509,Clothing,T-Shirt,West,11,1372.35,11.12,13417.19,,credit card
+ORD-10213,2024-03-29,CUST-1759,Customer_1149,Electronics,Tablet,West,10,237.09,,2136.18,Returning,Debit Card
+ORD-10214,2025-10-19,CUST-1563,Customer_1670,Office Supplies,Stapler,West,16,696.64,21.98,8696.3,Returning,Debit Card
+ORD-10215,2023-10-14,CUST-1737,Customer_1559,Clothing,Jeans,north,17,60.4,25.4,765.99,New,credit card
+ORD-10216,2025-04-24,CUST-1140,Customer_1862,furniture ,Desk, South,1,335.89,13.68,289.94,New,
+ORD-10217,2025-09-26,CUST-1016,Customer_1006,Clothing,T-Shirt,north,17,1086.07,16.07,15496.16,Returning,credit card
+ORD-10218,2025-10-25,CUST-1832,Customer_1714,Clothing,Jeans,north,4,791.33,7.23,2936.47,Returning,paypal
+ORD-10219,2024-07-01,CUST-1814,Customer_1406,Electronics,Tablet,West,15,851.85,29.71,8981.48,,paypal
+ORD-10220,2023-06-15,CUST-1669,Customer_1878,Electronics,Laptop,West,13,571.98,14.28,6373.92,New,Debit Card
+ORD-10221,2023-06-19,CUST-1511,Customer_1865,Clothing,Jacket,north,17,1379.54,6.89,21836.32,Returning,paypal
+ORD-10222,2023-04-06,CUST-1946,Customer_1076,Office Supplies,Paper, South,11,33.33,6.21,343.86,New,Bank Transfer
+ORD-10223,2023-06-07,CUST-1306,Customer_1166,furniture ,Table,East ,13,1135.86,4.2,14146.0,,paypal
+ORD-10224,2023-04-20,CUST-1100,Customer_1447,furniture ,Desk,East ,20,1155.82,28.65,16493.55,Returning,paypal
+ORD-10225,2023-03-02,CUST-1649,Customer_1279,Clothing,Sweater, South,12,834.03,11.26,8881.42,New,Bank Transfer
+ORD-10226,2023-06-25,CUST-1790,Customer_1633,Office Supplies,Pens,north,3,409.28,,1087.87,New,Bank Transfer
+ORD-10227,2024-10-10,CUST-1369,Customer_1109,Electronics,Laptop,East ,15,546.28,8.09,7531.29,New,credit card
+ORD-10228,2024-01-19,CUST-1441,Customer_1459,Clothing,T-Shirt,north,3,537.33,2.79,1567.02,Returning,Bank Transfer
+ORD-10229,Not a date,CUST-1298,Customer_1423,Clothing,T-Shirt, South,19,786.45,20.56,11870.36,New,Debit Card
+ORD-10230,2024-07-04,CUST-1308,Customer_1274,Clothing,Jeans,north,6,657.67,12.63,3447.64,Returning,credit card
+ORD-10231,2025-01-09,CUST-1257,Customer_1966,furniture ,Table, South,15,169.39,9.14,2308.62,Returning,paypal
+ORD-10232,2025-02-17,CUST-1823,Customer_1882,Office Supplies,Binders,East ,14,1225.06,25.79,12727.64,New,paypal
+ORD-10233,2024-10-18,CUST-1617,Customer_1970,furniture ,Table,East ,6,1447.22,29.06,6159.95,Returning,Bank Transfer
+ORD-10234,2024-05-11,CUST-1333,Customer_1385,Office Supplies,Binders,East ,4,1398.78,5.99,5259.97,New,credit card
+ORD-10235,2025-08-03,CUST-1965,Customer_1725,furniture ,Table,East ,3,1230.26,23.87,2809.79,Returning,Bank Transfer
+ORD-10236,2023-10-13,CUST-1648,Customer_1310,furniture ,Sofa, South,14 units,1185.72,2.22,16231.56,Returning,Bank Transfer
+ORD-10237,2025-12-30,CUST-1518,Customer_1945,Clothing,T-Shirt,,18,894.79,27.43,11688.28,New,Debit Card
+ORD-10238,2024-12-28,CUST-1170,Customer_1662,Electronics,Monitor,East ,14,167.86,2.96,2280.48,New,Debit Card
+ORD-10239,2025-07-01,CUST-1383,Customer_1400,Clothing,Jeans,East ,1,729.33,8.86,664.71,New,credit card
+ORD-10240,2023-10-18,CUST-1356,Customer_1319,Office Supplies,Binders, South,17,729.56,14.28,10631.44,Returning,Bank Transfer
+ORD-10241,2024-10-15,CUST-1068,Customer_1307,Electronics,Laptop,north,11,975.48,20.31,8550.96,New,Debit Card
+ORD-10242,2025-11-22,CUST-1178,Customer_1565,furniture ,Sofa,West,15,355.46,12.15,4684.07,New,Debit Card
+ORD-10243,2025-06-04,CUST-1405,Customer_1029,furniture ,Table,West,13,16.63,6.44,202.27,Returning,credit card
+ORD-10244,2023-07-28,CUST-1818,Customer_1892,furniture ,Sofa,,7,691.75,7.87,4461.16,Returning,paypal
+ORD-10245,2025-03-06,CUST-1625,Customer_1401,Electronics,Tablet,East ,5000,99999.99,24.41,10543.33,Returning,credit card
+ORD-10246,2023-10-02,CUST-1320,Customer_1120,furniture ,Sofa,north,6,566.23,4.24,3253.33,Returning,Bank Transfer
+ORD-10247,2023-10-10,CUST-1588,Customer_1392,Clothing,Jeans,West,18,1043.22,19.36,15142.55,New,Debit Card
+ORD-99999,2025-09-29,CUST-1295,Customer_1143,furniture ,Sofa,West,20,89.88,10.77,1604.0,New,Bank Transfer
+ORD-10249,2023-10-07,CUST-1199,Customer_1834,Clothing,Sweater,West,16,629.29,25.2,7531.34,Returning,Debit Card
+ORD-10250,2023-06-19,CUST-1578,Customer_1031,furniture ,Sofa,north,9,345.02,8.66,2836.27,Returning,Bank Transfer
+ORD-10251,2025-11-12,CUST-1115,Customer_1586,Electronics,Tablet,East ,18,1235.69,1.25,21964.39,Returning,Debit Card
+ORD-10252,2025-05-20,CUST-1104,Customer_1753,furniture ,Sofa,north,15,401.59,25.87,4465.48,New,Bank Transfer
+ORD-10253,2023-08-29,CUST-1794,Customer_1831,furniture ,Chair,East ,20,952.83,4.98,18107.58,New,Debit Card
+ORD-10254,2024-02-28,CUST-1824,Customer_1060,Office Supplies,Stapler, South,11,1468.71,8.78,14737.33,Returning,credit card
+ORD-10255,2023-10-05,CUST-1985,Customer_1768,Clothing,T-Shirt,East ,5,1055.13,3.98,5065.68,New,paypal
+ORD-10256,2024-05-21,CUST-1779,Customer_1863,Clothing,Sweater, South,19,952.28,18.83,14686.35,Returning,Bank Transfer
+ORD-10257,2023-06-04,CUST-1648,Customer_1813,Electronics,Monitor,East ,12,687.5,14.64,7042.2,New,credit card
+ORD-10258,2025-07-27,CUST-1650,Customer_1680,Office Supplies,Paper,West,-5,1452.51,24.75,7651.1,Returning,paypal
+ORD-10259,2024-10-23,CUST-1848,Customer_1290,Office Supplies,Pens,West,11,1342.29,22.87,11388.39,New,credit card
+ORD-10260,2025-07-30,CUST-1016,Customer_1127,furniture ,Table,West,1,$1487.84,12.83,1296.95,New,paypal
+ORD-10261,2023-11-22,CUST-1895,Customer_1955,Office Supplies,Paper,East ,9,132.81,19.94,956.95,New,credit card
+ORD-10262,2025-03-22,CUST-1640,Customer_1312,furniture ,Table,north,4,11.62,14.3,39.83,New,Debit Card
+ORD-10263,2025-11-29,CUST-1696,Customer_1455,Electronics,Laptop,East ,4,1482.35,12.67,5178.15,New,Bank Transfer
+ORD-10264,2023-05-26,CUST-1234,Customer_1392,Electronics,Laptop,north,11,557.67,8.98,5583.5,Returning,Debit Card
+ORD-10265,2023-10-20,CUST-1070,Customer_1543,Electronics,Smartphone,West,12,$1086.42,18.84,10580.86,New,
+ORD-10266,2025-06-25,CUST-1880,Customer_1222,Electronics,Laptop, South,4,888.47,,3144.47,Returning,paypal
+ORD-10267,2023-10-14,CUST-1253,Customer_1283,Electronics,Smartphone,East ,1,1273.36,19.75,1021.87,Returning,Debit Card
+ORD-10268,2025-11-26,CUST-1621,Customer_1521,furniture ,Table,East ,2,1177.86,23.81,1794.82,New,Bank Transfer
+ORD-10269,2025-03-01,CUST-1115,Customer_1246,Clothing,T-Shirt,north,12,1401.55,3.96,16152.58,Returning,
+ORD-10270,2023-12-20,CUST-1781,Customer_1482,Electronics,Laptop,north,1,400.66,1.19,395.89,,Bank Transfer
+ORD-10271,2025-11-03,CUST-1293,Customer_1643,Clothing,Sweater,West,3,964.4,16.13,2426.53,New,paypal
+ORD-10272,2023-06-21,CUST-1317,Customer_1080,furniture ,Chair,East ,13,883.79,22.9,8858.23,New,paypal
+ORD-10273,2025-06-14,CUST-1747,Customer_1976,furniture ,Desk, South,3,$1387.7,3.48,4018.22,New,paypal
+ORD-10274,2023-12-26,CUST-1122,Customer_1012,furniture ,Desk, South,16,1429.99,15.69,19289.99,Returning,Debit Card
+ORD-10275,2025-01-31,CUST-1129,Customer_1767,Office Supplies,Paper,north,11,1212.59,8.16,12250.07,New,paypal
+ORD-10276,2023-06-07,CUST-1508,Customer_1466,Office Supplies,Paper,West,19,258.65,4.72,4682.39,New,credit card
+ORD-10277,2024-04-12,CUST-1758,Customer_1521,Electronics,Laptop,north,8,78.51,10.92,559.49,New,Debit Card
+ORD-10278,2023-03-14,CUST-1566,Customer_1822,Clothing,Jeans,East ,8,630.22,-10.0,3952.24,Returning,credit card
+ORD-10279,2025-02-02,CUST-1122,Customer_1514,Electronics,Smartphone, South,17,1472.31,28.62,17865.89,New,Bank Transfer
+ORD-10280,2024-08-01,CUST-1792,Customer_1865,Office Supplies,Stapler,north,18,690.55,11.07,11053.91,Returning,paypal
+ORD-10281,2024-05-11,CUST-1475,Customer_1377,Clothing,Jeans, South,5,19.5,12.3,85.51,New,paypal
+ORD-10282,2023-01-20,CUST-1973,Customer_1343,Electronics,Monitor,East ,4,315.74,29.49,890.51,Returning,Bank Transfer
+ORD-10283,2023-05-03,CUST-1995,Customer_1145,Office Supplies,Paper,north,8,1346.96,15.59,9095.75,Returning,Bank Transfer
+ORD-10284,2023-06-23,CUST-1594,Customer_1097,furniture ,Table,north,19,856.05,13.05,14142.37,New,Debit Card
+ORD-10285,2024-08-20,CUST-1267,Customer_1871,Office Supplies,Binders,,11,684.61,7.01,7002.81,New,Debit Card
+ORD-10286,2023-08-12,CUST-1159,Customer_1108,furniture ,Table,West,11,615.7,,5683.65,New,Bank Transfer
+ORD-10287,2024-09-23,CUST-1474,Customer_1271,Electronics,Laptop, South,10,1241.32,20.91,9817.6,New,Debit Card
+ORD-10288,2024-11-02,CUST-1151,Customer_1093,furniture ,Sofa,West,17,82.94,8.97%,1283.5,,credit card
+ORD-10289,2025-04-08,CUST-1875,Customer_1463,furniture ,Desk,West,4,-100.0,4.19,4628.81,New,credit card
+ORD-10290,2024-03-31,CUST-1133,Customer_1202,Clothing,Jacket,,19,883.32,27.52,12164.38,New,
+ORD-10291,2023-05-13,CUST-1202,Customer_1924,Clothing,Jeans,,11,192.57,28.27,1519.44,New,Debit Card
+ORD-10292,2025-06-06,CUST-1841,Customer_1741,Clothing,Sweater,north,13 units,1027.99,5.18,12671.62,New,Debit Card
+ORD-10293,2024-07-17,CUST-1286,Customer_1456,furniture ,Desk, South,10,753.35,26.48,5538.63,Returning,credit card
+ORD-10294,2023-06-29,CUST-1286,Customer_1392,furniture ,Table, South,17,381.23,29.82,4548.3,New,
+ORD-10295,2025-01-05,CUST-1491,Customer_1557,Clothing,Jacket,East ,13,412.95,0.78,5326.48,New,credit card
+ORD-10296,2024-07-29,CUST-1059,Customer_1828,Clothing,Jacket, South,6,159.2,19.71,766.93,Returning,credit card
+ORD-10297,2024-03-25,CUST-1589,Customer_1866,Clothing,Jacket, South,6,362.46,9.54,1967.29,Returning,credit card
+ORD-10298,2024-12-21,CUST-1970,Customer_1581,furniture ,Chair,West,18,470.49,14.71,7223.06,New,credit card
+ORD-10299,2024-04-21,CUST-1616,Customer_1224,Electronics,Monitor,north,11,1377.67,6.04,14239.05,New,
+ORD-10300,2023-12-30,CUST-1940,Customer_1821,Office Supplies,Paper,north,5,884.05,27.52,3203.8,New,paypal
+ORD-99999,2023-05-29,CUST-1382,Customer_1721,Clothing,T-Shirt,East ,10,490.68,,3470.09,Returning,Bank Transfer
+ORD-10302,2024-10-11,CUST-1178,Customer_1724,Office Supplies,Pens, South,13,467.17,20.65,4819.09,New,Debit Card
+ORD-10303,2023-01-04,CUST-1971,Customer_1718,Clothing,T-Shirt, South,20,484.14,,7333.75,,credit card
+ORD-10304,2025-10-13,CUST-1144,Customer_1339,Electronics,Smartphone,East ,11,260.15,26.56,2101.6,New,paypal
+ORD-10305,2025-07-03,CUST-1011,Customer_1271,furniture ,Chair,north,12,392.42,3.24,4556.47,New,credit card
+ORD-10306,2025-03-01,CUST-1448,Customer_1750,Clothing,Jeans,West,16,1323.84,10.54,18948.92,Returning,credit card
+ORD-10307,2025-09-08,CUST-1807,Customer_1884,furniture ,Chair,West,3,1200.8,1.0,3566.38,New,paypal
+ORD-10308,2024-06-18,CUST-1974,Customer_1107,Electronics,Tablet, South,13,249.75,2.25,3173.7,New,paypal
+ORD-10309,2025-09-15,CUST-1721,Customer_1031,Clothing,Jeans,West,6,89.8,9.93,485.3,New,Bank Transfer
+ORD-10310,2024-06-27,CUST-1676,Customer_1288,Office Supplies,Pens,north,2,595.42,16.49,994.47,Returning,Debit Card
+ORD-10311,2023-04-22,CUST-1369,Customer_1003,Clothing,T-Shirt,East ,20,725.69,2.91,14091.45,New,Debit Card
+ORD-10312,2024-08-20,CUST-2000,Customer_1083,Clothing,T-Shirt,,13,711.71,26.85,6768.01,Returning,credit card
+ORD-10313,2025-03-04,CUST-1189,Customer_1379,Clothing,Jacket, South,15,76.48,13.19,995.88,Returning,Debit Card
+ORD-10314,2024-07-04,CUST-1577,Customer_1063,furniture ,Desk,north,12,1214.19,12.42,12760.65,New,credit card
+ORD-10315,2025-03-03,CUST-1838,Customer_1535,Clothing,Sweater, South,16,455.29,11.84,6422.14,New,Debit Card
+ORD-10316,2023-09-04,CUST-1972,Customer_1775,Clothing,Jeans, South,7,1214.61,3.79,8180.03,Returning,credit card
+ORD-10317,2025-06-10,CUST-1206,Customer_1842,furniture ,Sofa,East ,3,139.67,16.69,349.08,Returning,paypal
+ORD-10318,2025-11-30,CUST-1469,Customer_1939,Electronics,Monitor,north,14,232.97,17.0,2707.11,New,credit card
+ORD-10319,2023-07-26,CUST-1804,Customer_1292,Office Supplies,Binders,East ,13,985.63,17.16,10614.45,Returning,credit card
+ORD-10320,2023-12-19,CUST-1282,Customer_1412,furniture ,Table,north,13,1335.47,9.94,15635.42,New,credit card
+ORD-10321,2025-08-31,CUST-1942,Customer_1275,Office Supplies,Paper,East ,10,473.31,,3536.1,New,Debit Card
+ORD-10322,2023-10-03,CUST-1307,Customer_1997,Clothing,Jacket,East ,14,911.42,2.68,12417.92,Returning,Debit Card
+ORD-10323,2025-04-13,CUST-1758,Customer_1496,Office Supplies,Paper, South,3,473.57,15.2,1204.76,New,credit card
+ORD-10324,2023-12-22,CUST-1197,Customer_1896,furniture ,Desk, South,2,690.11,27.54,1000.11,New,paypal
+ORD-10325,2025-01-24,CUST-1843,Customer_1475,Clothing,T-Shirt,north,8,$564.98,17.82,3714.4,New,Bank Transfer
+ORD-10326,2024-12-17,CUST-1352,Customer_1167,Office Supplies,Paper,East ,1,$585.98,4.89,557.33,New,Debit Card
+ORD-10327,2024-04-06,CUST-1693,Customer_1211,Office Supplies,Binders,north,1,716.4,3.97,687.96,New,credit card
+ORD-10328,2024-04-03,CUST-1258,Customer_1622,Office Supplies,Stapler,West,13,1278.86,13.77,14335.89,New,Bank Transfer
+ORD-10329,2024-09-10,CUST-1693,Customer_1533,Clothing,T-Shirt,north,17,1499.15,28.99,18097.29,Returning,paypal
+ORD-10330,2024-09-03,CUST-1700,Customer_1110,Clothing,T-Shirt,East ,9,964.49,25.84,6437.39,Returning,paypal
+ORD-10331,2024-01-21,CUST-1153,Customer_1529,furniture ,Desk,West,11,1024.33,21.64,8829.31,Returning,paypal
+ORD-10332,2024-06-15,CUST-1928,Customer_1428,Clothing,Sweater,,19,1065.02,17.16,16762.99,New,paypal
+ORD-10333,2024-03-31,CUST-1702,Customer_1547,Clothing,Jacket,East ,6,1262.55,26.29,5583.75,New,
+ORD-10334,2023-07-19,CUST-1482,Customer_1131,Office Supplies,Pens,,3,341.16,6.7,954.91,Returning,Bank Transfer
+ORD-10335,2024-11-09,CUST-1380,Customer_1266,Office Supplies,Binders,,16,89.98,19.03,1165.71,New,Bank Transfer
+ORD-10336,2024-02-03,CUST-1512,Customer_1122,Clothing,Jacket,West,2,1307.57,4.52,2496.94,New,paypal
+ORD-10337,2025-04-18,CUST-1583,Customer_1914,Clothing,Jeans,East ,6,1170.62,14.63,5996.15,New,paypal
+ORD-10338,2023-04-29,CUST-1004,Customer_1462,Office Supplies,Pens, South,19,1149.08,14.69,18625.32,New,Debit Card
+ORD-10339,2025-06-07,CUST-1648,Customer_1439,Clothing,Sweater,West,13,16.96,16.01,185.18,Returning,credit card
+ORD-10340,2024-10-21,CUST-1775,Customer_1853,furniture ,Desk,north,8,347.14,26.31,2046.46,Returning,Debit Card
+ORD-10341,2023-07-30,CUST-1392,Customer_1515,Office Supplies,Pens,north,2,454.32,8.72,829.41,Returning,Bank Transfer
+ORD-10342,2023-10-02,CUST-1350,Customer_1923,Clothing,Jacket, South,6,1422.65,27.55,6184.26,Returning,credit card
+ORD-10343,2024-04-12,CUST-1229,Customer_1744,furniture ,Chair,north,19,761.9,3.69,13941.93,New,Bank Transfer
+ORD-10344,2024-06-07,CUST-1789,Customer_1547,Electronics,Laptop,north,1,81.87,3.47,79.03,Returning,Bank Transfer
+ORD-10345,2023-09-11,CUST-1560,Customer_1258,Clothing,Jeans, South,1,458.66,19.85,367.62,Returning,Debit Card
+ORD-10346,2025-05-07,CUST-1850,Customer_1920,Electronics,Laptop,East ,4,1179.29,14.93,4012.89,New,paypal
+ORD-10347,2025-12-07,CUST-1996,Customer_1206,Office Supplies,Binders,,6,68.71,14.89,350.87,New,Bank Transfer
+ORD-10348,2024-11-08,CUST-1240,Customer_1002,Electronics,Laptop,north,19,1006.84,4.47,18274.85,New,credit card
+ORD-10349,2023-07-27,CUST-1926,Customer_1262,furniture ,Table,East ,9,701.77,2.99,6127.08,New,credit card
+ORD-10350,2024-08-18,CUST-1368,Customer_1820,Office Supplies,Binders,north,4,1278.36,26.71,3747.64,New,Debit Card
+ORD-10351,2023-12-16,CUST-1336,Customer_1366,Clothing,Jacket,north,12,1224.3,5.49,13885.03,Returning,Bank Transfer
+ORD-10352,2025-07-23,CUST-1278,Customer_1855,Clothing,Sweater,West,6,178.45,20.89,847.03,New,Debit Card
+ORD-99999,2023-08-01,CUST-1426,Customer_1933,Clothing,Sweater, South,20,575.83,10.76,10277.41,New,Debit Card
+ORD-10354,2025-09-16,CUST-1942,Customer_1499,Electronics,Monitor,West,2,104.37,19.65,167.72,New,Debit Card
+ORD-10355,2024-11-23,CUST-1531,Customer_1535,Electronics,Monitor, South,16,525.17,20.29,6697.81,Returning,Debit Card
+ORD-10356,31-12-2023,CUST-1011,Customer_1658,furniture ,Table,,6,121.55,14.75,621.73,New,paypal
+ORD-10357,2024-07-23,CUST-1051,Customer_1519,furniture ,Table,West,8,127.46,13.33,883.76,Returning,credit card
+ORD-10358,2025-10-17,CUST-1457,Customer_1323,Electronics,Monitor,north,4,611.13,1.07,2418.36,New,credit card
+ORD-10359,2024-09-15,CUST-1911,Customer_1520,furniture ,Table,East ,12,1239.71,24.5,11231.77,Returning,paypal
+ORD-10360,2025-08-26,CUST-1733,Customer_1672,Office Supplies,Binders,north,4,1141.39,6.65,4261.95,Returning,paypal
+ORD-10361,2024-08-20,CUST-1560,Customer_1534,Office Supplies,Paper,north,6,743.71,24.66,3361.87,Returning,
+ORD-10362,2024-06-04,CUST-1625,Customer_1200,furniture ,Desk,West,7,691.0,23.44,3703.21,Returning,credit card
+ORD-10363,2025-04-28,CUST-1047,Customer_1948,Electronics,Monitor,West,5000,99999.99,4.04,26158.39,Returning,credit card
+ORD-10364,2025-12-22,CUST-1753,Customer_1049,Clothing,Sweater, South,19,268.74,24.46,3857.12,New,Bank Transfer
+ORD-99999,2024-10-21,CUST-1516,Customer_1902,Clothing,Sweater, South,9,602.83,10.29,4867.19,Returning,Bank Transfer
+ORD-10366,2023-10-01,CUST-1141,Customer_1422,Office Supplies,Stapler, South,7,322.47,21.43,1773.55,Returning,Debit Card
+ORD-10367,2023-12-31,CUST-1515,Customer_1555,Office Supplies,Paper,East ,18,725.75,17.12,10827.03,Returning,paypal
+ORD-10368,2025-05-15,CUST-1827,Customer_1013,Electronics,Laptop,West,5,89.07,1.7,437.78,Returning,Debit Card
+ORD-10369,2024-08-09,CUST-1699,Customer_1256,furniture ,Desk,East ,7,1132.85,150.0,7853.03,Returning,credit card
+ORD-10370,2024-04-04,CUST-1760,Customer_1662,Clothing,Jeans,East ,2,1390.46,,2457.5,Returning,credit card
+ORD-10371,2023-01-27,CUST-1761,Customer_1257,furniture ,Table,,12,1135.11,16.4,11387.42,New,Debit Card
+ORD-10372,2024-08-25,CUST-1459,Customer_1181,Electronics,Smartphone, South,17,187.84,1.22,3154.32,Returning,
+ORD-10373,2023-09-24,CUST-1164,Customer_1598,Office Supplies,Paper,East ,15,1067.44,4.64,15268.66,New,
+ORD-10374,2023-04-15,CUST-1792,Customer_1954,Office Supplies,Binders,East ,3,1178.21,9.54,3197.43,New,Debit Card
+ORD-10375,2025-12-02,CUST-1069,Customer_1805,furniture ,Table,West,3,530.61,26.5,1170.0,Returning,paypal
+ORD-10376,2025-01-08,CUST-1300,Customer_1223,Clothing,T-Shirt,north,12,674.04,27.13,5894.08,New,credit card
+ORD-10377,2024-10-19,CUST-1390,Customer_1937,Electronics,Monitor,,18,1088.72,0.74,19451.94,Returning,Bank Transfer
+ORD-10378,2025-09-23,CUST-1044,Customer_1303,furniture ,Sofa,north,4,259.42,28.69,739.97,New,credit card
+ORD-10379,2024-03-07,CUST-1686,Customer_1644,furniture ,Table,north,7,811.25,21.08,4481.67,Returning,credit card
+ORD-10380,2023-11-11,CUST-1024,Customer_1470,Office Supplies,Paper,north,3,90.86,23.83,207.62,New,Debit Card
+ORD-10381,2024-06-13,CUST-1417,Customer_1397,Clothing,Sweater,West,11,$35.17,20.2,308.72,New,credit card
+ORD-10382,2023-04-04,CUST-1717,Customer_1868,Electronics,Tablet,north,10,1182.47,9.04,10755.75,New,paypal
+ORD-10383,2025-06-15,CUST-1390,Customer_1404,Electronics,Monitor, South,18 units,337.6,22.4,4715.6,Returning,Debit Card
+ORD-10384,2024-09-02,CUST-1693,Customer_1908,Office Supplies,Paper, South,4,72.24,17.18,239.32,Returning,credit card
+ORD-10385,2024-09-16,CUST-1215,Customer_1766,Office Supplies,Pens,West,17,222.26,5.52,3569.85,Returning,Debit Card
+ORD-10386,2023-08-23,CUST-1185,Customer_1687,Electronics,Monitor,north,10,1010.81,7.52,9347.97,New,Bank Transfer
+ORD-10387,2024-11-08,CUST-1365,Customer_1131,furniture ,Desk,East ,20,114.02,5.8,2148.14,Returning,Bank Transfer
+ORD-10388,2024-11-03,CUST-1631,Customer_1675,Office Supplies,Pens,East ,11,1438.4,5.06,15021.79,Returning,Debit Card
+ORD-10389,2024-03-29,CUST-1729,Customer_1757,Clothing,Jacket,East ,5,1022.57,9.95,4604.12,Returning,Bank Transfer
+ORD-10390,2025-07-01,CUST-1367,Customer_1793,Office Supplies,Binders,north,5000,99999.99,2.46,5687.77,Returning,Debit Card
+ORD-10391,2024-02-07,CUST-1269,Customer_1751,Electronics,Laptop,north,17,951.12,24.38,12227.03,Returning,Debit Card
+ORD-10392,2023-03-17,CUST-1564,Customer_1266,Clothing,Jeans,East ,13,342.73,23.16,3423.6,Returning,Debit Card
+ORD-10393,2025-08-09,CUST-1513,Customer_1522,Electronics,Monitor,East ,17,25.78,7.17,406.84,New,Debit Card
+ORD-10394,2025-07-02,CUST-1163,Customer_1183,furniture ,Table,East ,2,336.04,14.63,573.75,New,paypal
+ORD-10395,2025-01-26,CUST-1239,Customer_1043,furniture ,Sofa,West,16,1377.67,26.45,16212.42,New,paypal
+ORD-10396,2023-07-31,CUST-1720,Customer_1991,Office Supplies,Stapler, South,13,983.98,10.96,11389.77,New,paypal
+ORD-10397,2025-02-09,CUST-1996,Customer_1929,furniture ,Table,East ,12,735.42,14.46,7548.94,New,Debit Card
+ORD-10398,2025-06-19,CUST-1169,Customer_1235,Electronics,Tablet, South,5,288.49,10.87,1285.66,New,Debit Card
+ORD-10399,2025-04-29,CUST-1830,Customer_1338,Electronics,Monitor,West,16,323.95,4.84,4932.33,Returning,credit card
+ORD-10400,2024-05-14,CUST-1044,Customer_1130,furniture ,Chair,north,19,228.83,4.99%,4130.82,New,Bank Transfer
+ORD-10401,2023-02-08,CUST-1899,Customer_1736,Office Supplies,Paper, South,15,913.72,14.14,11767.8,Returning,Debit Card
+ORD-10402,2024-03-25,CUST-1850,Customer_1420,furniture ,Chair,East ,6,1089.04,10.28,5862.52,Returning,credit card
+ORD-10403,2024-04-15,CUST-1387,Customer_1394,furniture ,Desk,north,7,788.84,27.28,4015.51,Returning,Debit Card
+ORD-10404,2023-07-17,CUST-1181,Customer_1487,Electronics,Laptop,north,16,992.49,27.06,11582.76,New,Bank Transfer
+ORD-10405,2025-12-05,CUST-1430,Customer_1379,Electronics,Monitor, South,16,1186.44,11.44,16811.38,New,Bank Transfer
+ORD-10406,2023-10-02,CUST-1260,Customer_1488,furniture ,Desk,East ,20,1316.38,12.26,23099.84,New,credit card
+ORD-10407,2023-01-15,CUST-1591,Customer_1535,Electronics,Laptop,,7,1034.77,9.48,6556.72,Returning,credit card
+ORD-10408,2023-11-13,CUST-1436,Customer_1667,Office Supplies,Stapler,West,19,554.81,8.27,9669.62,Returning,Debit Card
+ORD-10409,2025-04-26,CUST-1565,Customer_1802,Clothing,Jeans,East ,18,836.82,7.61,13916.48,Returning,paypal
+ORD-10410,2025-03-26,CUST-1753,Customer_1141,Electronics,Smartphone,West,6,159.42,,810.65,Returning,credit card
+ORD-10411,Not a date,CUST-1398,Customer_1987,Electronics,Laptop, South,16,1389.53,13.06,19328.92,New,paypal
+ORD-10412,2024-03-30,CUST-1379,Customer_1081,Electronics,Monitor,West,20,987.7,8.59,18057.13,New,Debit Card
+ORD-10413,2025-10-09,CUST-1449,Customer_1010,furniture ,Sofa, South,2,1178.1,15.32,1995.23,New,Debit Card
+ORD-10414,2023-03-15,CUST-1368,Customer_1244,Electronics,Smartphone,north,9,1171.71,10.59,9428.63,Returning,Bank Transfer
+ORD-10415,2024-02-15,CUST-1530,Customer_1015,Electronics,Laptop,East ,18,1373.36,10.44,22139.66,Returning,Debit Card
+ORD-10416,2024-02-03,CUST-1465,Customer_1952,Clothing,T-Shirt,East ,6,616.63,3.19,3581.76,New,paypal
+ORD-10417,2024-11-27,CUST-1969,Customer_1119,Office Supplies,Stapler,West,13,849.12,23.1,8488.65,Returning,Bank Transfer
+ORD-10418,2025-08-01,CUST-1918,Customer_1600,Electronics,Monitor,north,9,110.66,-10.0,806.61,New,Debit Card
+ORD-10419,2024-10-08,CUST-1422,Customer_1978,Office Supplies,Paper,East ,8,438.06,11.97,3084.99,Returning,credit card
+ORD-10420,2024-01-01,CUST-1487,Customer_1321,Office Supplies,Pens,East ,6,1421.21,20.49,6780.02,New,Bank Transfer
+ORD-10421,2024-02-13,CUST-1240,Customer_1753,furniture ,Sofa, South,8,312.12,7.49,2309.94,Returning,Debit Card
+ORD-10422,2023-08-07,CUST-1122,Customer_1942,Electronics,Monitor,north,18,1437.41,25.44,19291.19,Returning,paypal
+ORD-10423,2025-10-05,CUST-1919,Customer_1902,Office Supplies,Binders, South,17,427.6,6.66,6785.07,New,credit card
+ORD-10424,2025-12-12,CUST-1818,Customer_1433,Clothing,T-Shirt,East ,13,1292.0,23.28,12885.89,Returning,credit card
+ORD-10425,2025-11-27,CUST-1471,Customer_1323,Electronics,Laptop, South,13,875.7,9.76,10273.01,Returning,Debit Card
+ORD-10426,2024-06-22,CUST-1242,Customer_1275,Clothing,Jacket,East ,6,753.17,6.32,4233.42,,paypal
+ORD-10427,Not a date,CUST-1286,Customer_1461,furniture ,Chair, South,4,1084.02,24.12,3290.22,Returning,Bank Transfer
+ORD-10428,2024-02-06,CUST-1149,Customer_1819,furniture ,Table,north,6,$638.07,4.03,3674.13,Returning,Bank Transfer
+ORD-10429,2024-09-06,CUST-1256,Customer_1575,Electronics,Monitor,north,6,99.45,24.41,451.05,Returning,credit card
+ORD-10430,2025-07-10,CUST-1762,Customer_1342,Office Supplies,Stapler,East ,18,840.66,24.3,11454.83,Returning,credit card
+ORD-99999,2025-04-23,CUST-1124,Customer_1359,furniture ,Chair,East ,5000,99999.99,15.31,5024.29,Returning,credit card
+ORD-10432,2025-02-19,CUST-1628,Customer_1293,Clothing,Jeans, South,11,638.51,18.37,5733.37,Returning,credit card
+ORD-10433,2023-06-12,CUST-1165,Customer_1351,furniture ,Sofa,East ,10,1068.55,18.16,8745.01,Returning,paypal
+ORD-10434,2025-06-30,CUST-1799,Customer_1883,Office Supplies,Binders,West,6,283.99,0.69,1692.18,New,paypal
+ORD-10435,2023-06-13,CUST-1215,Customer_1170,Clothing,T-Shirt,north,3,1405.82,14.2,3618.58,New,
+ORD-10436,2025-03-24,CUST-1536,Customer_1783,Electronics,Laptop,East ,20,241.36,19.64,3879.14,Returning,paypal
+ORD-10437,2024-04-14,CUST-1253,Customer_1755,Office Supplies,Binders, South,5,794.85,5.12,3770.77,,paypal
+ORD-10438,2024-10-28,CUST-1884,Customer_1487,Clothing,Jacket,West,5,1454.62,20.93,5750.84,New,
+ORD-10439,2025-06-09,CUST-1536,Customer_1655,Office Supplies,Stapler,West,18,348.42,2.69,6102.86,Returning,paypal
+ORD-10440,2025-04-24,CUST-1266,Customer_1159,Office Supplies,Paper,north,17,1224.92,25.44,15526.11,Returning,paypal
+ORD-10441,2025-08-18,CUST-1547,Customer_1008,Clothing,Sweater,East ,1,1151.15,23.94,875.56,New,credit card
+ORD-10442,2025-02-04,CUST-1193,Customer_1421,Clothing,Sweater, South,6,1075.26,19.38,5201.25,Returning,Debit Card
+ORD-10443,2024-06-22,CUST-1081,Customer_1432,furniture ,Sofa,East ,18,1215.12,12.39,19162.2,New,Debit Card
+ORD-10444,2023-10-07,CUST-1296,Customer_1113,Clothing,Sweater,East ,20,743.07,9.62,13431.73,New,credit card
+ORD-10445,2025-12-31,CUST-1022,Customer_1190,Electronics,Tablet,East ,5,1075.64,21.81,4205.21,New,credit card
+ORD-10446,2023-11-05,CUST-1015,Customer_1505,furniture ,Sofa,West,-5,1180.73,14.95,10042.11,Returning,Bank Transfer
+ORD-10447,2023-03-06,CUST-1338,Customer_1082,furniture ,Desk,East ,13,116.36,14.1,1299.39,New,paypal
+ORD-10448,2025-02-20,CUST-1848,Customer_1012,Electronics,Smartphone,West,15,378.27,29.84,3980.91,New,Bank Transfer
+ORD-10449,2023-07-12,CUST-1533,Customer_1681,furniture ,Table,West,10,1404.96,4.76,13380.84,New,credit card
+ORD-10450,2024-06-02,CUST-1492,Customer_1653,Office Supplies,Pens,East ,2,1296.85,6.53,2424.33,New,Debit Card
+ORD-10451,2025-06-08,CUST-1332,Customer_1015,furniture ,Sofa,north,13,1185.82,0.27,15374.04,New,Bank Transfer
+ORD-10452,2023-11-14,CUST-1380,Customer_1789,Electronics,Smartphone, South,16,146.19,18.56,1904.91,New,credit card
+ORD-10453,2024-12-29,CUST-1660,Customer_1157,Electronics,Smartphone,West,8,481.94,16.75,3209.72,Returning,Bank Transfer
+ORD-10454,2024-01-31,CUST-1021,Customer_1705,Clothing,Jacket, South,9,1349.01,14.56,10373.35,,paypal
+ORD-10455,2025-09-30,CUST-1194,Customer_1580,furniture ,Sofa,East ,-5,420.23,24.94,4731.37,New,credit card
+ORD-10456,2025-12-23,CUST-1158,Customer_1460,Office Supplies,Stapler,,15,11.07,19.14,134.27,Returning,Debit Card
+ORD-10457,2023-02-08,CUST-1634,Customer_1877,Office Supplies,Pens,East ,3,990.85,16.17,2491.89,Returning,Debit Card
+ORD-10458,2025-12-09,CUST-1699,Customer_1509,furniture ,Sofa,East ,14,964.95,3.31,13062.14,New,credit card
+ORD-10459,2023-09-23,CUST-1182,Customer_1894,Electronics,Smartphone,north,16,295.51,0.95,4683.24,Returning,Bank Transfer
+ORD-10460,2025-12-12,CUST-1638,Customer_1718,Office Supplies,Paper,East ,8,912.87,2.13,7147.41,New,Bank Transfer
+ORD-10461,2023-06-13,CUST-1479,Customer_1820,Electronics,Tablet,West,12,1193.43,1.75,14070.54,Returning,credit card
+ORD-10462,2023-05-25,CUST-1854,Customer_1311,Electronics,Smartphone,north,4,1090.51,15.95,3666.29,New,Debit Card
+ORD-10463,2025-12-13,CUST-1672,Customer_1254,furniture ,Table,north,19,543.37,13.76,8903.44,,credit card
+ORD-10464,2023-12-08,CUST-1811,Customer_1184,Clothing,Jacket, South,18,1497.67,13.29,23375.33,Returning,paypal
+ORD-10465,2024-10-26,CUST-1865,Customer_1380,Clothing,Sweater,East ,20,368.68,16.37,6166.54,Returning,paypal
+ORD-10466,2025-01-07,CUST-1984,Customer_1463,Clothing,Sweater,north,2,1474.61,17.87,2422.19,New,paypal
+ORD-10467,2023-01-14,CUST-1307,Customer_1227,furniture ,Sofa,north,9,1379.48,15.34,10510.81,New,credit card
+ORD-10468,2023-03-19,CUST-1471,Customer_1364,furniture ,Chair,East ,-5,1335.54,7.5,14824.49,,paypal
+ORD-10469,2023-07-08,CUST-1584,Customer_1409,furniture ,Desk,East ,-5,267.62,24.77,3221.29,New,paypal
+ORD-10470,2023-03-18,CUST-1748,Customer_1827,Clothing,T-Shirt,,11,528.42,24.51,4387.95,Returning,credit card
+ORD-10471,2024-04-09,CUST-1765,Customer_1668,Electronics,Monitor,north,10,791.33,9.58,7155.21,,paypal
+ORD-10472,2025-10-25,CUST-1714,Customer_1226,furniture ,Desk,,15,1131.73,17.26,14045.9,New,Debit Card
+ORD-10473,2025-06-03,CUST-1296,Customer_1805,Clothing,Jeans, South,11,132.99,17.14,1212.15,New,Bank Transfer
+ORD-10474,2024-06-21,CUST-1087,Customer_1408,Clothing,Jeans, South,16,843.35,14.64,11518.14,New,Debit Card
+ORD-10475,2024-05-11,CUST-1073,Customer_1272,Clothing,Jacket,north,4,1010.9,12.71,3529.66,Returning,Debit Card
+ORD-10476,2024-10-18,CUST-1352,Customer_1608,Electronics,Tablet, South,12,928.17,29.7,7830.04,Returning,Debit Card
+ORD-10477,2025-06-21,CUST-1045,Customer_1946,furniture ,Chair,East ,5,1139.02,25.58,4238.29,New,credit card
+ORD-10478,2024-05-12,CUST-1971,Customer_1635,furniture ,Sofa,north,11,1043.75,3.34,11097.78,Returning,Bank Transfer
+ORD-10479,2023-02-16,CUST-1339,Customer_1214,furniture ,Chair,East ,18,729.71,21.9,10258.26,New,credit card
+ORD-10480,2025-02-10,CUST-1596,Customer_1927,Electronics,Tablet, South,2 units,433.18,,661.21,Returning,credit card
+ORD-10481,2025-08-10,CUST-1670,Customer_1967,Electronics,Laptop,West,9,997.84,27.39,6520.78,Returning,credit card
+ORD-10482,2023-02-09,CUST-1299,Customer_1888,Clothing,Jeans,West,17,1465.15,2.99,24162.81,Returning,Bank Transfer
+ORD-10483,2025-12-24,CUST-1090,Customer_1190,furniture ,Table,north,2,378.61,15.88,636.97,Returning,Bank Transfer
+ORD-10484,2025-03-16,CUST-1762,Customer_1160,Electronics,Tablet,East ,12,941.59,7.09,10497.98,Returning,credit card
+ORD-10485,2024-06-11,CUST-1899,Customer_1396,Electronics,Tablet, South,5,519.26,11.79,2290.2,New,credit card
+ORD-10486,2025-02-21,CUST-1533,Customer_1983,furniture ,Table,,19,237.6,29.12,3199.81,Returning,Bank Transfer
+ORD-10487,2023-09-27,CUST-1211,Customer_1668,furniture ,Chair, South,10,1035.91,26.96,7566.29,New,Bank Transfer
+ORD-10488,2023-10-25,CUST-1671,Customer_1955,furniture ,Sofa,north,18,804.11,21.58,11350.5,New,paypal
+ORD-10489,2023-10-26,CUST-1744,Customer_1030,Office Supplies,Binders,West,10,670.08,28.01,4823.91,,Debit Card
+ORD-10490,2024-01-20,CUST-1109,Customer_1134,furniture ,Desk,East ,-5,854.89,6.93,15912.92,New,Debit Card
+ORD-10491,2023-02-23,CUST-1367,Customer_1081,Clothing,Jeans,West,12,284.12,11.62,3013.26,Returning,Debit Card
+ORD-10492,2023-12-02,CUST-1197,Customer_1231,Electronics,Monitor,north,9,1425.8,6.68,11975.01,New,
+ORD-10493,2023-05-16,CUST-1181,Customer_1949,Clothing,Sweater,East ,15,1332.5,12.83,17423.1,New,
+ORD-10494,2024-10-02,CUST-1403,Customer_1626,Electronics,Laptop,West,15,1242.25,1.27,18397.1,New,Bank Transfer
+ORD-10495,2023-03-22,CUST-1571,Customer_1396,Electronics,Smartphone,East ,15,603.08,9.14,8219.38,,Bank Transfer
+ORD-10496,2023-12-07,CUST-1432,Customer_1301,Electronics,Smartphone,West,15,144.76,15.02,1845.26,New,Debit Card
+ORD-10497,2025-03-16,CUST-1423,Customer_1331,Clothing,T-Shirt, South,15,889.57,21.38,10490.7,New,Bank Transfer
+ORD-10498,2023-07-04,CUST-1256,Customer_1331,furniture ,Desk,north,4,1062.28,19.02,3440.94,New,Bank Transfer
+ORD-10499,Not a date,CUST-1626,Customer_1972,furniture ,Table,West,2,1154.71,27.37,1677.33,New,
+ORD-10500,2023-10-24,CUST-1183,Customer_1787,Electronics,Monitor,East ,10,1097.94,28.83,7814.04,Returning,Debit Card
+ORD-10501,2023-08-29,CUST-1920,Customer_1134,furniture ,Desk,East ,1,693.38,25.66,515.46,New,
+ORD-10502,2024-05-02,CUST-1222,Customer_1602,Clothing,Sweater,West,15,128.31,18.0,1578.21,New,paypal
+ORD-10503,2024-03-01,CUST-1050,Customer_1189,furniture ,Desk,East ,2,226.61,0.97%,448.82,Returning,paypal
+ORD-10504,2023-06-29,CUST-1050,Customer_1111,Clothing,Jeans, South,10,920.52,20.75,7295.12,New,Bank Transfer
+ORD-10505,2025-01-07,CUST-1953,Customer_1036,Electronics,Tablet,East ,12,1347.32,24.61,12188.93,Returning,credit card
+ORD-10506,2024-08-22,CUST-1482,Customer_1137,Electronics,Tablet,East ,17,626.5,6.3,9979.52,New,credit card
+ORD-10507,2023-08-12,CUST-1585,Customer_1747,Electronics,Monitor,East ,14,917.18,9.49,11621.95,Returning,Debit Card
+ORD-10508,2025-10-13,CUST-1532,Customer_1746,Clothing,Sweater, South,20,$356.76,8.71,6513.72,New,credit card
+ORD-10509,2023-08-31,CUST-1024,Customer_1476,Electronics,Smartphone,West,14,77.78,10.49,974.69,New,credit card
+ORD-10510,2024-02-17,CUST-1706,Customer_1288,Office Supplies,Paper,East ,10,764.97,9.72,6906.15,,credit card
+ORD-10511,2024-11-13,CUST-1349,Customer_1405,Electronics,Smartphone, South,11,1252.4,27.67,9964.47,Returning,Bank Transfer
+ORD-10512,2023-03-14,CUST-1661,Customer_1139,Clothing,Jeans,West,18,1344.93,13.87,20850.99,Returning,credit card
+ORD-10513,2025-12-03,CUST-1306,Customer_1578,Office Supplies,Paper, South,19,1031.39,23.99,14895.23,Returning,credit card
+ORD-10514,2023-11-02,CUST-1287,Customer_1860,Electronics,Tablet,,18,1265.18,17.13,18872.18,Returning,Debit Card
+ORD-10515,2023-08-28,CUST-1885,Customer_1801,Office Supplies,Stapler,,9,626.67,14.91,4799.1,New,paypal
+ORD-10516,2025-07-14,CUST-1849,Customer_1973,Office Supplies,Pens,East ,6,177.22,23.55,812.91,New,credit card
+ORD-10517,2025-06-27,CUST-1518,Customer_1025,Clothing,Jeans, South,11,1386.22,21.97,11898.34,Returning,paypal
+ORD-10518,2023-10-21,CUST-1787,Customer_1892,Electronics,Smartphone, South,2,694.46,21.41,1091.55,New,credit card
+ORD-10519,2024-09-28,CUST-1954,Customer_1045,Electronics,Tablet,West,2,163.62,22.99%,252.01,Returning,credit card
+ORD-10520,2024-10-01,CUST-1654,Customer_1913,furniture ,Sofa, South,7,436.99,15.97,2570.42,Returning,credit card
+ORD-10521,2024-07-12,CUST-1152,Customer_1161,Office Supplies,Paper,north,20,843.84,3.07,16358.68,Returning,paypal
+ORD-10522,2024-07-09,CUST-1144,Customer_1965,Office Supplies,Pens, South,3,473.95,26.77,1041.22,Returning,credit card
+ORD-10523,2023-09-24,CUST-1029,Customer_1482,Electronics,Laptop,West,2,138.32,11.76,244.11,Returning,paypal
+ORD-10524,2024-10-01,CUST-1340,Customer_1837,furniture ,Desk,West,19,206.37,24.39,2964.69,Returning,credit card
+ORD-10525,2025-07-22,CUST-1317,Customer_1700,Clothing,Sweater, South,8,224.15,26.87,1311.37,Returning,paypal
+ORD-10526,2025-03-13,CUST-1187,Customer_1716,Office Supplies,Stapler,West,16,55.09,14.26,755.75,Returning,Bank Transfer
+ORD-10527,2025-08-02,CUST-1866,Customer_1174,Office Supplies,Stapler, South,17,163.37,24.53,2096.02,New,paypal
+ORD-10528,2023-05-26,CUST-1811,Customer_1309,Clothing,Sweater,West,8,935.1,16.44,6250.96,Returning,Bank Transfer
+ORD-10529,2023-05-16,CUST-1348,Customer_1213,Clothing,Sweater,East ,18,1044.26,5.19,17821.13,New,Bank Transfer
+ORD-10530,2023-08-23,CUST-1606,Customer_1610,Clothing,Jacket,north,15,272.5,28.68,2915.21,New,credit card
+ORD-10531,2025-02-15,CUST-1335,Customer_1506,Electronics,Laptop, South,5,1332.02,,4855.21,New,Debit Card
+ORD-10532,2023-11-02,CUST-1463,Customer_1544,Office Supplies,Binders,West,7,316.44,26.32,1632.07,Returning,paypal
+ORD-10533,2025-06-09,CUST-1735,Customer_1937,Office Supplies,Paper,north,20 units,1479.77,12.13,26005.48,New,paypal
+ORD-10534,2023-05-08,CUST-1378,Customer_1922,Electronics,Laptop,East ,4,1293.26,25.97,3829.6,New,Bank Transfer
+ORD-10535,2025-03-18,CUST-1640,Customer_1325,Clothing,Sweater,West,14,822.23,19.87,9223.94,Returning,Debit Card
+ORD-10536,2024-01-21,CUST-1568,Customer_1393,Office Supplies,Binders, South,10,1496.21,20.1,11954.72,New,credit card
+ORD-10537,2023-05-27,CUST-1663,Customer_1016,furniture ,Table,West,5,136.15,19.27,549.57,Returning,Bank Transfer
+ORD-10538,2025-05-21,CUST-1638,Customer_1184,Clothing,Sweater,West,13,539.41,5.57,6621.74,New,Bank Transfer
+ORD-10539,2024-04-29,CUST-1729,Customer_1513,Office Supplies,Binders,East ,2,1467.57,17.04,2434.99,Returning,
+ORD-10540,2025-09-13,CUST-1984,Customer_1707,Electronics,Smartphone,East ,15,780.25,15.7,9866.26,New,Debit Card
+ORD-10541,2025-08-25,CUST-1645,Customer_1759,Electronics,Tablet,north,11,807.2,0.32,8850.79,Returning,Bank Transfer
+ORD-10542,2024-11-09,CUST-1431,Customer_1361,Office Supplies,Stapler, South,5000,99999.99,17.93,1716.3,Returning,paypal
+ORD-10543,2023-05-06,CUST-1644,Customer_1484,furniture ,Desk,East ,20,50.67,14.54,866.05,New,credit card
+ORD-10544,2024-07-23,CUST-1258,Customer_1135,Office Supplies,Stapler,East ,1,1114.73,18.11,912.85,,Bank Transfer
+ORD-10545,2025-01-27,CUST-1827,Customer_1179,Office Supplies,Pens,West,6,1201.06,25.86,5342.8,Returning,credit card
+ORD-10546,2023-10-25,CUST-1609,Customer_1956,furniture ,Table,West,13,364.54,13.21,4113.0,New,
+ORD-10547,2024-12-07,CUST-1055,Customer_1657,Office Supplies,Paper,north,6,701.38,14.29,3606.92,Returning,Debit Card
+ORD-10548,2025-02-16,CUST-1699,Customer_1722,Clothing,Sweater,East ,5,800.36,13.04,3479.97,Returning,Bank Transfer
+ORD-10549,2025-02-21,CUST-1694,Customer_1323,Electronics,Laptop,East ,14,919.62,19.56,10356.39,Returning,paypal
+ORD-10550,2024-07-07,CUST-1273,Customer_1821,Electronics,Tablet,West,15,1162.0,150.0,13513.48,New,paypal
+ORD-10551,2024-01-04,CUST-1320,Customer_1560,Electronics,Laptop,north,1,622.76,15.76,524.61,Returning,paypal
+ORD-10552,2024-03-25,CUST-1742,Customer_1290,Office Supplies,Pens,north,1,932.9,1.71,916.95,New,credit card
+ORD-10553,2023-09-03,CUST-1088,Customer_1876,furniture ,Table, South,4,1046.52,7.6,3867.94,Returning,credit card
+ORD-10554,2025-07-17,CUST-1944,Customer_1283,Clothing,Jacket,East ,6,1173.29,8.32,6454.03,New,Bank Transfer
+ORD-10555,2025-03-06,CUST-1340,Customer_1061,Office Supplies,Stapler, South,15,113.4,29.38,1201.25,New,Bank Transfer
+ORD-10556,2024-01-01,CUST-1660,Customer_1503,Electronics,Smartphone,West,7,924.81,3.19,6267.16,Returning,paypal
+ORD-10557,2023-07-31,CUST-1035,Customer_1074,Electronics,Tablet,,1,1345.8,4.47,1285.64,New,credit card
+ORD-10558,2025-03-10,CUST-1272,Customer_1155,Office Supplies,Binders,north,17,1064.33,23.13,13908.56,Returning,Bank Transfer
+ORD-10559,2025-04-07,CUST-1864,Customer_1745,Electronics,Smartphone,north,13,1431.69,24.54,14044.59,Returning,credit card
+ORD-10560,2025-01-05,CUST-1341,Customer_1698,Office Supplies,Binders,north,3,554.38,25.6,1237.38,Returning,credit card
+ORD-10561,2025-07-30,CUST-1778,Customer_1784,Office Supplies,Pens, South,18,68.6,11.52,1092.55,New,paypal
+ORD-10562,2025-03-09,CUST-1917,Customer_1109,Office Supplies,Binders,north,5000,99999.99,4.2,15887.9,New,credit card
+ORD-10563,2024-05-03,CUST-1500,Customer_1398,Electronics,Tablet,,18,1447.78,24.35,19714.42,New,credit card
+ORD-10564,2024-11-25,CUST-1057,Customer_1345,Electronics,Monitor,north,7,1212.58,20.02,6788.75,Returning,Debit Card
+ORD-10565,2024-04-22,CUST-1947,Customer_1073,Electronics,Smartphone,West,1,712.12,27.54,516.0,New,Debit Card
+ORD-10566,2023-09-25,CUST-1014,Customer_1176,Electronics,Tablet,north,15,920.73,25.06,10349.93,New,credit card
+ORD-10567,2023-08-22,CUST-1509,Customer_1609,furniture ,Desk, South,14,512.64,25.08,5376.98,Returning,paypal
+ORD-10568,2024/15/30,CUST-1999,Customer_1700,furniture ,Sofa, South,2,893.7,10.07%,1607.41,New,paypal
+ORD-10569,2023-10-17,CUST-1775,Customer_1425,furniture ,Sofa, South,15,373.03,17.46,4618.48,New,credit card
+ORD-10570,2025-02-09,CUST-1796,Customer_1161,Electronics,Monitor,north,1,20.76,27.78,14.99,Returning,Bank Transfer
+ORD-10571,2025-09-01,CUST-1708,Customer_1129,furniture ,Chair,East ,17,681.12,7.18,10747.66,New,credit card
+ORD-10572,2024-01-04,CUST-1734,Customer_1511,Electronics,Tablet,East ,14,16.81,7.07,218.7,New,credit card
+ORD-10573,2025-01-11,CUST-1883,Customer_1779,furniture ,Table, South,-5,89.07,3.38,774.53,New,Bank Transfer
+ORD-10574,2025-10-15,CUST-1180,Customer_1163,Electronics,Laptop,East ,10,322.29,7.54,2979.89,Returning,credit card
+ORD-10575,2023-08-02,CUST-1758,Customer_1053,furniture ,Chair,north,16,777.21,2.13,12170.49,New,Bank Transfer
+ORD-10576,2024-10-29,CUST-1429,Customer_1203,Office Supplies,Pens,north,11,349.4,7.11,3570.13,Returning,Debit Card
+ORD-10577,2025-02-08,CUST-1912,Customer_1225,Electronics,Monitor,West,2,1336.83,4.35,2557.36,Returning,Debit Card
+ORD-10578,31-12-2023,CUST-1382,Customer_1139,Clothing,Jeans,East ,9,311.29,3.82,2694.59,New,paypal
+ORD-10579,2023-10-07,CUST-1113,Customer_1872,Clothing,Sweater,West,6,1142.91,6.6,6404.87,Returning,Debit Card
+ORD-10580,2023-12-15,CUST-1591,Customer_1993,furniture ,Desk,West,17,738.93,29.87,8809.6,Returning,Bank Transfer
+ORD-10581,2024-07-25,CUST-1014,Customer_1747,Clothing,Jeans, South,11,657.03,6.67,6745.27,New,credit card
+ORD-10582,2025-05-05,CUST-1045,Customer_1041,Clothing,T-Shirt,West,17,597.54,,7690.76,,Bank Transfer
+ORD-10583,2025-10-11,CUST-1246,Customer_1085,Electronics,Monitor, South,5,544.02,7.17,2525.07,New,
+ORD-10584,2025-09-09,CUST-1685,Customer_1312,furniture ,Table,north,15,701.0,4.16%,10077.58,Returning,Debit Card
+ORD-10585,2025-01-28,CUST-1641,Customer_1475,Electronics,Laptop,West,11,801.07,8.9,8027.52,Returning,Debit Card
+ORD-10586,2023-06-15,CUST-1635,Customer_1901,Office Supplies,Paper,East ,2,175.34,10.97,312.21,New,paypal
+ORD-10587,2025-01-20,CUST-1179,Customer_1663,Electronics,Smartphone, South,11,365.56,3.41,3884.04,Returning,Debit Card
+ORD-10588,2024-04-06,CUST-1328,Customer_1361,Office Supplies,Binders,East ,2,104.42,10.36,187.2,Returning,credit card
+ORD-10589,2025-08-20,CUST-1726,Customer_1544,Office Supplies,Binders,East ,3,290.65,26.52,640.71,New,credit card
+ORD-10590,2025-03-11,CUST-1919,Customer_1183,Office Supplies,Paper,north,6,421.15,20.91,1998.53,Returning,Debit Card
+ORD-10591,2024-02-23,CUST-1533,Customer_1974,Electronics,Tablet,West,18,1398.26,14.22,21589.69,Returning,Bank Transfer
+ORD-10592,2023-02-13,CUST-1298,Customer_1193,Electronics,Laptop, South,17,970.56,12.35,14461.83,Returning,paypal
+ORD-99999,2025-09-22,CUST-1607,Customer_1681,Clothing,Sweater,East ,19,206.61,23.68,2996.01,New,paypal
+ORD-10594,2024-04-09,CUST-1495,Customer_1380,Office Supplies,Paper, South,12,433.73,28.69,3711.51,,paypal
+ORD-10595,2024-01-09,CUST-1996,Customer_1179,furniture ,Chair, South,4,71.32,9.5,258.18,New,Bank Transfer
+ORD-10596,2024-06-17,CUST-1378,Customer_1188,furniture ,Desk,East ,12,230.44,13.45,2393.35,New,paypal
+ORD-10597,2023-09-06,CUST-1942,Customer_1025,Clothing,Sweater, South,15,1392.44,4.68,19909.11,Returning,paypal
+ORD-10598,2025-08-28,CUST-1917,Customer_1296,furniture ,Table,East ,4,1100.14,27.01,3211.97,New,credit card
+ORD-10599,2024-09-22,CUST-1025,Customer_1411,furniture ,Table,,3,496.29,18.24,1217.3,New,Debit Card
+ORD-10600,2024-07-23,CUST-1200,Customer_1023,Electronics,Monitor,north,17,597.69,14.71,8666.09,New,paypal
+ORD-10601,2025-03-25,CUST-1151,Customer_1733,Clothing,Jacket,West,12,28.16,10.35,302.95,Returning,Bank Transfer
+ORD-10602,2023-06-29,CUST-1220,Customer_1745,Clothing,Sweater,West,10,254.05,21.84,1985.65,Returning,Bank Transfer
+ORD-10603,2023-10-13,CUST-1855,Customer_1601,Electronics,Smartphone, South,10,717.17,,5304.91,Returning,credit card
+ORD-10604,2025-02-08,CUST-1090,Customer_1006,Clothing,Jacket,West,6,838.16,21.31,3957.29,New,Debit Card
+ORD-10605,2024-01-16,CUST-1852,Customer_1390,Office Supplies,Binders,north,10,1253.53,9.12,11392.08,Returning,Debit Card
+ORD-10606,2023-02-24,CUST-1810,Customer_1002,furniture ,Sofa,East ,16,195.02,19.98,2496.88,Returning,Bank Transfer
+ORD-10607,2024-01-03,CUST-1503,Customer_1928,furniture ,Desk,north,9,744.64,29.12,4750.21,Returning,Bank Transfer
+ORD-10608,2025-06-12,CUST-1889,Customer_1264,Clothing,T-Shirt,East ,17,1102.11,0.53,18636.57,Returning,Debit Card
+ORD-10609,2023-04-30,CUST-1149,Customer_1327,Clothing,Jeans,East ,6,88.8,10.83,475.1,Returning,credit card
+ORD-10610,2024-08-16,CUST-1298,Customer_1542,Electronics,Smartphone,,4,902.16,5.01,3427.85,Returning,paypal
+ORD-10611,2024-09-08,CUST-1277,Customer_1701,Office Supplies,Paper,East ,5,29.22,15.55,123.38,Returning,Bank Transfer
+ORD-10612,2025-04-23,CUST-1348,Customer_1943,furniture ,Desk, South,5,760.04,,2852.05,New,Bank Transfer
+ORD-10613,2025-08-01,CUST-1938,Customer_1078,Electronics,Smartphone,north,16,528.83,20.73,6707.26,New,Bank Transfer
+ORD-10614,2025-12-07,CUST-1781,Customer_1993,Office Supplies,Pens,East ,1,1119.25,3.56,1079.4,New,
+ORD-10615,2024-04-09,CUST-1314,Customer_1128,furniture ,Chair,north,14,1039.32,23.52,11128.21,New,credit card
+ORD-10616,2025-09-18,CUST-1775,Customer_1441,Electronics,Smartphone,north,2,1191.65,15.4,2016.27,New,Bank Transfer
+ORD-10617,2023-09-01,CUST-1930,Customer_1259,Electronics,Laptop,East ,1,1134.28,23.47,868.06,New,Debit Card
+ORD-10618,2024-01-14,CUST-1686,Customer_1359,Electronics,Laptop, South,9,1423.7,10.44,11475.59,New,Debit Card
+ORD-10619,2025-10-31,CUST-1583,Customer_1069,Electronics,Laptop, South,7,1446.75,5.15,9605.7,New,credit card
+ORD-10620,2024-03-14,CUST-1942,Customer_1516,Clothing,Jacket, South,15,1013.55,3.22,14713.71,Returning,Bank Transfer
+ORD-10621,2025-05-18,CUST-1219,Customer_1526,furniture ,Table,north,11,194.19,3.31,2065.39,New,Bank Transfer
+ORD-10622,2025-01-09,CUST-1721,Customer_1295,Electronics,Laptop,East ,16,182.43,8.51,2670.48,Returning,Bank Transfer
+ORD-10623,2024-04-07,CUST-1567,Customer_1417,Office Supplies,Binders, South,3,1343.18,24.07,3059.63,Returning,Debit Card
+ORD-10624,2023-01-27,CUST-1690,Customer_1503,Electronics,Monitor,West,17,991.24,,16421.38,New,Bank Transfer
+ORD-10625,2025-03-31,CUST-1711,Customer_1604,Electronics,Smartphone,north,12,1463.06,10.16,15772.96,Returning,credit card
+ORD-10626,2024-04-21,CUST-1858,Customer_1434,Clothing,Jacket,East ,13,540.58,20.0,5622.03,Returning,Bank Transfer
+ORD-10627,2025-11-13,CUST-1285,Customer_1150,Clothing,T-Shirt,north,9,739.12,6.92,6191.76,New,credit card
+ORD-10628,2023-07-23,CUST-1755,Customer_1054,Electronics,Monitor,,6,580.12,20.38,2771.35,New,paypal
+ORD-10629,2023-07-17,CUST-1778,Customer_1078,Clothing,Sweater, South,10,996.52,14.71,8499.32,Returning,paypal
+ORD-10630,2023-02-06,CUST-1975,Customer_1782,Electronics,Monitor,north,13,680.67,25.59,6584.33,Returning,Bank Transfer
+ORD-10631,2023-03-15,CUST-1033,Customer_1181,Office Supplies,Pens,West,14,210.39,,2313.07,Returning,credit card
+ORD-10632,2025-10-01,CUST-1675,Customer_1567,Clothing,Sweater, South,17,93.05,7.9,1456.88,Returning,paypal
+ORD-10633,2024-08-05,CUST-1328,Customer_1062,Electronics,Laptop, South,12,529.83,22.26,4942.68,New,paypal
+ORD-10634,2025-02-18,CUST-1099,Customer_1438,Office Supplies,Stapler,West,12,$94.11,7.33,1046.54,New,paypal
+ORD-10635,2023-06-23,CUST-1932,Customer_1704,Electronics,Tablet,north,11,262.97,16.15,2425.5,New,Bank Transfer
+ORD-10636,2025-05-15,CUST-1581,Customer_1527,Clothing,Jacket,north,16,886.1,29.57,9985.28,Returning,Bank Transfer
+ORD-10637,2024-10-22,CUST-1586,Customer_1100,Clothing,T-Shirt, South,0,750.13,24.34,6243.03,Returning,Debit Card
+ORD-10638,2024-09-05,CUST-1372,Customer_1992,Clothing,Jeans,West,3,1262.17,16.08,3177.64,Returning,
+ORD-10639,2023-04-08,CUST-1304,Customer_1587,Clothing,Jeans,north,-5,151.15,10.11,2581.51,New,Bank Transfer
+ORD-10640,2025-05-24,CUST-1214,Customer_1355,Electronics,Tablet,,14,998.55,9.4,12665.61,Returning,Bank Transfer
+ORD-10641,2024-05-29,CUST-1639,Customer_1527,Clothing,Jeans,north,17,$1295.44,,18210.39,,Bank Transfer
+ORD-10642,2024-07-02,CUST-1959,Customer_1653,Clothing,T-Shirt, South,12,699.11,7.21,7784.45,Returning,Bank Transfer
+ORD-10643,2025-04-20,CUST-1326,Customer_1880,Electronics,Smartphone,West,-5,1237.33,19.38,8977.82,Returning,Debit Card
+ORD-10644,2025-04-11,CUST-1244,Customer_1116,furniture ,Chair,north,8,1197.6,9.32,8687.87,Returning,Bank Transfer
+ORD-10645,2025-05-14,CUST-1662,Customer_1927,Electronics,Smartphone, South,9,213.28,7.75,1770.76,Returning,Debit Card
+ORD-10646,2023-03-28,CUST-1986,Customer_1739,Clothing,T-Shirt,north,3,477.72,8.94,1305.04,New,Bank Transfer
+ORD-10647,2025-01-14,CUST-1687,Customer_1673,Electronics,Monitor, South,8,176.78,22.03,1102.68,New,paypal
+ORD-10648,2025-10-13,CUST-1905,Customer_1092,furniture ,Desk,East ,11,1250.18,22.12%,10710.04,New,Bank Transfer
+ORD-10649,2024-03-22,CUST-1147,Customer_1109,furniture ,Chair,East ,15,618.48,25.89,6875.33,New,Bank Transfer
+ORD-10650,2025-12-28,CUST-1383,Customer_1716,Electronics,Tablet,West,16,1027.28,28.9,11686.34,New,paypal
+ORD-10651,2025-08-31,CUST-1732,Customer_1376,Office Supplies,Paper,north,2,1039.12,23.66,1586.53,New,paypal
+ORD-10652,2025-02-26,CUST-1316,Customer_1654,Office Supplies,Paper, South,15,588.82,27.29,6421.97,Returning,paypal
+ORD-10653,2024-09-08,CUST-1092,Customer_1958,furniture ,Sofa, South,6,1374.68,18.94,6685.89,Returning,credit card
+ORD-10654,2024-07-15,CUST-1887,Customer_1082,Clothing,Sweater,West,11,1078.91,26.3,8746.72,New,Debit Card
+ORD-10655,2024-06-18,CUST-1518,Customer_1067,Office Supplies,Binders,East ,15,1045.86,22.86,12101.65,New,Bank Transfer
+ORD-10656,2023-10-06,CUST-1003,Customer_1410,furniture ,Sofa,East ,19,132.53,4.73,2398.97,New,Bank Transfer
+ORD-10657,2024-10-16,CUST-1462,Customer_1489,furniture ,Sofa, South,19,1241.89,23.99,17935.25,New,credit card
+ORD-10658,2025-04-28,CUST-1376,Customer_1186,Clothing,Sweater, South,1,1422.68,27.69,1028.74,New,credit card
+ORD-10659,2025-08-05,CUST-1203,Customer_1268,furniture ,Desk,West,20,649.07,7.8,11968.85,New,paypal
+ORD-10660,2023-12-15,CUST-1969,Customer_1580,Electronics,Laptop,West,15,-100.0,14.82,15876.83,New,Debit Card
+ORD-10661,2024-01-26,CUST-1968,Customer_1882,Office Supplies,Stapler,West,13,204.0,25.69,1970.7,New,paypal
+ORD-10662,2024-01-23,CUST-1428,Customer_1184,Clothing,Jeans,north,10,1464.43,7.06,13610.41,Returning,Debit Card
+ORD-10663,2025-01-27,CUST-1596,Customer_1700,Clothing,T-Shirt,north,16,208.48,9.7,3012.12,Returning,Debit Card
+ORD-10664,2025-02-24,CUST-1725,Customer_1433,Office Supplies,Paper,north,18,97.54,9.99,1580.32,New,Bank Transfer
+ORD-10665,2024-12-26,CUST-1620,Customer_1961,Electronics,Laptop,East ,17,933.29,9.08,14425.3,Returning,paypal
+ORD-10666,2023-09-28,CUST-1991,Customer_1913,Electronics,Smartphone,East ,6,760.58,27.91,3289.81,Returning,Debit Card
+ORD-10667,2023-07-03,CUST-1324,Customer_1727,Clothing,Jeans,East ,4,476.77,29.36,1347.16,Returning,paypal
+ORD-10668,2025-01-08,CUST-1948,Customer_1440,Office Supplies,Stapler,East ,17,476.39,26.78,5929.82,Returning,Bank Transfer
+ORD-10669,2023-11-06,CUST-1569,Customer_1873,Clothing,T-Shirt, South,5,91.31,5.49,431.49,Returning,paypal
+ORD-10670,2023-12-01,CUST-1722,Customer_1478,Clothing,T-Shirt,West,2,667.86,29.66,939.55,Returning,Bank Transfer
+ORD-10671,2025-10-06,CUST-1115,Customer_1866,furniture ,Desk,East ,3,313.56,8.52,860.53,New,paypal
+ORD-10672,2024-03-10,CUST-1597,Customer_1994,Electronics,Smartphone,West,3,376.77,14.94,961.44,New,paypal
+ORD-10673,2023-02-23,CUST-1291,Customer_1697,Electronics,Monitor,East ,19,1394.43,3.18,25651.66,Returning,Debit Card
+ORD-10674,2023-03-01,CUST-1083,Customer_1471,Clothing,Sweater,East ,20,990.43,9.88,17851.51,,
+ORD-10675,2024-10-27,CUST-1970,Customer_1749,furniture ,Chair,north,10,491.52,1.67,4833.12,New,Bank Transfer
+ORD-10676,2023-07-09,CUST-1408,Customer_1261,furniture ,Chair,West,3,40.56,6.25,114.08,Returning,Bank Transfer
+ORD-10677,31-12-2023,CUST-1662,Customer_1770,furniture ,Desk,East ,0,1203.64,22.08,15006.02,Returning,Debit Card
+ORD-10678,2025-01-05,CUST-1681,Customer_1098,Office Supplies,Pens,West,15,1329.27,14.29,17089.76,Returning,credit card
+ORD-10679,2025-05-15,CUST-1830,Customer_1377,furniture ,Table,West,3,70.25,10.25,189.15,Returning,Debit Card
+ORD-10680,2023-11-14,CUST-1953,Customer_1507,Electronics,Tablet,West,14 units,127.98,24.05,1360.81,Returning,Debit Card
+ORD-10681,2023-09-19,CUST-1700,Customer_1924,Office Supplies,Pens,West,10,857.12,16.53,7154.38,New,credit card
+ORD-10682,2025-11-11,CUST-1435,Customer_1422,Electronics,Monitor,East ,12,389.74,2.45,4562.3,New,credit card
+ORD-10683,2025-08-05,CUST-1183,Customer_1805,furniture ,Table,north,3,$630.21,,1491.14,Returning,Bank Transfer
+ORD-10684,2025-07-10,CUST-1638,Customer_1827,Office Supplies,Stapler, South,7,285.78,22.41,1552.16,Returning,credit card
+ORD-10685,2025-06-07,CUST-1547,Customer_1018,Electronics,Monitor,north,1,265.89,14.31,227.84,Returning,Bank Transfer
+ORD-10686,2024-09-12,CUST-1633,Customer_1832,Office Supplies,Binders,East ,3,196.38,0.42,586.67,New,credit card
+ORD-10687,2024-01-21,CUST-1879,Customer_1027,furniture ,Table, South,8,659.32,18.78,4284.0,New,credit card
+ORD-10688,2024-09-08,CUST-1788,Customer_1474,furniture ,Table,West,1,183.52,27.07,133.84,Returning,Bank Transfer
+ORD-10689,2025-08-23,CUST-1020,Customer_1880,Clothing,Jeans, South,10,858.45,25.02,6436.66,New,paypal
+ORD-10690,2023-01-17,CUST-1105,Customer_1645,Clothing,Sweater,West,19,897.8,16.63,14221.42,Returning,credit card
+ORD-10691,2025-09-25,CUST-1409,Customer_1497,Clothing,Jeans,north,17,38.34,17.29,539.09,New,paypal
+ORD-10692,2025-05-04,CUST-1910,Customer_1484,Electronics,Monitor,East ,15,1049.3,0.62,15641.92,Returning,Debit Card
+ORD-10693,2025-08-19,CUST-1352,Customer_1448,furniture ,Chair,East ,20,1281.65,21.46,20132.16,Returning,Debit Card
+ORD-10694,2024-08-23,CUST-1740,Customer_1728,Clothing,Sweater,East ,16,$1201.64,,14354.31,New,paypal
+ORD-10695,2023-06-26,CUST-1683,Customer_1494,furniture ,Chair, South,6,912.57,,5309.51,Returning,Bank Transfer
+ORD-10696,2024-09-13,CUST-1240,Customer_1214,Electronics,Laptop,East ,9,542.0,4.76,4645.81,New,credit card
+ORD-10697,2024-11-22,CUST-1440,Customer_1116,furniture ,Desk, South,16,394.15,,5662.52,Returning,credit card
+ORD-10698,2024-07-01,CUST-1917,Customer_1154,Electronics,Laptop,West,15,1444.34,22.67,16753.62,New,credit card
+ORD-10699,2023-03-27,CUST-1519,Customer_1107,furniture ,Desk, South,12,243.98,8.76,2671.29,Returning,Bank Transfer
+ORD-10700,2023-07-23,CUST-1157,Customer_1662,Office Supplies,Stapler, South,4,1274.41,13.17,4426.28,Returning,credit card
+ORD-10701,2024-05-17,CUST-1854,Customer_1828,Clothing,Jacket,East ,17,265.18,7.98,4148.32,Returning,paypal
+ORD-10702,2024-05-17,CUST-1155,Customer_1771,Clothing,Jeans, South,14,625.98,12.28,7687.54,Returning,paypal
+ORD-10703,2023-03-02,CUST-1453,Customer_1149,Electronics,Laptop,north,11,479.06,29.46,3717.22,New,Bank Transfer
+ORD-10704,2023-05-06,CUST-1402,Customer_1777,Electronics,Smartphone,north,17,1459.27,12.58,21686.8,Returning,paypal
+ORD-10705,2024-12-05,CUST-1008,Customer_1846,Office Supplies,Pens,West,15,969.38,26.63,10668.51,Returning,paypal
+ORD-10706,2025-04-08,CUST-1794,Customer_1202,Office Supplies,Paper,north,18,508.39,21.75,7160.67,New,paypal
+ORD-10707,2024-03-13,CUST-1095,Customer_1523,Office Supplies,Stapler, South,1,51.56,23.9,39.24,Returning,Debit Card
+ORD-10708,2024-09-14,CUST-1743,Customer_1432,Electronics,Laptop,East ,9,944.21,10.63,7594.56,New,credit card
+ORD-10709,2025-07-08,CUST-1305,Customer_1586,Electronics,Monitor,East ,8,1210.03,29.67,6808.11,New,paypal
+ORD-10710,2024-09-04,CUST-1291,Customer_1682,furniture ,Table, South,4,498.49,17.47,1645.62,,Bank Transfer
+ORD-10711,2023-07-20,CUST-1150,Customer_1728,Clothing,Sweater,north,3,102.67,26.66,225.89,Returning,Debit Card
+ORD-10712,2025-07-02,CUST-1079,Customer_1378,Clothing,Sweater,East ,19,753.25,12.7,12494.16,,Bank Transfer
+ORD-10713,2025-05-03,CUST-1843,Customer_1166,furniture ,Chair,West,15,202.78,21.14,2398.68,New,Debit Card
+ORD-10714,2025-07-21,CUST-1484,Customer_1033,furniture ,Sofa,north,20,1279.95,3.31,24751.67,Returning,paypal
+ORD-10715,2023-03-24,CUST-1535,Customer_1156,Electronics,Tablet,East ,12,461.86,14.58,4734.25,New,Debit Card
+ORD-10716,2025-05-13,CUST-1049,Customer_1959,Office Supplies,Stapler, South,6,1230.5,14.66,6300.65,New,paypal
+ORD-10717,2023-05-19,CUST-1891,Customer_1045,Clothing,Sweater,East ,19,684.04,10.13,11680.19,Returning,Bank Transfer
+ORD-10718,2023-09-29,CUST-1780,Customer_1141,Clothing,Sweater,West,5,1300.85,9.76,5869.44,Returning,Bank Transfer
+ORD-10719,2024-04-21,CUST-1921,Customer_1404,Office Supplies,Paper,West,9,972.42,25.98,6478.07,New,paypal
+ORD-10720,2023-09-11,CUST-1659,Customer_1572,Electronics,Smartphone,north,19,787.41,22.52,11591.62,New,credit card
+ORD-10721,2025-12-25,CUST-1184,Customer_1985,Electronics,Tablet, South,8,1246.24,25.17,7460.49,Returning,credit card
+ORD-10722,2025-12-28,CUST-1621,Customer_1328,Clothing,T-Shirt,West,1 units,516.54,5.42,488.54,New,paypal
+ORD-10723,2025-02-21,CUST-1263,Customer_1093,Electronics,Laptop, South,10 units,224.61,7.67,2073.82,New,Debit Card
+ORD-10724,2024-09-20,CUST-1975,Customer_1417,furniture ,Desk,East ,6,50.49,1.76,297.61,Returning,credit card
+ORD-10725,2024-10-17,CUST-1145,Customer_1422,Office Supplies,Stapler,West,4,$87.3,150.0,324.09,,
+ORD-10726,2025-11-07,CUST-1770,Customer_1516,Clothing,T-Shirt,East ,2,484.32,16.59,807.94,New,Bank Transfer
+ORD-10727,2023-03-01,CUST-1417,Customer_1648,furniture ,Desk,East ,18,1445.58,,20751.3,New,Debit Card
+ORD-10728,2024-09-15,CUST-1581,Customer_1416,Clothing,T-Shirt, South,5,$566.22,29.56,1994.23,New,Bank Transfer
+ORD-10729,2025-07-14,CUST-1042,Customer_1001,Clothing,Jacket, South,1,99.66,27.65,72.1,Returning,paypal
+ORD-10730,2025-02-17,CUST-1359,Customer_1862,furniture ,Sofa,north,6,1111.38,16.89,5542.01,Returning,credit card
+ORD-10731,2025-03-20,CUST-1715,Customer_1125,furniture ,Sofa,West,7,919.56,28.72,4588.24,Returning,paypal
+ORD-10732,2024-06-19,CUST-1770,Customer_1724,Clothing,Jacket, South,11,519.03,13.79,4922.01,Returning,credit card
+ORD-10733,2023-10-01,CUST-1661,Customer_1944,Electronics,Monitor,north,1,1012.33,12.39,886.9,Returning,Bank Transfer
+ORD-10734,2023-06-16,CUST-1806,Customer_1897,Electronics,Laptop,West,4,535.96,24.38%,1621.17,Returning,Bank Transfer
+ORD-10735,2023-12-29,CUST-1859,Customer_1786,Electronics,Laptop,West,12,1405.01,13.34,14610.98,New,credit card
+ORD-99999,2024-07-29,CUST-1696,Customer_1943,Office Supplies,Pens,north,20,941.6,24.25,14265.24,New,Debit Card
+ORD-10737,2025-10-08,CUST-1990,Customer_1371,Electronics,Tablet,West,20,321.54,5.88,6052.67,Returning,credit card
+ORD-10738,2024-07-22,CUST-1582,Customer_1512,Clothing,Jeans, South,19,1011.54,18.09,15742.5,New,credit card
+ORD-10739,2023-09-20,CUST-1763,Customer_1066,furniture ,Sofa, South,17,1096.06,8.23,17099.52,New,paypal
+ORD-10740,2025-07-18,CUST-1002,Customer_1960,Clothing,T-Shirt,East ,14,1268.07,12.21,15585.34,New,Bank Transfer
+ORD-10741,2025-10-11,CUST-1370,Customer_1529,Electronics,Smartphone,north,9,1378.4,15.97,10424.43,Returning,credit card
+ORD-10742,2025-03-13,CUST-1199,Customer_1342,Electronics,Laptop, South,14,1437.09,27.51,14584.45,New,Debit Card
+ORD-10743,2024-11-05,CUST-1318,Customer_1064,Electronics,Laptop,West,14,1214.01,17.78,13974.23,Returning,paypal
+ORD-10744,2024-05-21,CUST-1110,Customer_1484,furniture ,Sofa,north,11,784.32,7.1,8014.97,New,Bank Transfer
+ORD-10745,2023-07-15,CUST-1640,Customer_1457,Electronics,Laptop,north,2,572.32,26.7,839.02,,Debit Card
+ORD-10746,2023-05-07,CUST-1941,Customer_1821,Clothing,T-Shirt,East ,20,943.02,1.97,18488.85,New,credit card
+ORD-10747,2024-08-26,CUST-1870,Customer_1390,Clothing,T-Shirt,West,8,1298.23,23.62,7932.7,New,
+ORD-10748,2025-02-25,CUST-1475,Customer_1814,Clothing,T-Shirt,East ,1,686.57,9.85,618.94,New,credit card
+ORD-10749,2023-07-30,CUST-1012,Customer_1609,Electronics,Smartphone, South,17,391.87,,5820.41,Returning,Debit Card
+ORD-10750,2024-05-12,CUST-1140,Customer_1816,Electronics,Laptop, South,10,880.94,15.39,7453.63,,paypal
+ORD-10751,2023-10-26,CUST-1150,Customer_1480,Office Supplies,Stapler,East ,12,1455.7,15.53,14755.56,New,credit card
+ORD-10752,2024-05-01,CUST-1519,Customer_1838,Electronics,Monitor,East ,7,1465.0,19.22,8283.99,New,credit card
+ORD-10753,2024-11-30,CUST-1193,Customer_1683,Clothing,Sweater,East ,19,853.48,10.07,14583.16,Returning,Bank Transfer
+ORD-10754,2024-11-04,CUST-1166,Customer_1107,Clothing,T-Shirt,West,8,1380.73,19.16,8929.46,New,Bank Transfer
+ORD-10755,2024-03-12,CUST-1244,Customer_1492,Office Supplies,Binders, South,13,284.52,29.7,2600.23,Returning,credit card
+ORD-10756,2023-06-01,CUST-1366,Customer_1030,Electronics,Smartphone,East ,15,299.66,17.57,3705.15,Returning,credit card
+ORD-10757,2023-03-02,CUST-1203,Customer_1202,Office Supplies,Pens, South,9,1081.07,10.19,8738.18,New,Debit Card
+ORD-10758,2024-02-06,CUST-1022,Customer_1180,Office Supplies,Paper,north,5,574.59,23.62,2194.36,New,paypal
+ORD-10759,2024-03-06,CUST-1312,Customer_1467,furniture ,Sofa,East ,6,1412.33,29.31,5990.26,,credit card
+ORD-10760,2023-08-31,CUST-1147,Customer_1903,furniture ,Chair, South,18,573.51,,9163.89,Returning,Debit Card
+ORD-10761,2023-04-05,CUST-1781,Customer_1630,furniture ,Sofa, South,11,378.29,18.88%,3375.56,Returning,Debit Card
+ORD-10762,2025-11-06,CUST-1991,Customer_1598,Clothing,Jeans,north,16,1188.59,18.45,15508.72,,Bank Transfer
+ORD-10763,2025-11-08,CUST-1383,Customer_1510,Clothing,Jeans,East ,12,792.96,14.5,8135.77,Returning,Bank Transfer
+ORD-10764,2024-07-03,CUST-1595,Customer_1410,Electronics,Smartphone,,7,683.6,7.03,4448.8,,paypal
+ORD-10765,2025-05-20,CUST-1910,Customer_1386,furniture ,Sofa,East ,18,136.29,,1900.02,Returning,
+ORD-10766,2025-11-28,CUST-1360,Customer_1235,Electronics,Monitor,East ,-5,682.22,12.98,8311.35,Returning,Bank Transfer
+ORD-10767,2024-10-11,CUST-1279,Customer_1391,Electronics,Smartphone,West,8,405.78,2.28,3172.23,,paypal
+ORD-10768,2025-10-24,CUST-1525,Customer_1559,Electronics,Tablet, South,4,186.7,10.81,666.07,New,paypal
+ORD-10769,2024-02-07,CUST-1691,Customer_1337,Office Supplies,Stapler,East ,7,1061.41,29.94,5205.37,Returning,credit card
+ORD-10770,2024-09-05,CUST-1288,Customer_1842,Office Supplies,Binders,West,19,1139.13,0.36,21565.55,New,Bank Transfer
+ORD-10771,2024-04-11,CUST-1232,Customer_1740,furniture ,Table, South,17,884.64,16.58,12545.43,Returning,Bank Transfer
+ORD-10772,2024-11-28,CUST-1810,Customer_1087,Office Supplies,Pens,West,14,322.28,13.5,3902.81,New,paypal
+ORD-10773,2023-10-12,CUST-1591,Customer_1894,furniture ,Sofa,north,16,1217.5,25.03,14604.16,Returning,Debit Card
+ORD-10774,2025-05-08,CUST-1435,Customer_1702,Clothing,Jacket,East ,19,44.63,23.56,648.19,New,Debit Card
+ORD-10775,2024-11-07,CUST-1581,Customer_1644,Clothing,Sweater, South,13,104.93,11.59,1205.99,Returning,credit card
+ORD-10776,2024-11-04,CUST-1583,Customer_1985,Clothing,Jacket,north,6,165.43,-10.0,827.91,New,Bank Transfer
+ORD-10777,2023-02-24,CUST-1191,Customer_1203,Electronics,Monitor,East ,7,357.23,19.79,2005.74,New,Bank Transfer
+ORD-10778,2023-04-28,CUST-1377,Customer_1530,Electronics,Smartphone,East ,14,592.75,29.69,5834.68,New,Bank Transfer
+ORD-10779,2025-09-06,CUST-1760,Customer_1070,Clothing,Jeans, South,7,471.54,24.54,2490.77,Returning,Debit Card
+ORD-10780,2024-09-27,CUST-1601,Customer_1207,Clothing,Jacket, South,1,1486.72,13.37,1287.95,Returning,
+ORD-10781,2025-12-12,CUST-1336,Customer_1932,Clothing,Sweater,West,19,68.24,2.73,1261.16,Returning,paypal
+ORD-10782,2024-09-01,CUST-1400,Customer_1627,furniture ,Table, South,6,1350.95,22.0,6322.45,Returning,Bank Transfer
+ORD-10783,2024-01-11,CUST-1715,Customer_1582,Electronics,Monitor,north,8,1329.46,4.74,10131.55,Returning,credit card
+ORD-10784,2024-03-20,CUST-1930,Customer_1505,Clothing,T-Shirt,East ,3,1135.54,15.13,2891.2,Returning,Bank Transfer
+ORD-10785,2025-07-12,CUST-1168,Customer_1258,furniture ,Desk,West,1,119.06,20.83,94.26,Returning,Bank Transfer
+ORD-10786,2024-12-04,CUST-1763,Customer_1408,furniture ,Table,north,1,383.4,21.27,301.85,New,paypal
+ORD-10787,2025-08-08,CUST-1496,Customer_1472,Electronics,Laptop, South,15,218.98,24.61,2476.34,New,Debit Card
+ORD-10788,2023-02-06,CUST-1621,Customer_1102,furniture ,Sofa,north,18,1114.76,5.05,19052.36,New,paypal
+ORD-10789,2023-11-11,CUST-1451,Customer_1366,furniture ,Chair,north,5000,99999.99,20.9,4728.3,New,Bank Transfer
+ORD-10790,2024-09-23,CUST-1454,Customer_1053,Electronics,Laptop,West,7,1393.94,11.24,8660.83,New,Debit Card
+ORD-10791,2023-07-07,CUST-1016,Customer_1431,Electronics,Laptop,East ,7,1023.14,1.9,7025.9,New,Debit Card
+ORD-10792,2023-12-09,CUST-1045,Customer_1425,Electronics,Tablet,East ,18,943.91,18.74,13806.38,Returning,Bank Transfer
+ORD-10793,2023-09-05,CUST-1237,Customer_1218,Electronics,Tablet,East ,6,32.34,19.62,155.97,New,Bank Transfer
+ORD-10794,2024-03-11,CUST-1469,Customer_1225,Electronics,Tablet,,2,110.32,6.56,206.17,Returning,Bank Transfer
+ORD-10795,2023-07-28,CUST-1729,Customer_1549,furniture ,Sofa,north,20,493.29,18.93,7998.2,Returning,Debit Card
+ORD-10796,2024-11-11,CUST-1179,Customer_1650,Office Supplies,Binders,north,11,36.3,27.36,290.05,Returning,Bank Transfer
+ORD-10797,2025-11-12,CUST-1655,Customer_1759,furniture ,Desk, South,1,928.36,,678.63,Returning,Debit Card
+ORD-10798,2025-05-27,CUST-1775,Customer_1249,Electronics,Laptop, South,12,753.1,6.06,8489.55,Returning,Debit Card
+ORD-10799,2023-03-19,CUST-1243,Customer_1945,Clothing,Jacket, South,9,483.13,23.61,3321.57,New,Bank Transfer
+ORD-10800,2024-08-13,CUST-1768,Customer_1024,furniture ,Sofa,East ,8,316.67,1.62,2492.32,New,Debit Card
+ORD-10801,2025-02-20,CUST-1533,Customer_1329,furniture ,Table,north,3,1306.1,2.1,3836.02,New,credit card
+ORD-10802,2023-10-17,CUST-1960,Customer_1209,furniture ,Desk, South,19,827.78,23.86,11975.16,New,Debit Card
+ORD-10803,2025-11-05,CUST-1080,Customer_1436,Clothing,Jacket, South,7,374.94,5.29,2485.74,New,paypal
+ORD-10804,2024-08-07,CUST-1590,Customer_1459,furniture ,Sofa,West,3,1427.01,10.79,3819.11,Returning,
+ORD-10805,2025-08-22,CUST-1451,Customer_1432,Clothing,Jeans,West,1,1145.27,12.82,998.45,New,paypal
+ORD-10806,2023-11-09,CUST-1566,Customer_1744,furniture ,Sofa,West,15 units,465.71,8.5,6391.87,Returning,credit card
+ORD-10807,2024-11-13,CUST-1139,Customer_1732,Clothing,Jeans, South,7,16.23,25.85,84.24,Returning,Bank Transfer
+ORD-10808,2025-04-08,CUST-1947,Customer_1425,Clothing,Jacket,West,16,468.64,29.63,5276.51,New,Bank Transfer
+ORD-10809,2023-03-21,CUST-1943,Customer_1127,Clothing,Jeans, South,0,1436.07,23.14,15452.69,Returning,Bank Transfer
+ORD-10810,2025-01-24,CUST-1713,Customer_1059,Clothing,Sweater, South,8,721.81,27.64,4178.41,,credit card
+ORD-10811,2023-10-30,CUST-1267,Customer_1619,Clothing,Jeans,East ,8,907.2,28.55,5185.56,New,credit card
+ORD-10812,2023-08-28,CUST-1789,Customer_1094,Clothing,Sweater,north,17,1365.82,26.28,17117.0,New,Bank Transfer
+ORD-10813,2024-06-01,CUST-1708,Customer_1309,Clothing,Jacket,West,3,172.82,,429.39,Returning,Debit Card
+ORD-10814,2024-07-04,CUST-1766,Customer_1214,Clothing,Jacket,north,6,1226.42,0.05,7354.84,New,Bank Transfer
+ORD-10815,2025-12-11,CUST-1426,Customer_1670,Office Supplies,Binders, South,6,568.23,21.12%,2689.32,New,Bank Transfer
+ORD-10816,2024-01-08,CUST-1514,Customer_1971,Electronics,Monitor, South,6,309.4,22.5,1438.71,New,paypal
+ORD-10817,2025-04-17,CUST-1451,Customer_1641,Electronics,Smartphone,north,10,137.7,,1325.5,New,paypal
+ORD-10818,2023-03-02,CUST-1599,Customer_1240,Clothing,Sweater,north,1,100.97,,78.2,New,credit card
+ORD-10819,2023-07-18,CUST-1216,Customer_1534,Electronics,Monitor,East ,16,715.12,10.11,10285.14,Returning,paypal
+ORD-10820,2025-01-29,CUST-1698,Customer_1911,Office Supplies,Stapler, South,12,1000.97,11.35,10648.32,New,paypal
+ORD-10821,2024-11-07,CUST-1825,Customer_1102,Electronics,Monitor,,5,48.26,,232.4,Returning,Debit Card
+ORD-10822,2025-01-24,CUST-1462,Customer_1633,Clothing,Sweater, South,1,1479.41,28.73,1054.38,Returning,credit card
+ORD-10823,2025-01-07,CUST-1894,Customer_1046,Office Supplies,Binders, South,20,731.96,22.18,11392.23,New,paypal
+ORD-10824,2025-05-26,CUST-1961,Customer_1953,Clothing,T-Shirt,West,10,914.69,21.36,7193.12,New,
+ORD-10825,2025-10-16,CUST-1815,Customer_1089,Office Supplies,Binders, South,15,1433.03,14.47,18385.06,New,Debit Card
+ORD-10826,2024-03-09,CUST-1174,Customer_1771,Electronics,Laptop,West,1,248.75,27.87,179.42,Returning,paypal
+ORD-10827,2024-03-27,CUST-1736,Customer_1263,Clothing,T-Shirt, South,18,953.99,14.76,14637.26,Returning,Debit Card
+ORD-10828,2023-05-13,CUST-1659,Customer_1351,Clothing,Sweater,West,8,343.09,3.47,2649.48,New,credit card
+ORD-10829,2023-07-02,CUST-1348,Customer_1758,furniture ,Desk,East ,5,1281.46,28.62,4573.53,New,paypal
+ORD-10830,2023-05-07,CUST-1604,Customer_1548,furniture ,Table,West,11,1159.21,23.93,9699.92,New,Debit Card
+ORD-10831,2023-08-07,CUST-1404,Customer_1009,Clothing,Jacket, South,10,1257.45,14.99,10689.58,Returning,Debit Card
+ORD-10832,2024-08-03,CUST-1149,Customer_1764,Electronics,Tablet,East ,17 units,1485.6,3.7,24320.76,Returning,Debit Card
+ORD-10833,2025-10-10,CUST-1298,Customer_1721,Clothing,T-Shirt,East ,5,1243.55,6.32,5824.79,New,credit card
+ORD-10834,2024-01-02,CUST-1877,Customer_1499,Clothing,Jacket, South,1,826.43,10.12,742.8,Returning,paypal
+ORD-10835,2025-03-12,CUST-1400,Customer_1073,Office Supplies,Stapler, South,18,596.72,3.93,10318.84,New,paypal
+ORD-10836,2025-07-26,CUST-1670,Customer_1167,furniture ,Table,West,10 units,1346.85,6.29,12621.33,New,credit card
+ORD-10837,2025-01-11,CUST-1743,Customer_1876,Electronics,Smartphone,West,14,1022.37,5.05,13590.36,New,credit card
+ORD-10838,2024/15/30,CUST-1997,Customer_1485,furniture ,Desk,north,17,978.65,17.8,13675.66,New,
+ORD-10839,2024-05-16,CUST-1034,Customer_1121,furniture ,Table,West,10,1035.1,28.64,7386.47,Returning,
+ORD-10840,2025-08-07,CUST-1885,Customer_1837,Clothing,Jacket,,12 units,27.29,3.5,316.02,New,Bank Transfer
+ORD-10841,2025-11-09,CUST-1230,Customer_1023,Clothing,Jacket,north,19,279.83,14.53,4544.24,Returning,paypal
+ORD-10842,2023-09-14,CUST-1101,Customer_1333,Electronics,Smartphone,West,1,596.76,24.52,450.43,Returning,credit card
+ORD-10843,2025-11-28,CUST-1857,Customer_1598,Electronics,Smartphone,north,6,1294.39,20.86,6146.28,New,Bank Transfer
+ORD-10844,2024-10-05,CUST-1125,Customer_1040,furniture ,Chair, South,3,848.12,25.54,1894.53,New,credit card
+ORD-10845,2023-09-13,CUST-1518,Customer_1305,Office Supplies,Pens,West,1,380.02,1.38,374.78,Returning,Bank Transfer
+ORD-10846,2023-10-14,CUST-1590,Customer_1502,Office Supplies,Stapler, South,4,997.3,1.34,3935.74,New,
+ORD-10847,2023-10-18,CUST-1306,Customer_1876,furniture ,Chair, South,19,545.01,3.85,9956.52,Returning,credit card
+ORD-10848,2024-06-06,CUST-1266,Customer_1390,furniture ,Table,West,3,1417.66,20.3,3389.63,New,Debit Card
+ORD-10849,2023-05-25,CUST-1644,Customer_1750,Office Supplies,Pens,East ,19,989.4,24.62,14170.38,New,Bank Transfer
+ORD-10850,2023-11-11,CUST-1323,Customer_1806,Clothing,Sweater,north,20,378.77,8.1,6961.79,New,Bank Transfer
+ORD-10851,2023-05-16,CUST-1337,Customer_1655,Electronics,Tablet,East ,9,228.03,23.94,1560.96,Returning,credit card
+ORD-99999,2023-07-20,CUST-1386,Customer_1992,furniture ,Table,north,4,271.84,21.85,849.77,Returning,Bank Transfer
+ORD-10853,2023-07-15,CUST-1541,Customer_1357,Office Supplies,Stapler,north,2,264.41,28.4,378.64,Returning,Debit Card
+ORD-10854,2024-12-07,CUST-1825,Customer_1759,Clothing,Sweater, South,9,24.15,15.41,183.86,New,Debit Card
+ORD-10855,2023-10-20,CUST-1387,Customer_1581,Office Supplies,Paper,East ,8,1020.54,12.55,7139.7,,Debit Card
+ORD-10856,2025-06-17,CUST-1362,Customer_1817,Clothing,Jacket,,14,785.69,21.55,8629.23,New,paypal
+ORD-10857,2023-06-28,CUST-1970,Customer_1312,Clothing,Jacket,north,3,124.27,7.2,345.97,,Debit Card
+ORD-10858,2023-04-28,CUST-1086,Customer_1761,Office Supplies,Binders,north,14,1018.78,27.97,10273.58,New,Bank Transfer
+ORD-10859,2025-10-16,CUST-1527,Customer_1701,Electronics,Monitor,north,20,293.37,24.94,4404.07,New,Bank Transfer
+ORD-10860,2025-12-30,CUST-1767,Customer_1353,furniture ,Desk,West,6,1015.04,26.46,4478.76,New,Debit Card
+ORD-10861,2023-06-03,CUST-1375,Customer_1859,furniture ,Sofa,north,14,748.31,5.11,9941.0,New,paypal
+ORD-10862,2024-05-26,CUST-1851,Customer_1552,Electronics,Tablet,East ,16,447.38,6.39,6700.68,Returning,Debit Card
+ORD-10863,2024-09-16,CUST-1951,Customer_1955,Electronics,Monitor,West,2,540.06,18.47,880.62,Returning,paypal
+ORD-10864,2024-12-25,CUST-1109,Customer_1005,Office Supplies,Pens,West,12,23.21,12.92,242.54,New,credit card
+ORD-10865,2025-12-19,CUST-1526,Customer_1920,furniture ,Table,north,16,20.3,23.08,249.84,Returning,Debit Card
+ORD-10866,2025-08-21,CUST-1404,Customer_1383,Office Supplies,Stapler,West,6,809.28,8.08,4463.34,Returning,Bank Transfer
+ORD-10867,2023-11-28,CUST-1143,Customer_1362,Clothing,T-Shirt,East ,7,174.89,,1119.56,New,Bank Transfer
+ORD-10868,2025-05-12,CUST-1761,Customer_1339,Electronics,Smartphone, South,16,1439.95,29.49,16244.94,New,Bank Transfer
+ORD-10869,2025-09-28,CUST-1563,Customer_1507,furniture ,Sofa,West,17,1091.73,22.26,14428.09,Returning,Debit Card
+ORD-10870,2023-08-13,CUST-1980,Customer_1110,Electronics,Smartphone, South,12,755.0,23.02,6974.39,New,credit card
+ORD-10871,2024-12-01,CUST-1439,Customer_1999,Electronics,Monitor,West,10,430.51,2.48,4198.33,Returning,Debit Card
+ORD-10872,2023-11-09,CUST-1746,Customer_1523,furniture ,Chair,East ,4,1297.61,29.83,3642.13,New,Bank Transfer
+ORD-10873,2024-02-11,CUST-1485,Customer_1723,Electronics,Smartphone, South,19,947.07,4.46,17191.78,New,Debit Card
+ORD-10874,2025-04-01,CUST-1039,Customer_1280,furniture ,Chair,,1,928.54,2.73,903.19,New,Bank Transfer
+ORD-10875,2025-04-14,CUST-1537,Customer_1313,furniture ,Chair,East ,14,724.0,15.3,8585.19,New,
+ORD-10876,2023-08-14,CUST-1275,Customer_1372,Office Supplies,Stapler,West,8,486.56,1.43,3836.82,New,credit card
+ORD-10877,2023-04-17,CUST-1676,Customer_1762,Office Supplies,Pens,East ,16,427.44,18.2,5594.33,Returning,Debit Card
+ORD-10878,2024-05-31,CUST-1971,Customer_1503,Office Supplies,Stapler,,4,154.36,0.41,614.91,New,paypal
+ORD-10879,2025-01-08,CUST-1759,Customer_1829,Office Supplies,Stapler, South,9,322.95,11.52,2571.72,New,Debit Card
+ORD-10880,2023-09-04,CUST-1042,Customer_1600,furniture ,Chair,West,4,121.57,16.4,406.53,Returning,paypal
+ORD-10881,2025-08-29,CUST-1779,Customer_1206,furniture ,Desk, South,7,633.14,21.35,3485.75,Returning,paypal
+ORD-10882,2025-07-07,CUST-1644,Customer_1734,Electronics,Monitor,,16,634.32,27.94,7313.46,New,Debit Card
+ORD-10883,2024-07-15,CUST-1713,Customer_1990,furniture ,Sofa,north,19,100.58,29.17,1353.58,New,Bank Transfer
+ORD-10884,Not a date,CUST-1701,Customer_1545,Electronics,Smartphone,West,17,582.38,23.38,7585.73,Returning,paypal
+ORD-10885,2024-02-28,CUST-1188,Customer_1003,furniture ,Chair,north,17,688.61,21.23,9221.11,Returning,paypal
+ORD-10886,2024-03-27,CUST-1303,Customer_1725,Office Supplies,Paper, South,8,77.96,7.15,579.09,New,Debit Card
+ORD-10887,2024-07-22,CUST-1949,Customer_1136,Office Supplies,Paper, South,7,806.55,0.04,5643.59,Returning,paypal
+ORD-10888,2024-10-26,CUST-1085,Customer_1969,Office Supplies,Pens,West,20,449.39,29.56,6331.01,New,paypal
+ORD-10889,2024-03-25,CUST-1748,Customer_1988,Office Supplies,Pens,East ,1,810.71,29.36,572.69,,Bank Transfer
+ORD-10890,2024-06-11,CUST-1890,Customer_1641,furniture ,Table, South,11,410.5,17.45,3727.55,Returning,Debit Card
+ORD-10891,2025-07-02,CUST-1237,Customer_1747,Clothing,Jacket, South,16,149.6,5.45,2263.15,New,Debit Card
+ORD-10892,2024-01-22,CUST-1583,Customer_1502,furniture ,Sofa,north,10,252.75,5.33,2392.78,Returning,Debit Card
+ORD-10893,2023-05-23,CUST-1146,Customer_1073,Clothing,Jeans,West,13,159.35,15.8,1744.25,New,credit card
+ORD-10894,2025-02-12,CUST-1393,Customer_1021,Electronics,Laptop,north,5,380.03,2.51,1852.46,New,credit card
+ORD-10895,2023-01-20,CUST-1980,Customer_1810,Electronics,Tablet,north,7,217.45,22.79,1175.25,Returning,Debit Card
+ORD-10896,2024-09-21,CUST-1339,Customer_1490,furniture ,Chair,north,18,1041.14,18.82,15213.55,,credit card
+ORD-10897,2023-04-02,CUST-1105,Customer_1557,Office Supplies,Paper,West,5,11.8,6.73,55.03,New,Bank Transfer
+ORD-10898,2025-02-28,CUST-1150,Customer_1361,Office Supplies,Pens,,4,742.81,29.72,2088.19,New,credit card
+ORD-10899,2024-07-31,CUST-1365,Customer_1078,Office Supplies,Paper,East ,3,1344.42,18.14,3301.63,,Bank Transfer
+ORD-10900,2025-12-22,CUST-1342,Customer_1614,furniture ,Table, South,10,940.89,8.61,8598.79,New,paypal
+ORD-10901,2025-10-19,CUST-1677,Customer_1377,Office Supplies,Paper,,5,1168.9,4.4,5587.34,New,Bank Transfer
+ORD-10902,2024/15/30,CUST-1738,Customer_1815,Clothing,T-Shirt,north,19,646.91,21.8,9611.79,New,credit card
+ORD-10903,2024-10-23,CUST-1130,Customer_1186,Clothing,Jacket,East ,16,641.51,20.8,8129.21,Returning,paypal
+ORD-10904,2023-10-11,CUST-1821,Customer_1966,furniture ,Table,West,18,750.68,16.01,11348.93,New,Bank Transfer
+ORD-10905,2023-06-21,CUST-1594,Customer_1732,Clothing,Jeans,north,8,548.95,6.1,4123.71,New,paypal
+ORD-10906,2025-08-28,CUST-1980,Customer_1136,Electronics,Laptop,East ,12,1274.64,26.0,11318.8,New,paypal
+ORD-10907,2025-07-31,CUST-1147,Customer_1855,Clothing,Jeans, South,8,93.24,4.13,715.11,New,Bank Transfer
+ORD-10908,2023-02-23,CUST-1712,Customer_1988,Clothing,Jacket,north,4,997.49,2.21,3901.78,New,credit card
+ORD-10909,2023-10-28,CUST-1374,Customer_1144,Electronics,Smartphone,north,5000,99999.99,24.41,648.62,New,Debit Card
+ORD-10910,2025-08-20,CUST-1761,Customer_1143,Office Supplies,Binders,West,11,671.52,19.35,5957.39,New,paypal
+ORD-10911,2023-08-16,CUST-1159,Customer_1061,Electronics,Smartphone, South,1,600.62,12.71,524.28,Returning,paypal
+ORD-10912,2025-10-24,CUST-1313,Customer_1726,furniture ,Table, South,9,1459.95,15.65,11083.21,New,Debit Card
+ORD-10913,2025-03-31,CUST-1633,Customer_1057,furniture ,Table, South,18,911.57,2.32,16027.59,Returning,Bank Transfer
+ORD-10914,2024-10-03,CUST-1668,Customer_1657,Clothing,Sweater, South,2,1206.98,19.4,1945.65,New,paypal
+ORD-10915,2023-08-11,CUST-1106,Customer_1079,Office Supplies,Stapler,north,8,430.49,16.25,2884.28,New,Debit Card
+ORD-10916,2023-01-23,CUST-1774,Customer_1931,Office Supplies,Pens, South,2,368.1,,717.43,New,Bank Transfer
+ORD-10917,2023-04-04,CUST-1049,Customer_1322,Electronics,Tablet,north,12,1130.0,28.76,9660.14,New,paypal
+ORD-10918,2025-03-11,CUST-1743,Customer_1364,furniture ,Desk,East ,0,1345.8,15.11,15994.29,New,credit card
+ORD-10919,2025-02-21,CUST-1488,Customer_1600,Electronics,Tablet, South,5,1026.74,2.36,5012.54,New,Debit Card
+ORD-10920,2024-03-17,CUST-1826,Customer_1697,furniture ,Chair,East ,15,1180.17,10.17,15902.2,Returning,Bank Transfer
+ORD-10921,2023-03-23,CUST-1912,Customer_1729,Clothing,Jeans, South,20,914.25,28.74,13029.89,Returning,credit card
+ORD-10922,2023-01-31,CUST-1146,Customer_1784,Office Supplies,Paper,West,4,687.66,5.09,2610.63,Returning,Debit Card
+ORD-10923,2023-05-20,CUST-1286,Customer_1590,Office Supplies,Stapler,north,3,276.99,23.16,638.52,Returning,Bank Transfer
+ORD-10924,2024-06-08,CUST-1781,Customer_1897,Clothing,Jeans,north,19,737.51,10.9,12485.31,Returning,Bank Transfer
+ORD-10925,2025-04-17,CUST-1877,Customer_1634,furniture ,Table,,17,1268.81,28.56,15409.44,Returning,credit card
+ORD-10926,2025-04-26,CUST-1518,Customer_1460,Office Supplies,Paper,north,8,1052.62,16.82,7004.55,New,credit card
+ORD-10927,2024-08-18,CUST-1384,Customer_1162,Clothing,T-Shirt, South,13,1312.5,20.07,13638.06,Returning,Bank Transfer
+ORD-10928,2025-08-17,CUST-1657,Customer_1547,Clothing,T-Shirt,north,6,1100.35,,4785.2,Returning,Bank Transfer
+ORD-10929,2024-02-13,CUST-1411,Customer_1336,Electronics,Tablet,East ,20 units,$734.58,21.07,11596.08,,credit card
+ORD-10930,2024-07-24,CUST-1465,Customer_1039,furniture ,Table, South,7,487.08,0.94,3377.51,Returning,credit card
+ORD-10931,2025-01-10,CUST-1808,Customer_1440,Clothing,Jeans,north,7,1303.35,28.58,6515.97,Returning,paypal
+ORD-10932,2024-05-31,CUST-1650,Customer_1180,Electronics,Smartphone,north,9,613.55,8.95,5027.74,Returning,Bank Transfer
+ORD-10933,2025-12-10,CUST-1219,Customer_1685,Office Supplies,Pens,north,3,1343.49,,3512.15,Returning,Debit Card
+ORD-10934,2024-02-11,CUST-1357,Customer_1964,Clothing,Sweater,West,18,1036.36,4.82,17755.33,Returning,paypal
+ORD-10935,2025-03-07,CUST-1842,Customer_1010,furniture ,Desk, South,11,999.45,24.71,8277.34,,credit card
+ORD-10936,2023-11-05,CUST-1918,Customer_1469,furniture ,Table,,4,1190.11,20.22,3797.88,Returning,credit card
+ORD-10937,2025-07-11,CUST-1965,Customer_1852,furniture ,Table,north,2,$335.75,29.37,474.28,Returning,Debit Card
+ORD-10938,2025-02-12,CUST-1221,Customer_1356,furniture ,Chair,north,12,1222.53,0.49,14598.48,Returning,
+ORD-10939,2025-10-19,CUST-1664,Customer_1466,Clothing,Sweater,East ,12,1244.0,12.78,13020.2,Returning,credit card
+ORD-10940,2023-12-27,CUST-1469,Customer_1438,Office Supplies,Pens, South,18,659.46,8.55,10855.37,Returning,paypal
+ORD-10941,2023-07-23,CUST-1089,Customer_1825,Electronics,Laptop,north,20,1399.42,3.11,27117.96,New,Bank Transfer
+ORD-10942,2025-10-27,CUST-1595,Customer_1825,Electronics,Tablet,West,7,342.09,13.64,2068.0,Returning,credit card
+ORD-10943,2024-02-05,CUST-1876,Customer_1480,Electronics,Tablet,West,14,1362.91,19.35,15388.62,Returning,credit card
+ORD-10944,2025-02-06,CUST-1800,Customer_1229,Office Supplies,Stapler,East ,10,1259.34,23.85,9589.87,Returning,Debit Card
+ORD-10945,2023-01-09,CUST-1921,Customer_1930,Clothing,T-Shirt,,1,238.53,11.23,211.74,Returning,paypal
+ORD-10946,2023-12-16,CUST-1982,Customer_1585,Clothing,Jeans,West,0,928.24,11.8,5730.95,New,Bank Transfer
+ORD-10947,2023-09-21,CUST-1961,Customer_1651,Clothing,Jeans,West,11,780.74,13.12,7461.38,New,Debit Card
+ORD-10948,2025-10-29,CUST-1121,Customer_1646,Clothing,Jacket, South,11,313.61,2.8,3353.12,Returning,credit card
+ORD-10949,2023-11-10,CUST-1028,Customer_1632,Electronics,Monitor,north,5,1475.29,19.03,5972.71,Returning,Debit Card
+ORD-10950,2024-05-05,CUST-1668,Customer_1919,furniture ,Sofa, South,18,1262.28,21.79,17770.13,Returning,paypal
+ORD-10951,2023-04-16,CUST-1281,Customer_1084,furniture ,Desk,north,4,694.1,17.88,2279.98,,Debit Card
+ORD-10952,2024-08-01,CUST-1268,Customer_1916,furniture ,Desk,north,16,1268.49,27.38,14738.84,New,Bank Transfer
+ORD-10953,2023-07-26,CUST-1502,Customer_1814,Electronics,Monitor,north,5000,99999.99,-10.0,22500.35,Returning,Bank Transfer
+ORD-10954,2024-10-04,CUST-1648,Customer_1930,Clothing,Jeans, South,10,25.11,5.36%,237.64,New,credit card
+ORD-10955,2024-12-03,CUST-1355,Customer_1495,Electronics,Smartphone,East ,4,297.34,0.89,1178.77,,Debit Card
+ORD-10956,2024-03-18,CUST-1887,Customer_1373,Electronics,Smartphone,north,11,216.46,2.5,2321.53,New,paypal
+ORD-10957,2024-07-14,CUST-1493,Customer_1204,Electronics,Tablet,,15,1120.34,14.87,14306.18,Returning,Debit Card
+ORD-10958,2024-05-27,CUST-1177,Customer_1202,Office Supplies,Binders,north,19,1191.8,17.63,18652.03,New,Debit Card
+ORD-10959,2025-09-26,CUST-1443,Customer_1904,Clothing,Sweater,East ,11 units,938.14,18.22,8439.32,Returning,Debit Card
+ORD-10960,2024-12-23,CUST-1382,Customer_1919,Electronics,Monitor, South,2,1437.57,7.59,2656.92,Returning,paypal
+ORD-10961,2025-12-22,CUST-1360,Customer_1407,Electronics,Laptop, South,11,649.79,5.58%,6748.85,New,credit card
+ORD-10962,2024-03-16,CUST-1672,Customer_1380,Office Supplies,Pens,East ,4,24.35,20.65,77.29,Returning,Debit Card
+ORD-10963,2025-08-11,CUST-1581,Customer_1814,Office Supplies,Pens,north,13,432.59,6.37,5265.44,New,credit card
+ORD-10964,2024-07-23,CUST-1733,Customer_1622,Electronics,Monitor,West,11,1221.96,5.94,12643.13,New,Bank Transfer
+ORD-10965,2025-10-18,CUST-1047,Customer_1281,Clothing,T-Shirt,north,15,265.0,9.81,3585.05,Returning,Debit Card
+ORD-10966,2023-02-13,CUST-1291,Customer_1018,Electronics,Monitor,East ,5,1264.05,12.08,5556.76,New,paypal
+ORD-10967,2023-02-03,CUST-1071,Customer_1481,Electronics,Monitor,East ,9,482.61,10.37,3893.07,New,paypal
+ORD-10968,2025-10-08,CUST-1627,Customer_1048,Clothing,Jacket,West,16,1274.52,29.01,14476.51,New,paypal
+ORD-10969,2023-07-30,CUST-1029,Customer_1229,Electronics,Laptop, South,4,1490.38,25.84,4421.06,Returning,Debit Card
+ORD-10970,2023-12-15,CUST-1090,Customer_1195,Office Supplies,Paper,north,9,1326.15,1.29,11781.38,New,paypal
+ORD-10971,2023-06-03,CUST-1270,Customer_1337,Clothing,Jacket, South,5,879.35,3.6,4238.47,Returning,Debit Card
+ORD-10972,2025-04-26,CUST-1652,Customer_1457,Electronics,Smartphone,West,16,1464.76,9.66,21172.23,Returning,Debit Card
+ORD-10973,2023-07-08,CUST-1270,Customer_1784,Office Supplies,Paper,East ,18 units,1254.96,7.27,20947.04,New,credit card
+ORD-10974,2023-06-03,CUST-1995,Customer_1506,Electronics,Smartphone,,7,707.54,11.55,4380.73,Returning,
+ORD-10975,2024-11-28,CUST-1213,Customer_1833,Office Supplies,Stapler,West,5,1273.23,3.17,6164.34,New,Debit Card
+ORD-10976,2025-01-14,CUST-1394,Customer_1998,Clothing,Jeans,West,7,$112.27,12.69,686.16,Returning,credit card
+ORD-10977,2023-10-29,CUST-1472,Customer_1897,Electronics,Laptop, South,1,1342.21,5.61,1266.91,New,Bank Transfer
+ORD-10978,2025-12-23,CUST-1463,Customer_1360,Office Supplies,Paper,north,12 units,652.9,4.52,7480.67,Returning,paypal
+ORD-10979,2023-04-19,CUST-1451,Customer_1279,Office Supplies,Paper,north,13,1100.68,12.68,12494.48,Returning,Debit Card
+ORD-10980,2025-04-04,CUST-1180,Customer_1608,Office Supplies,Binders,West,4,1024.93,19.39,3304.78,New,Debit Card
+ORD-10981,2023-08-24,CUST-1054,Customer_1916,Electronics,Tablet, South,3,802.88,8.26,2209.69,Returning,Bank Transfer
+ORD-10982,2025-03-15,CUST-1103,Customer_1225,Office Supplies,Binders, South,6,1180.73,10.43,6345.48,Returning,paypal
+ORD-10983,2023-01-07,CUST-1096,Customer_1189,Clothing,Jacket, South,6,479.52,2.08,2817.28,New,paypal
+ORD-10984,2025-07-21,CUST-1145,Customer_1985,Electronics,Monitor,West,11,41.03,29.23,319.41,New,
+ORD-10985,2023-01-20,CUST-1608,Customer_1360,Clothing,T-Shirt,West,-5,714.13,1.36,5635.34,New,paypal
+ORD-10986,2024-04-12,CUST-1537,Customer_1515,furniture ,Chair,north,4,463.86,22.09,1445.57,Returning,Bank Transfer
+ORD-10987,2024-12-19,CUST-1558,Customer_1263,Clothing,Jacket,East ,15,30.21,10.58,405.21,Returning,Bank Transfer
+ORD-10988,2023-08-19,CUST-1276,Customer_1702,Electronics,Smartphone,West,8,992.46,4.25,7602.24,Returning,credit card
+ORD-10989,2024-05-15,CUST-1591,Customer_1758,Clothing,Jacket, South,3,298.82,28.64,639.71,New,paypal
+ORD-10990,2025-07-09,CUST-1981,Customer_1897,furniture ,Sofa,East ,11,592.63,12.52,5702.76,Returning,paypal
+ORD-10991,2024-01-26,CUST-1042,Customer_1593,Office Supplies,Paper,West,15,854.33,23.78,9767.55,Returning,paypal
+ORD-10992,2023-08-14,CUST-1992,Customer_1008,Clothing,Jeans,West,5,789.55,8.69,3604.69,New,paypal
+ORD-10993,2025-09-24,CUST-1295,Customer_1066,Office Supplies,Paper,West,2,333.81,24.76,502.32,New,credit card
+ORD-10994,2025-09-27,CUST-1313,Customer_1005,Clothing,Jacket,north,2,384.64,10.51,688.43,Returning,Debit Card
+ORD-10995,2023-06-26,CUST-1730,Customer_1277,furniture ,Chair,West,19,1378.21,8.72,23902.57,New,Bank Transfer
+ORD-10996,2024-12-27,CUST-1254,Customer_1831,Clothing,Sweater,West,4,1340.62,27.61,3881.9,,Debit Card
+ORD-10997,2025-06-11,CUST-1695,Customer_1896,Office Supplies,Pens, South,9,212.18,16.63,1592.05,Returning,paypal
+ORD-10998,2023-06-25,CUST-1304,Customer_1580,Clothing,Jeans,West,14,153.1,15.8,1804.74,Returning,paypal
+ORD-10999,2025-08-17,CUST-1362,Customer_1437,Clothing,Sweater,West,15,51.23,16.77,639.58,Returning,credit card
+ORD-11000,2023-10-15,CUST-1629,Customer_1928,Office Supplies,Pens,East ,5,935.13,27.0,3413.22,Returning,credit card
+ORD-11001,2025-03-15,CUST-1128,Customer_1412,Electronics,Monitor,West,2,136.14,8.11,250.2,New,paypal
+ORD-11002,2023-07-19,CUST-1841,Customer_1297,Clothing,Jacket,north,4,1113.3,20.23,3552.32,New,Debit Card
+ORD-11003,2025-11-23,CUST-1147,Customer_1575,Clothing,Jeans, South,5,458.33,9.33,2077.84,New,Bank Transfer
+ORD-11004,2024-02-16,CUST-1117,Customer_1068,Electronics,Smartphone,north,17,154.33,,2462.78,Returning,credit card
+ORD-11005,2025-11-01,CUST-1454,Customer_1400,Electronics,Laptop,East ,13,730.74,5.52,8975.24,New,paypal
+ORD-11006,2025-06-18,CUST-1879,Customer_1673,Electronics,Monitor, South,1,285.36,,215.28,New,Debit Card
+ORD-11007,2025-11-13,CUST-1759,Customer_1716,furniture ,Table,West,10,441.28,3.0,4280.42,Returning,paypal
+ORD-11008,2024-07-17,CUST-1400,Customer_1395,Electronics,Monitor,West,14,230.77,8.5,2956.16,New,Bank Transfer
+ORD-11009,2023-01-23,CUST-1594,Customer_1310,Electronics,Monitor,north,12,1444.57,14.04,14901.03,Returning,paypal
+ORD-11010,2023-01-19,CUST-1162,Customer_1366,furniture ,Sofa,West,17,103.52,19.68,1413.5,Returning,paypal
+ORD-11011,2025-07-30,CUST-1732,Customer_1879,furniture ,Sofa,East ,13,111.63,,1085.78,Returning,Bank Transfer
+ORD-11012,2025-08-24,CUST-1620,Customer_1674,furniture ,Sofa, South,11,887.39,17.42,8060.87,Returning,credit card
+ORD-11013,2023-04-03,CUST-1030,Customer_1872,furniture ,Chair,,4,754.16,20.38,2401.85,Returning,Debit Card
+ORD-11014,2024-04-29,CUST-1107,Customer_1921,furniture ,Table,West,3,102.27,7.51,283.77,New,credit card
+ORD-11015,2025-06-23,CUST-1781,Customer_1383,Electronics,Smartphone,East ,4,1051.1,11.33,3728.04,New,Debit Card
+ORD-11016,2024-06-01,CUST-1502,Customer_1448,Office Supplies,Pens, South,6,656.75,15.86,3315.54,,credit card
+ORD-11017,2023-02-19,CUST-1644,Customer_1982,Electronics,Smartphone,north,5,1341.0,10.79,5981.53,Returning,credit card
+ORD-11018,2024-11-28,CUST-1189,Customer_1698,Clothing,Jeans, South,19,1243.09,15.03,20068.82,Returning,Debit Card
+ORD-11019,2023-05-18,CUST-1449,Customer_1437,Clothing,T-Shirt,,5,1175.76,8.95,5352.65,New,Bank Transfer
+ORD-11020,2024-04-17,CUST-1052,Customer_1615,Office Supplies,Paper, South,10,1384.19,7.54,12798.22,Returning,credit card
+ORD-11021,2023-11-20,CUST-1991,Customer_1294,Electronics,Smartphone,East ,13,931.78,16.38,10129.01,New,Bank Transfer
+ORD-11022,2024-06-22,CUST-1668,Customer_1030,Electronics,Tablet,West,9,-100.0,26.64,2038.56,New,Debit Card
+ORD-11023,2024-02-23,CUST-1560,Customer_1836,Office Supplies,Paper, South,16,118.64,28.44,1358.38,New,paypal
+ORD-11024,2023-05-25,CUST-1972,Customer_1426,Electronics,Monitor, South,9,1087.76,3.12,9484.4,Returning,Debit Card
+ORD-11025,2024-12-18,CUST-1441,Customer_1489,Office Supplies,Pens,north,2,49.27,23.45,75.43,New,Bank Transfer
+ORD-11026,2023-02-07,CUST-1565,Customer_1493,Electronics,Monitor,West,5,650.28,12.81,2834.9,New,credit card
+ORD-11027,2025-06-15,CUST-1120,Customer_1918,Office Supplies,Stapler, South,11,660.42,1.74,7138.22,New,credit card
+ORD-11028,2023-01-21,CUST-1232,Customer_1422,Electronics,Laptop, South,2,124.15,3.8,238.86,New,paypal
+ORD-11029,2023-03-31,CUST-1321,Customer_1358,furniture ,Sofa, South,20,602.75,19.73,9676.55,New,credit card
+ORD-11030,2024-05-27,CUST-1960,Customer_1556,furniture ,Table,,8,670.88,9.08,4879.71,Returning,paypal
+ORD-11031,2024-05-15,CUST-1539,Customer_1914,Office Supplies,Stapler,north,2,526.49,12.33,923.15,Returning,paypal
+ORD-11032,2023-06-10,CUST-1208,Customer_1933,furniture ,Chair,East ,18,324.05,,5181.37,New,credit card
+ORD-11033,2024-04-26,CUST-1715,Customer_1450,Clothing,T-Shirt,north,16,1256.12,8.11,18467.98,Returning,paypal
+ORD-11034,2023-06-23,CUST-1061,Customer_1285,Clothing,Sweater,north,13,583.15,1.33,7480.12,,Bank Transfer
+ORD-11035,2024-01-13,CUST-1675,Customer_1441,Electronics,Tablet,north,18,1146.86,28.12,14838.53,Returning,paypal
+ORD-11036,2024-03-19,CUST-1775,Customer_1028,Office Supplies,Binders,West,2,1213.02,16.6,2023.32,Returning,Bank Transfer
+ORD-11037,2025-05-18,CUST-1586,Customer_1736,Office Supplies,Pens,West,15,1120.99,27.74,12150.41,New,credit card
+ORD-11038,2024-07-28,CUST-1818,Customer_1698,Office Supplies,Paper, South,18,450.78,17.13,6724.1,New,paypal
+ORD-11039,2025-01-10,CUST-1275,Customer_1675,Office Supplies,Paper,north,10,856.98,9.63,7744.53,Returning,Debit Card
+ORD-11040,2025-06-27,CUST-1473,Customer_1017,Clothing,T-Shirt,West,2,$1449.17,14.41,2480.69,New,Bank Transfer
+ORD-11041,2023-04-30,CUST-1593,Customer_1961,Electronics,Tablet,East ,3,666.25,7.74,1844.05,Returning,paypal
+ORD-11042,2025-10-10,CUST-1130,Customer_1232,furniture ,Chair,north,8,180.53,1.16,1427.49,Returning,paypal
+ORD-11043,2023-03-27,CUST-1566,Customer_1734,furniture ,Desk,East ,9,34.02,25.35,228.56,Returning,
+ORD-11044,2024-04-25,CUST-1358,Customer_1111,Electronics,Monitor,north,17,125.4,,2001.33,Returning,Bank Transfer
+ORD-11045,2023-05-27,CUST-1657,Customer_1436,Office Supplies,Pens,north,11,914.38,10.81,8970.89,Returning,paypal
+ORD-11046,2025-08-21,CUST-1965,Customer_1996,Office Supplies,Paper, South,12,76.47,27.91,661.53,New,credit card
+ORD-11047,2024-03-09,CUST-1827,Customer_1320,Office Supplies,Pens,,19,58.57,21.79,870.34,Returning,credit card
+ORD-99999,2023-06-08,CUST-1981,Customer_1957,furniture ,Table,north,17,1199.33,18.21,16675.84,Returning,paypal
+ORD-11049,2024-07-05,CUST-1199,Customer_1856,Office Supplies,Pens,,8,1200.52,29.32,6788.22,New,Bank Transfer
+ORD-11050,2024-10-06,CUST-1766,Customer_1995,Electronics,Smartphone,West,14,549.2,10.56,6876.86,New,paypal
+ORD-11051,2025-09-18,CUST-1619,Customer_1235,Clothing,Sweater, South,19,1243.45,29.6,16632.39,New,Bank Transfer
+ORD-11052,2023-10-10,CUST-1620,Customer_1266,Office Supplies,Stapler,East ,4,131.44,12.63,459.36,New,Bank Transfer
+ORD-11053,2024-02-10,CUST-1921,Customer_1184,Clothing,T-Shirt, South,4,633.75,22.97,1952.71,Returning,credit card
+ORD-11054,2023-09-16,CUST-1890,Customer_1034,Clothing,T-Shirt, South,3,207.24,26.01,460.01,Returning,Bank Transfer
+ORD-11055,2024-12-26,CUST-1130,Customer_1411,furniture ,Sofa,north,11,1347.17,26.95,10825.18,New,credit card
+ORD-11056,2023-06-01,CUST-1756,Customer_1942,Office Supplies,Binders,West,15,1113.64,13.07,14521.31,Returning,Debit Card
+ORD-11057,2024-01-11,CUST-1741,Customer_1784,Electronics,Smartphone,north,19,893.64,20.22,13545.97,Returning,
+ORD-11058,2024-10-18,CUST-1449,Customer_1180,Office Supplies,Paper, South,10,745.01,1.45,7342.07,Returning,
+ORD-11059,2024-10-23,CUST-1393,Customer_1326,furniture ,Chair,north,7,651.5,8.35,4179.7,Returning,credit card
+ORD-11060,2024-12-12,CUST-1291,Customer_1169,Electronics,Tablet,East ,16,663.99,26.56,7802.15,Returning,paypal
+ORD-11061,2023-08-06,CUST-1946,Customer_1237,Office Supplies,Pens,north,7,832.72,15.26,4939.53,New,credit card
+ORD-11062,2023-03-23,CUST-1982,Customer_1912,furniture ,Desk,West,1,560.62,8.46,513.19,Returning,
+ORD-11063,2025-12-02,CUST-1129,Customer_1850,Clothing,Jacket,north,4,672.16,12.97,2339.92,Returning,credit card
+ORD-11064,2023-10-08,CUST-1285,Customer_1749,Electronics,Tablet,north,8,1093.77,9.81,7891.77,Returning,paypal
+ORD-11065,2025-07-17,CUST-1645,Customer_1753,Electronics,Tablet,north,14,159.65,21.15,1762.38,Returning,Debit Card
+ORD-11066,2023-03-14,CUST-1971,Customer_1649,Electronics,Smartphone, South,19,570.55,28.29,7773.69,New,paypal
+ORD-11067,2025-08-20,CUST-1155,Customer_1496,furniture ,Table,East ,5,305.87,26.28,1127.44,New,credit card
+ORD-11068,2025-06-08,CUST-1068,Customer_1502,furniture ,Chair,north,14,1035.09,18.4,11824.87,New,paypal
+ORD-11069,2025-09-18,CUST-1543,Customer_1672,furniture ,Sofa, South,10,1005.28,14.71,8574.03,Returning,paypal
+ORD-11070,2025-09-12,CUST-1302,Customer_1098,furniture ,Desk,East ,14,1454.35,9.76,18373.68,Returning,credit card
+ORD-11071,31-12-2023,CUST-1475,Customer_1979,Office Supplies,Paper,East ,13,1060.18,23.21,10583.46,Returning,Bank Transfer
+ORD-11072,2025-04-23,CUST-1703,Customer_1240,Electronics,Tablet,,17,330.51,25.53,4184.22,Returning,credit card
+ORD-11073,2024-10-23,CUST-1267,Customer_1691,Office Supplies,Binders,,15,643.55,7.82,8898.37,New,paypal
+ORD-11074,2025-09-21,CUST-1745,Customer_1224,Office Supplies,Paper,East ,15,620.62,17.18,7709.96,New,Debit Card
+ORD-11075,2023-08-14,CUST-1970,Customer_1991,Office Supplies,Pens,north,1,1205.6,2.71,1172.93,Returning,paypal
+ORD-11076,2023-05-10,CUST-1670,Customer_1050,furniture ,Sofa, South,6,1258.84,11.87,6656.49,New,paypal
+ORD-11077,2023-11-27,CUST-1932,Customer_1382,Office Supplies,Binders, South,18,1102.67,28.2,14250.91,New,credit card
+ORD-11078,2025-12-14,CUST-1104,Customer_1513,Clothing,Sweater,north,6,431.8,0.73,2571.89,New,credit card
+ORD-11079,2024-07-11,CUST-1767,Customer_1126,Clothing,Sweater, South,9,1294.36,2.3,11381.31,Returning,credit card
+ORD-11080,2023-01-31,CUST-1760,Customer_1850,furniture ,Desk,West,7,1248.89,-10.0,6488.48,Returning,Bank Transfer
+ORD-11081,2025-11-15,CUST-1761,Customer_1023,Office Supplies,Stapler,West,7,158.52,29.08,786.96,Returning,Bank Transfer
+ORD-11082,2024-08-19,CUST-1439,Customer_1095,furniture ,Table,East ,16,433.79,,5476.86,New,Bank Transfer
+ORD-11083,2023-02-05,CUST-1508,Customer_1745,Clothing,Jacket,north,15,343.85,29.26,3648.59,Returning,Debit Card
+ORD-11084,2025-07-04,CUST-1378,Customer_1488,Electronics,Tablet,East ,5,1216.42,29.27,4301.87,New,Debit Card
+ORD-11085,2024-03-01,CUST-1885,Customer_1964,Clothing,Jeans,north,5,610.76,,2286.07,New,credit card
+ORD-11086,2025-10-07,CUST-1258,Customer_1421,Office Supplies,Stapler, South,2,$488.95,16.96,812.05,Returning,credit card
+ORD-11087,2024-07-03,CUST-1706,Customer_1214,Clothing,Sweater,East ,8,489.54,21.27,3083.32,New,credit card
+ORD-11088,2025-05-21,CUST-1716,Customer_1079,Clothing,Jeans,north,6,784.71,3.64,4536.88,New,Bank Transfer
+ORD-11089,2023-08-21,CUST-1039,Customer_1906,Clothing,Sweater, South,17,735.92,22.47,9699.5,Returning,Bank Transfer
+ORD-11090,2023-01-19,CUST-1303,Customer_1120,Clothing,Jacket,East ,17,490.36,26.69,6111.21,New,Debit Card
+ORD-11091,2024/15/30,CUST-1535,Customer_1701,furniture ,Sofa,East ,16,699.69,28.09,8050.35,New,Debit Card
+ORD-11092,2025-12-09,CUST-1732,Customer_1849,Clothing,T-Shirt,East ,5000,99999.99,,3331.42,New,paypal
+ORD-11093,2024-01-20,CUST-1204,Customer_1710,Electronics,Monitor,East ,4,101.05,14.06,347.37,New,credit card
+ORD-11094,2024-12-18,CUST-1651,Customer_1572,furniture ,Sofa,north,7,419.13,24.62,2211.58,Returning,paypal
+ORD-11095,2025-01-22,CUST-1639,Customer_1785,Clothing,Jacket, South,3,893.03,3.09,2596.31,New,paypal
+ORD-11096,2024-01-01,CUST-1269,Customer_1577,Electronics,Smartphone,West,11,867.73,25.6,7101.5,Returning,Bank Transfer
+ORD-11097,2024-03-04,CUST-1172,Customer_1002,furniture ,Chair,north,20,228.27,4.94,4339.87,New,paypal
+ORD-11098,2023-06-09,CUST-1917,Customer_1993,Electronics,Smartphone,West,14,1000.61,9.81,12634.3,New,Debit Card
+ORD-11099,2025-03-16,CUST-1386,Customer_1792,Clothing,Sweater,East ,10,1259.59,9.51,11398.03,New,Debit Card
+ORD-11100,2023-12-07,CUST-1968,Customer_1648,Office Supplies,Pens,West,18,668.05,20.85,9517.71,Returning,credit card
+ORD-11101,2025-06-10,CUST-1667,Customer_1356,furniture ,Desk,East ,15,1158.41,10.38,15572.51,Returning,Debit Card
+ORD-11102,2024-01-27,CUST-1391,Customer_1383,furniture ,Desk, South,15,547.88,5.85,7737.44,Returning,paypal
+ORD-11103,2023-07-12,CUST-1932,Customer_1377,Office Supplies,Paper,East ,2,974.35,,1573.58,Returning,credit card
+ORD-11104,2024-06-02,CUST-1280,Customer_1640,Electronics,Laptop,West,20,952.04,14.71,16239.9,Returning,credit card
+ORD-11105,2023-03-20,CUST-1378,Customer_1029,furniture ,Chair, South,3,635.16,25.37,1422.06,New,Bank Transfer
+ORD-11106,2023-05-08,CUST-1321,Customer_1099,Office Supplies,Pens,north,11,1257.54,25.45,10312.46,Returning,Debit Card
+ORD-11107,2025-01-20,CUST-1528,Customer_1014,Clothing,Sweater,north,3,297.48,22.84,688.61,New,paypal
+ORD-11108,2023-06-21,CUST-1176,Customer_1454,Electronics,Tablet, South,17,619.78,,8528.05,New,paypal
+ORD-11109,2024-07-14,CUST-1574,Customer_1359,Electronics,Tablet,West,19,1255.8,2.58,23244.61,Returning,credit card
+ORD-11110,2023-08-27,CUST-1940,Customer_1092,furniture ,Desk, South,11,890.81,28.97,6960.17,New,credit card
+ORD-99999,2024-03-21,CUST-1653,Customer_1383,Clothing,T-Shirt, South,10,1257.59,19.27,10152.52,New,Debit Card
+ORD-11112,2024-09-27,CUST-1054,Customer_1388,Office Supplies,Pens,East ,5,851.91,12.42,3730.51,New,paypal
+ORD-11113,2024-02-13,CUST-1181,Customer_1302,Office Supplies,Binders,East ,3,739.93,17.36,1834.43,Returning,Bank Transfer
+ORD-11114,2023-12-16,CUST-1037,Customer_1972,Clothing,Jeans, South,14,-100.0,,5581.98,Returning,Debit Card
+ORD-11115,2024-12-01,CUST-1716,Customer_1991,Office Supplies,Paper, South,9,335.2,7.83,2780.58,New,Debit Card
+ORD-11116,2025-08-31,CUST-1143,Customer_1478,Office Supplies,Stapler,West,19,1352.9,9.67,23219.42,New,paypal
+ORD-11117,2023-01-17,CUST-1162,Customer_1431,Clothing,Jacket,East ,4,288.8,10.74,1031.13,,Bank Transfer
+ORD-11118,2024-01-17,CUST-1770,Customer_1022,Clothing,Sweater,West,13,715.62,7.31,8623.01,Returning,paypal
+ORD-11119,2025-09-15,CUST-1694,Customer_1410,Office Supplies,Paper, South,17,170.7,,2531.04,Returning,Bank Transfer
+ORD-11120,2023-02-28,CUST-1167,Customer_1524,furniture ,Sofa, South,19,1130.26,3.9,20637.42,Returning,credit card
+ORD-11121,2023-07-05,CUST-1316,Customer_1811,furniture ,Sofa,West,13,256.36,0.03,3331.68,New,Debit Card
+ORD-11122,2023-12-19,CUST-1308,Customer_1314,Electronics,Smartphone, South,7,660.46,21.72,3619.06,New,paypal
+ORD-11123,2023-01-11,CUST-1488,Customer_1163,Office Supplies,Paper,West,18,1033.31,20.96,14701.11,Returning,Bank Transfer
+ORD-11124,2025-08-07,CUST-1723,Customer_1248,Electronics,Monitor, South,11,1146.94,4.01,12110.42,Returning,paypal
+ORD-11125,2025-05-19,CUST-1611,Customer_1403,Electronics,Tablet,West,19,50.08,26.57,698.7,New,Debit Card
+ORD-11126,2025-01-25,CUST-1370,Customer_1348,Electronics,Monitor,north,8,215.74,5.64,1628.58,,paypal
+ORD-11127,2025-06-10,CUST-1095,Customer_1347,Clothing,Jeans,West,5,434.6,11.6,1920.93,Returning,credit card
+ORD-11128,2024-06-18,CUST-1981,Customer_1977,Clothing,Jeans, South,13,1026.69,-10.0,10006.22,Returning,credit card
+ORD-11129,2024-12-10,CUST-1702,Customer_1750,Electronics,Monitor,north,6,485.35,17.24,2410.05,Returning,Bank Transfer
+ORD-11130,2023-01-24,CUST-1497,Customer_1669,Clothing,Sweater,north,10,643.22,22.26,5000.39,New,Bank Transfer
+ORD-11131,2025-10-25,CUST-1381,Customer_1799,Clothing,Jacket,East ,4,1180.39,29.42,3332.48,Returning,credit card
+ORD-11132,2023-11-04,CUST-1007,Customer_1345,Office Supplies,Pens,West,14,82.33,8.45,1055.22,New,Bank Transfer
+ORD-11133,2025-07-31,CUST-1375,Customer_1051,Office Supplies,Stapler,West,11,1015.74,23.01,8602.2,New,paypal
+ORD-11134,2024-01-02,CUST-1300,Customer_1365,Clothing,T-Shirt,West,11,453.55,1.07,4935.67,New,paypal
+ORD-11135,2023-03-16,CUST-1544,Customer_1756,Clothing,Jeans, South,3,807.13,3.78,2329.86,New,Bank Transfer
+ORD-11136,2025-06-01,CUST-1914,Customer_1281,Office Supplies,Binders, South,17,857.91,1.22,14406.54,Returning,paypal
+ORD-11137,2023-03-20,CUST-1150,Customer_1623,Electronics,Monitor,north,11,1391.89,22.48,11868.92,Returning,Bank Transfer
+ORD-11138,2023-02-15,CUST-1188,Customer_1973,Office Supplies,Paper,West,4,1192.53,17.13,3953.0,Returning,Debit Card
+ORD-11139,2023-04-11,CUST-1383,Customer_1587,Clothing,Jeans,West,9,1122.84,23.35%,7745.91,Returning,credit card
+ORD-11140,2025-03-27,CUST-1931,Customer_1185,Office Supplies,Stapler,north,14,318.63,23.46,3414.31,New,paypal
+ORD-11141,2024-06-30,CUST-1473,Customer_1613,Office Supplies,Paper, South,8,36.93,9.74,266.66,,paypal
+ORD-11142,2025-08-01,CUST-1602,Customer_1430,Office Supplies,Binders,West,18,28.73,10.22,464.29,Returning,
+ORD-11143,2023-11-07,CUST-1473,Customer_1874,Clothing,Jeans, South,13,390.98,0.97,5033.44,New,Bank Transfer
+ORD-11144,2024-12-08,CUST-1085,Customer_1212,Office Supplies,Stapler,East ,11,682.73,14.02,6457.12,New,Debit Card
+ORD-11145,2024-12-21,CUST-1578,Customer_1441,Clothing,T-Shirt,East ,18,1118.64,29.69,14157.28,Returning,Debit Card
+ORD-11146,2025-02-14,CUST-1621,Customer_1971,Electronics,Laptop,West,7,324.84,3.32,2198.39,Returning,Debit Card
+ORD-11147,2023-11-22,CUST-1785,Customer_1796,Clothing,Sweater,East ,7,633.09,17.98,3634.82,Returning,
+ORD-11148,2023-08-05,CUST-1680,Customer_1905,Office Supplies,Binders, South,13,747.3,13.92,8362.59,Returning,Debit Card
+ORD-11149,2023-12-30,CUST-1409,Customer_1295,Electronics,Tablet,West,6,1028.19,2.95,5987.15,Returning,Bank Transfer
+ORD-11150,2025-04-20,CUST-1193,Customer_1651,Electronics,Smartphone, South,20,933.68,29.97,13077.12,Returning,credit card
+ORD-11151,2024-10-27,CUST-1624,Customer_1255,furniture ,Table,north,12,43.85,18.04,431.27,Returning,Debit Card
+ORD-11152,2023-11-27,CUST-1468,Customer_1377,furniture ,Chair,West,5000,99999.99,8.79,3133.99,New,Debit Card
+ORD-11153,2025-08-02,CUST-1470,Customer_1250,Clothing,Jeans, South,15,755.32,3.33,10952.52,Returning,Debit Card
+ORD-11154,2024-05-16,CUST-1473,Customer_1739,Electronics,Laptop,north,14,1301.92,29.87,12782.51,Returning,
+ORD-11155,2025-05-04,CUST-1980,Customer_1266,Electronics,Laptop,West,16,1243.35,1.79,19537.5,Returning,credit card
+ORD-11156,2025-01-14,CUST-1409,Customer_1733,Clothing,Sweater,north,4,227.52,7.87,838.46,New,Debit Card
+ORD-11157,2025-01-20,CUST-1422,Customer_1672,Office Supplies,Pens, South,16,323.03,2.91,5018.08,New,Bank Transfer
+ORD-11158,2025-10-03,CUST-1770,Customer_1250,Office Supplies,Stapler,East ,15,502.69,13.51,6521.65,Returning,paypal
+ORD-11159,2023-03-15,CUST-1779,Customer_1143,furniture ,Sofa,,8,1321.45,16.91%,8783.94,Returning,paypal
+ORD-11160,2023-11-21,CUST-1581,Customer_1649,Office Supplies,Binders,West,10,240.12,24.16,1821.07,New,Debit Card
+ORD-11161,2024-08-21,CUST-1879,Customer_1393,Office Supplies,Pens,north,7,879.01,,5879.26,New,paypal
+ORD-11162,2025-01-15,CUST-1738,Customer_1520,Clothing,Sweater, South,12,969.34,17.61,9583.67,Returning,paypal
+ORD-11163,2024/15/30,CUST-1886,Customer_1948,Clothing,Jeans,West,6,731.16,11.4,3886.85,New,paypal
+ORD-11164,2024-04-05,CUST-1316,Customer_1211,furniture ,Chair,East ,20,1169.24,23.68,17847.28,New,paypal
+ORD-11165,2025-10-18,CUST-1470,Customer_1583,Electronics,Smartphone, South,12,999.72,11.95,10563.04,New,paypal
+ORD-11166,2025-11-05,CUST-1068,Customer_1277,Electronics,Laptop,West,19,789.19,7.34,13894.01,New,Debit Card
+ORD-11167,2024-04-12,CUST-1706,Customer_1734,Clothing,Jeans,north,20,405.99,8.32,7444.23,New,credit card
+ORD-11168,2023-09-29,CUST-1535,Customer_1310,Electronics,Smartphone,,8,882.66,17.44,5829.79,Returning,credit card
+ORD-11169,2023-04-15,CUST-1326,Customer_1808,Electronics,Smartphone,West,4,668.43,14.28,2291.91,New,Debit Card
+ORD-11170,2025-09-24,CUST-1307,Customer_1582,Electronics,Monitor,north,15,1168.32,5.84,16501.35,Returning,credit card
+ORD-11171,2024-05-30,CUST-1772,Customer_1416,Office Supplies,Binders, South,11,765.87,15.43,7124.66,Returning,paypal
+ORD-11172,2025-12-25,CUST-1254,Customer_1349,Office Supplies,Stapler,West,4,1466.07,28.37,4200.58,Returning,credit card
+ORD-11173,2024-10-15,CUST-1914,Customer_1997,Clothing,Sweater, South,6,107.68,12.96,562.35,Returning,credit card
+ORD-11174,2025-06-26,CUST-1350,Customer_1653,furniture ,Chair,north,8,327.69,15.05,2226.98,Returning,Bank Transfer
+ORD-11175,2023-07-30,CUST-1701,Customer_1307,furniture ,Chair,East ,6,295.94,11.89,1564.52,New,Debit Card
+ORD-11176,2023-11-18,CUST-1333,Customer_1979,Clothing,Sweater,East ,8,1399.94,,9613.67,Returning,
+ORD-11177,2023-10-24,CUST-1313,Customer_1341,Office Supplies,Stapler,West,10,643.69,11.81,5676.7,Returning,credit card
+ORD-11178,2025-04-07,CUST-1056,Customer_1991,Clothing,Jacket, South,15,1152.9,0.58,17193.2,New,Debit Card
+ORD-11179,2024-06-08,CUST-1301,Customer_1852,Office Supplies,Paper,East ,14,1188.47,9.77,15012.99,New,Debit Card
+ORD-11180,2025-10-27,CUST-1450,Customer_1876,Office Supplies,Paper,north,8,249.02,,1560.06,Returning,credit card
+ORD-11181,2025-03-09,CUST-1704,Customer_1982,Clothing,Jeans,East ,20,883.31,1.78,17351.74,New,
+ORD-11182,2024-07-19,CUST-1550,Customer_1378,Clothing,Jacket,north,16,210.08,22.49,2605.33,Returning,Bank Transfer
+ORD-11183,2023-11-07,CUST-1894,Customer_1154,Office Supplies,Pens,north,15,375.39,17.18,4663.47,Returning,
+ORD-11184,2023-02-14,CUST-1143,Customer_1790,Electronics,Tablet,East ,15,1123.44,6.44,15766.36,Returning,Bank Transfer
+ORD-11185,2024-04-11,CUST-1471,Customer_1370,Office Supplies,Pens,East ,9,909.39,27.98,5894.48,New,
+ORD-11186,2025-04-21,CUST-1437,Customer_1405,Clothing,T-Shirt,north,17,566.48,16.97,7995.92,New,paypal
+ORD-11187,2025-10-04,CUST-1289,Customer_1588,Office Supplies,Paper,north,19,147.29,16.75,2329.76,,Debit Card
+ORD-11188,2025-11-17,CUST-1866,Customer_1871,Electronics,Monitor, South,3,1153.0,12.93,3011.75,Returning,Bank Transfer
+ORD-11189,2025-07-13,CUST-1910,Customer_1901,furniture ,Sofa,north,6,975.28,10.19,5255.39,,credit card
+ORD-11190,2025-04-02,CUST-1588,Customer_1300,Electronics,Monitor,north,1,345.59,12.81,301.32,Returning,
+ORD-11191,2024-10-30,CUST-1545,Customer_1468,furniture ,Sofa, South,7,1161.76,6.18,7629.74,New,credit card
+ORD-11192,2023-02-23,CUST-1546,Customer_1616,Electronics,Smartphone,East ,3,497.92,9.46%,1352.45,New,Debit Card
+ORD-11193,2024-02-18,CUST-1310,Customer_1167,Clothing,Jacket, South,7,1160.79,0.82,8058.9,,credit card
+ORD-11194,2025-02-07,CUST-1026,Customer_1454,furniture ,Table,,15,663.43,5.96,9358.34,Returning,credit card
+ORD-11195,2023-07-10,CUST-1992,Customer_1179,Electronics,Smartphone, South,4,1411.64,22.22,4391.89,Returning,paypal
+ORD-11196,2025-04-30,CUST-1195,Customer_1215,Electronics,Tablet,West,9,768.02,28.35,4952.58,New,credit card
+ORD-11197,2025-02-17,CUST-1822,Customer_1430,Clothing,T-Shirt,East ,12,1419.14,25.1,12755.23,Returning,paypal
+ORD-11198,2024-04-14,CUST-1718,Customer_1086,Clothing,Sweater,north,9,1097.15,26.92,7216.17,New,Debit Card
+ORD-11199,2024-05-24,CUST-1181,Customer_1578,Electronics,Smartphone, South,5,1045.65,22.87,4032.55,New,Debit Card
+ORD-11200,2024-08-23,CUST-1380,Customer_1632,Clothing,Jeans,West,6,270.21,15.56,1368.99,New,Debit Card
+ORD-11201,2025-01-17,CUST-1900,Customer_1947,Electronics,Smartphone,,16,314.07,12.11,4416.58,Returning,paypal
+ORD-11202,2024-10-19,CUST-1029,Customer_1802,Electronics,Tablet,,16,60.99,26.16,720.56,Returning,credit card
+ORD-11203,2025-02-11,CUST-1780,Customer_1612,furniture ,Chair,north,1,529.51,6.68,494.14,Returning,credit card
+ORD-11204,2023-08-19,CUST-1991,Customer_1487,Clothing,Sweater,West,5,1286.8,24.28,4871.82,New,paypal
+ORD-11205,2025-09-02,CUST-1480,Customer_1921,Office Supplies,Pens,East ,18,554.72,18.41,8146.73,New,Bank Transfer
+ORD-99999,2025-10-06,CUST-1766,Customer_1851,furniture ,Chair, South,17,203.41,28.27,2480.4,New,credit card
+ORD-11207,2023-07-14,CUST-1734,Customer_1413,Office Supplies,Paper, South,8,383.5,21.9,2396.11,Returning,paypal
+ORD-11208,2025-08-04,CUST-1684,Customer_1604,Office Supplies,Pens,East ,14,568.41,4.36,7610.78,New,Bank Transfer
+ORD-11209,2023-04-09,CUST-1813,Customer_1202,furniture ,Desk, South,2,1254.71,7.13,2330.5,Returning,paypal
+ORD-11210,2023-01-24,CUST-1585,Customer_1492,Clothing,Jacket, South,19,614.43,29.78,8197.6,Returning,paypal
+ORD-11211,2025-06-19,CUST-1120,Customer_1762,Office Supplies,Stapler,East ,6,390.37,24.21,1775.17,,Bank Transfer
+ORD-11212,2023-07-17,CUST-1684,Customer_1876,Office Supplies,Stapler,north,12,645.51,0.76,7687.25,New,credit card
+ORD-11213,2024-04-10,CUST-1998,Customer_1468,Electronics,Laptop,East ,5,$1311.23,9.21,5952.33,Returning,credit card
+ORD-11214,2025-10-30,CUST-1186,Customer_1407,furniture ,Chair, South,1,306.03,22.34,237.66,New,credit card
+ORD-11215,2025-12-27,CUST-1371,Customer_1552,furniture ,Chair,East ,6,-100.0,4.97,907.78,New,Debit Card
+ORD-11216,2025-05-18,CUST-1878,Customer_1207,Office Supplies,Paper,West,10,590.76,15.65,4983.06,Returning,Bank Transfer
+ORD-11217,2025-08-16,CUST-1329,Customer_1139,Office Supplies,Paper,north,9,1065.43,,7667.26,,credit card
+ORD-99999,2023-05-02,CUST-1773,Customer_1420,furniture ,Chair,West,6,$1149.24,,5226.05,New,Bank Transfer
+ORD-11219,2023-11-23,CUST-1661,Customer_1429,Clothing,Jeans, South,12,115.09,28.9,981.95,Returning,Debit Card
+ORD-11220,2025-04-02,CUST-1126,Customer_1743,furniture ,Chair,West,5,1011.63,22.82,3903.88,New,credit card
+ORD-11221,2025-12-02,CUST-1318,Customer_1536,Electronics,Monitor, South,15,455.25,3.75,6572.67,Returning,Debit Card
+ORD-11222,2023-05-25,CUST-1901,Customer_1772,Office Supplies,Stapler,north,13,1258.59,7.66,15108.37,Returning,Bank Transfer
+ORD-11223,2023-12-11,CUST-1897,Customer_1726,Clothing,Jacket, South,17,163.54,29.93,1948.07,Returning,Debit Card
+ORD-11224,2025-10-09,CUST-1856,Customer_1718,Clothing,Sweater,north,4,1299.1,8.41,4759.38,Returning,paypal
+ORD-11225,2025-11-06,CUST-1336,Customer_1429,Office Supplies,Stapler,north,1,160.69,24.18,121.84,New,Bank Transfer
+ORD-11226,2024-03-29,CUST-1605,Customer_1444,Office Supplies,Paper,West,18,913.89,16.97,13658.45,Returning,credit card
+ORD-11227,2023-08-09,CUST-1604,Customer_1858,Electronics,Laptop,north,8,547.44,20.18,3495.73,Returning,Bank Transfer
+ORD-11228,2023-03-23,CUST-1355,Customer_1662,Clothing,Sweater,north,13,1221.61,18.84,12888.96,Returning,credit card
+ORD-11229,2024-03-18,CUST-1580,Customer_1185,Electronics,Tablet,north,10,1381.8,,10493.39,Returning,paypal
+ORD-11230,2025-01-04,CUST-1838,Customer_1699,Office Supplies,Stapler, South,9,674.55,1.43,5984.14,Returning,paypal
+ORD-11231,2023-11-25,CUST-1214,Customer_1571,Office Supplies,Binders,East ,6,1268.63,25.7,5655.55,Returning,paypal
+ORD-11232,2024-04-11,CUST-1324,Customer_1848,Office Supplies,Paper,north,13,476.26,14.92,5267.63,New,Bank Transfer
+ORD-99999,2024-02-19,CUST-1271,Customer_1876,Clothing,Jacket,,15,1344.71,22.64,15604.01,New,paypal
+ORD-11234,2023-02-02,CUST-1114,Customer_1194,Office Supplies,Stapler, South,13,931.52,2.28,11833.66,New,credit card
+ORD-11235,2025-04-08,CUST-1872,Customer_1269,furniture ,Sofa,East ,13,208.22,11.56,2393.95,Returning,credit card
+ORD-11236,2024-10-25,CUST-1230,Customer_1453,Electronics,Smartphone, South,9,49.28,6.73,413.67,New,Debit Card
+ORD-11237,2024-04-07,CUST-1450,Customer_1663,furniture ,Chair,north,10,373.08,,3707.67,Returning,Bank Transfer
+ORD-11238,2025-04-28,CUST-1569,Customer_1564,furniture ,Table, South,17,875.53,18.82,12082.84,Returning,paypal
+ORD-11239,2025-01-15,CUST-1822,Customer_1820,Office Supplies,Binders,East ,12,1351.08,28.11,11655.5,Returning,paypal
+ORD-11240,2023-06-07,CUST-1981,Customer_1709,furniture ,Sofa, South,18,872.65,2.9,15252.18,Returning,paypal
+ORD-11241,2023-08-03,CUST-1826,Customer_1846,furniture ,Sofa, South,15,411.01,25.1,4617.7,Returning,Bank Transfer
+ORD-11242,2025-10-15,CUST-1605,Customer_1446,Electronics,Smartphone,north,18,678.22,19.51,9826.19,Returning,Bank Transfer
+ORD-11243,2023-10-30,CUST-1065,Customer_1698,Office Supplies,Paper,East ,19,385.5,26.9,5354.21,New,Bank Transfer
+ORD-11244,2025-06-01,CUST-1721,Customer_1782,furniture ,Table, South,15,471.64,20.92,5594.59,Returning,paypal
+ORD-11245,2024-04-21,CUST-1583,Customer_1817,Clothing,Jeans,East ,1,1456.62,1.59,1433.46,Returning,credit card
+ORD-11246,2023-05-26,CUST-1628,Customer_1065,Clothing,Jeans, South,8,1469.88,23.21,9029.77,New,Debit Card
+ORD-11247,2023-03-02,CUST-1664,Customer_1951,Clothing,T-Shirt,,0,150.3,12.11,396.3,Returning,Bank Transfer
+ORD-11248,2025-02-19,CUST-1713,Customer_1485,furniture ,Sofa, South,4,473.68,5.32,1793.92,Returning,paypal
+ORD-11249,2025-10-20,CUST-1092,Customer_1188,Office Supplies,Binders, South,8,533.29,19.42,3437.8,New,paypal
+ORD-11250,2025-07-14,CUST-1769,Customer_1096,Office Supplies,Paper,north,18,98.13,11.19,1568.69,New,credit card
+ORD-11251,2025-12-19,CUST-1012,Customer_1004,Office Supplies,Binders,East ,1,1202.06,17.04,997.23,Returning,credit card
+ORD-11252,2023-12-20,CUST-1193,Customer_1651,Clothing,Jeans, South,12,154.48,20.5,1473.74,New,paypal
+ORD-11253,2023-12-29,CUST-1912,Customer_1451,furniture ,Chair,West,1,936.9,28.06,674.01,New,paypal
+ORD-11254,2024-08-19,CUST-1110,Customer_1357,furniture ,Chair,north,16,297.81,4.66,4542.91,Returning,Bank Transfer
+ORD-11255,2025-03-07,CUST-1802,Customer_1458,Electronics,Laptop,East ,8,554.88,7.18,4120.32,Returning,Debit Card
+ORD-11256,2025-04-07,CUST-1042,Customer_1366,Electronics,Monitor,north,17,145.52,19.64,1987.98,Returning,Debit Card
+ORD-11257,2024-08-01,CUST-1328,Customer_1138,Clothing,Jeans,East ,14,612.31,,7602.81,Returning,credit card
+ORD-11258,31-12-2023,CUST-1106,Customer_1329,Clothing,Sweater,East ,16,1488.51,,18309.86,New,credit card
+ORD-11259,2024-01-21,CUST-1969,Customer_1091,Office Supplies,Pens,East ,2,806.1,1.42,1589.31,Returning,Bank Transfer
+ORD-11260,2024-01-21,CUST-1360,Customer_1987,Electronics,Monitor, South,17,562.53,20.98,7556.69,New,credit card
+ORD-11261,2025-07-25,CUST-1972,Customer_1190,furniture ,Sofa,north,7,747.96,17.13,4338.84,New,credit card
+ORD-11262,2025-02-20,CUST-1210,Customer_1921,Electronics,Tablet,north,8,992.8,27.46,5761.42,Returning,Debit Card
+ORD-11263,2025-03-09,CUST-1846,Customer_1233,Office Supplies,Binders,north,5,221.09,7.39,1023.76,Returning,Bank Transfer
+ORD-11264,2024-09-26,CUST-1209,Customer_1962,Office Supplies,Binders,,14,1237.1,11.31,15360.58,New,Bank Transfer
+ORD-11265,2024-06-03,CUST-1614,Customer_1010,Clothing,T-Shirt,West,5,997.81,6.69,4655.28,New,credit card
+ORD-11266,2023-11-22,CUST-1923,Customer_1810,Clothing,T-Shirt, South,18,497.79,28.31,6423.58,Returning,Bank Transfer
+ORD-11267,2024-08-06,CUST-1549,Customer_1293,Office Supplies,Stapler,north,4,598.41,26.57,1757.65,New,credit card
+ORD-11268,Not a date,CUST-1205,Customer_1130,Electronics,Monitor,West,4,176.0,1.14,695.97,Returning,Debit Card
+ORD-11269,2023-06-21,CUST-1780,Customer_1710,Electronics,Smartphone,West,20,562.64,22.15,8760.3,Returning,credit card
+ORD-11270,2025-10-28,CUST-1785,Customer_1997,furniture ,Chair,East ,2,857.51,28.46,1226.93,Returning,paypal
+ORD-11271,2023-12-26,CUST-1358,Customer_1473,furniture ,Desk,West,13,238.12,8.75,2824.7,New,Debit Card
+ORD-11272,2024-01-12,CUST-1642,Customer_1199,Office Supplies,Binders,north,15,113.38,7.37,1575.36,Returning,Debit Card
+ORD-11273,2023-10-21,CUST-1560,Customer_1987,Office Supplies,Paper,,3,620.79,16.03,1563.83,New,paypal
+ORD-11274,2025-01-28,CUST-1039,Customer_1146,Electronics,Smartphone,north,13,15.1,1.75,192.86,Returning,credit card
+ORD-11275,2024-04-04,CUST-1780,Customer_1643,Electronics,Laptop,north,16,1406.44,19.34%,18150.95,Returning,
+ORD-11276,2025-07-09,CUST-1932,Customer_1766,furniture ,Table,East ,12,1470.4,19.1,14274.64,Returning,Debit Card
+ORD-11277,2025-07-19,CUST-1549,Customer_1900,Office Supplies,Pens, South,10,959.27,5.23,9091.0,Returning,paypal
+ORD-11278,2023-11-25,CUST-1376,Customer_1757,Electronics,Monitor,East ,5,73.41,12.31,321.87,New,Bank Transfer
+ORD-11279,2023-09-14,CUST-1860,Customer_1641,Office Supplies,Pens,West,14,1326.6,13.82,16005.69,Returning,Bank Transfer
+ORD-11280,2025-03-06,CUST-1474,Customer_1372,Office Supplies,Stapler,West,5,1087.73,6.18,5102.54,New,Debit Card
+ORD-11281,2024-02-03,CUST-1970,Customer_1894,Office Supplies,Binders,West,12,969.56,6.41,10888.93,New,Bank Transfer
+ORD-11282,2023-08-11,CUST-1555,Customer_1667,Clothing,Jacket,West,2,307.12,10.13,552.02,New,Bank Transfer
+ORD-11283,2025-11-25,CUST-1442,Customer_1184,Clothing,T-Shirt,,13,855.42,5.17,10545.53,New,Bank Transfer
+ORD-11284,2024-02-10,CUST-1154,Customer_1421,Office Supplies,Binders, South,5,1146.3,14.6,4894.7,New,credit card
+ORD-11285,2023-05-14,CUST-1087,Customer_1021,Electronics,Laptop,East ,3,476.81,27.05,1043.5,New,Debit Card
+ORD-11286,2024-03-12,CUST-1314,Customer_1860,Electronics,Tablet,East ,19,1357.73,13.4,22340.09,,Debit Card
+ORD-11287,2024-08-16,CUST-1310,Customer_1103,furniture ,Chair, South,14,186.48,27.31,1897.73,Returning,Debit Card
+ORD-11288,2025-08-19,CUST-1716,Customer_1287,furniture ,Desk,,15,154.63,1.18,2292.08,Returning,Bank Transfer
+ORD-11289,2025-02-15,CUST-1488,Customer_1174,Electronics,Tablet,West,19,862.15,13.42,14182.54,New,
+ORD-11290,2024-12-05,CUST-1906,Customer_1347,Electronics,Tablet,north,6,211.07,9.0,1152.44,Returning,Debit Card
+ORD-11291,2023-08-16,CUST-1957,Customer_1809,furniture ,Sofa,East ,3,538.52,29.51,1138.81,Returning,credit card
+ORD-11292,2025-05-05,CUST-1173,Customer_1373,Office Supplies,Pens,East ,17,1357.38,0.7,22913.93,Returning,Debit Card
+ORD-11293,2023-04-17,CUST-1664,Customer_1244,Office Supplies,Stapler,West,14,$512.9,8.19,6592.51,Returning,credit card
+ORD-11294,2024-11-12,CUST-1564,Customer_1032,furniture ,Desk,north,10,577.2,27.14,4205.48,Returning,Bank Transfer
+ORD-11295,2023-03-15,CUST-1711,Customer_1688,Office Supplies,Binders,East ,12,1206.69,25.61,10771.88,Returning,Bank Transfer
+ORD-11296,2024-12-01,CUST-1135,Customer_1965,Office Supplies,Stapler, South,16,429.65,2.5,6702.54,Returning,credit card
+ORD-11297,2024-10-14,CUST-1882,Customer_1521,Electronics,Laptop, South,0,372.01,5.31,1409.03,New,Debit Card
+ORD-11298,2024-04-30,CUST-1797,Customer_1089,Electronics,Laptop,north,11,1306.54,18.52,11710.26,New,Bank Transfer
+ORD-11299,2024-11-08,CUST-1804,Customer_1680,Electronics,Laptop,north,5,$307.29,,1192.59,New,Debit Card
+ORD-11300,2023-07-07,CUST-1735,Customer_1974,Electronics,Laptop,,8,323.23,21.51,2029.63,Returning,paypal
+ORD-11301,2025-12-20,CUST-1197,Customer_1487,furniture ,Table, South,16,439.21,20.28,5602.21,New,Bank Transfer
+ORD-11302,2024-01-14,CUST-1519,Customer_1006,Electronics,Smartphone, South,9,224.4,,1691.21,New,credit card
+ORD-11303,2023-06-05,CUST-1192,Customer_1191,Office Supplies,Pens, South,13,956.59,17.77,10225.85,,paypal
+ORD-11304,2024-03-22,CUST-1436,Customer_1256,Office Supplies,Pens,north,9,429.36,4.84,3677.21,New,credit card
+ORD-11305,2025-10-08,CUST-1352,Customer_1924,Electronics,Monitor,north,15,27.88,22.33,324.82,New,paypal
+ORD-11306,2025-01-10,CUST-1714,Customer_1697,Electronics,Tablet,East ,15,543.59,24.33,6170.02,Returning,Bank Transfer
+ORD-11307,2024-09-06,CUST-1781,Customer_1500,Office Supplies,Pens, South,19,264.12,20.73,3977.99,,Bank Transfer
+ORD-11308,2025-08-03,CUST-1332,Customer_1945,Clothing,Sweater,West,15,237.5,22.14,2773.76,Returning,Bank Transfer
+ORD-11309,2023-02-20,CUST-1894,Customer_1142,Office Supplies,Binders, South,13,$554.91,13.03,6273.87,New,Debit Card
+ORD-11310,2024-01-12,CUST-1222,Customer_1097,Electronics,Monitor,West,5,413.63,5.93,1945.51,Returning,Bank Transfer
+ORD-11311,2023-11-21,CUST-1310,Customer_1849,Office Supplies,Pens, South,16,914.17,,12437.1,Returning,Debit Card
+ORD-11312,2025-09-25,CUST-1992,Customer_1681,Electronics,Tablet,north,3,1429.9,21.18,3381.14,Returning,Debit Card
+ORD-11313,2024-04-26,CUST-1531,Customer_1965,Clothing,Jeans,West,16,29.32,9.24,425.77,New,paypal
+ORD-11314,2024-09-28,CUST-1700,Customer_1633,Clothing,T-Shirt, South,17,430.03,21.74,5721.21,New,paypal
+ORD-11315,2025-08-27,CUST-1064,Customer_1018,Clothing,Jacket,West,8,322.09,9.79,2324.46,New,paypal
+ORD-11316,2025-09-02,CUST-1805,Customer_1287,Office Supplies,Stapler, South,5,1448.56,23.45,5544.36,New,Debit Card
+ORD-11317,2024-05-25,CUST-1500,Customer_1576,Clothing,T-Shirt,East ,5000,99999.99,11.52,19889.21,New,paypal
+ORD-11318,2023-06-16,CUST-1541,Customer_1502,Clothing,Jacket,north,15,590.47,5.8,8343.34,Returning,Debit Card
+ORD-11319,2025-01-15,CUST-1868,Customer_1796,Electronics,Monitor, South,8,953.27,9.82,6877.27,,Debit Card
+ORD-11320,2024-07-12,CUST-1979,Customer_1327,Clothing,Jacket, South,7,1437.01,17.93%,8255.48,New,paypal
+ORD-11321,2023-05-05,CUST-1753,Customer_1906,furniture ,Sofa, South,13,640.26,24.56,6279.16,New,paypal
+ORD-11322,2024-06-18,CUST-1209,Customer_1147,Office Supplies,Paper,north,14,127.28,13.95,1533.34,New,
+ORD-11323,2025-02-21,CUST-1568,Customer_1160,Clothing,Jacket,north,9,689.36,5.93,5836.33,Returning,paypal
+ORD-11324,2023-11-30,CUST-1600,Customer_1131,Office Supplies,Paper,north,2,1302.93,16.58,2173.81,Returning,Debit Card
+ORD-11325,2024-10-07,CUST-1851,Customer_1737,Clothing,T-Shirt,West,11,599.35,9.8,5946.75,New,paypal
+ORD-11326,2024-10-25,CUST-1579,Customer_1774,Electronics,Laptop, South,16,105.18,2.04,1648.55,New,credit card
+ORD-11327,2025-12-06,CUST-1167,Customer_1962,furniture ,Desk,East ,12,513.86,12.38,5402.93,New,Bank Transfer
+ORD-11328,2025-03-31,CUST-1558,Customer_1063,Clothing,Sweater, South,18,1236.04,24.43,16813.36,Returning,Debit Card
+ORD-11329,2023-08-25,CUST-1781,Customer_1933,Office Supplies,Pens, South,2,970.69,16.73%,1616.59,New,Debit Card
+ORD-11330,2025-09-07,CUST-1043,Customer_1043,furniture ,Chair, South,5,755.87,9.69,3413.13,Returning,credit card
+ORD-11331,2025-11-10,CUST-1783,Customer_1296,Clothing,T-Shirt,West,18,111.26,6.0,1882.52,New,Debit Card
+ORD-11332,2024-04-15,CUST-1596,Customer_1503,Electronics,Tablet,north,19,1323.65,15.27,21309.04,New,Bank Transfer
+ORD-11333,2024-03-11,CUST-1155,Customer_1549,Electronics,Tablet,East ,18,567.71,11.65,9028.29,New,paypal
+ORD-11334,2024-11-16,CUST-1200,Customer_1334,Office Supplies,Binders,north,10,682.96,13.37,5916.48,Returning,
+ORD-11335,2024-01-14,CUST-1115,Customer_1042,Clothing,T-Shirt, South,7,1142.04,22.07,6229.94,Returning,Debit Card
+ORD-11336,2024-09-13,CUST-1369,Customer_1474,Electronics,Smartphone,East ,7,771.54,9.3,4898.51,New,Debit Card
+ORD-11337,2024-11-14,CUST-1211,Customer_1511,Clothing,Jacket,West,13,906.7,4.96,11202.46,Returning,Bank Transfer
+ORD-11338,2024-08-07,CUST-1814,Customer_1683,furniture ,Desk,north,1,1280.5,18.58,1042.58,New,paypal
+ORD-11339,2023-01-01,CUST-1310,Customer_1455,Clothing,Jeans,,2,558.39,,900.46,Returning,paypal
+ORD-11340,2023-06-05,CUST-1286,Customer_1427,Electronics,Tablet,north,4,460.05,7.88,1695.19,New,credit card
+ORD-11341,2023-03-04,CUST-1901,Customer_1953,Clothing,Jeans,north,4,138.28,7.04,514.18,Returning,paypal
+ORD-11342,2023-02-16,CUST-1719,Customer_1576,Clothing,T-Shirt, South,7,107.09,20.34,597.16,New,credit card
+ORD-11343,2025-10-15,CUST-1442,Customer_1850,Clothing,Sweater, South,1,869.37,1.32,857.89,New,paypal
+ORD-11344,2024-07-30,CUST-1736,Customer_1490,furniture ,Sofa,north,9,1445.15,5.64,12272.79,Returning,credit card
+ORD-11345,2023-04-01,CUST-1894,Customer_1576,Clothing,Sweater, South,2,436.91,2.65,850.66,Returning,Bank Transfer
+ORD-11346,2025-08-25,CUST-1557,Customer_1167,Office Supplies,Stapler, South,11,1105.44,10.4,10895.22,,Bank Transfer
+ORD-11347,2025-02-01,CUST-1478,Customer_1355,Office Supplies,Pens,West,18,617.66,28.84,7911.48,New,paypal
+ORD-11348,2023-10-09,CUST-1340,Customer_1946,Office Supplies,Binders,West,18,1294.08,4.93,22145.07,New,paypal
+ORD-11349,2025-11-03,CUST-1940,Customer_1880,furniture ,Sofa,,19,217.89,24.49,3126.05,New,Bank Transfer
+ORD-11350,2023-06-17,CUST-1843,Customer_1429,Electronics,Laptop,north,19,16.02,28.04,219.03,New,Debit Card
+ORD-11351,2024-11-16,CUST-1500,Customer_1119,Office Supplies,Stapler,West,17,988.77,11.78,14828.98,,Bank Transfer
+ORD-11352,2023-08-06,CUST-1231,Customer_1655,Clothing,Jeans, South,1,1340.84,29.08,950.92,New,Bank Transfer
+ORD-11353,2023-10-23,CUST-1937,Customer_1073,Office Supplies,Pens,West,10,1239.6,16.26,10380.41,New,Debit Card
+ORD-11354,2023-02-18,CUST-1016,Customer_1031,Office Supplies,Paper, South,6 units,1243.21,20.41,5936.83,New,paypal
+ORD-11355,2025-07-15,CUST-1973,Customer_1121,Clothing,Jacket,West,1,1049.75,9.01,955.17,Returning,
+ORD-11356,2024-03-02,CUST-1311,Customer_1438,Clothing,T-Shirt,West,2,754.99,10.54,1350.83,Returning,Bank Transfer
+ORD-11357,2025-02-24,CUST-1770,Customer_1551,Electronics,Monitor,East ,16,1492.01,11.4,21150.73,Returning,credit card
+ORD-11358,2025-08-30,CUST-1258,Customer_1556,Electronics,Laptop, South,4,687.48,22.47,2132.01,New,Bank Transfer
+ORD-11359,2023-03-12,CUST-1330,Customer_1317,Clothing,Jeans,West,4,25.34,3.85,97.46,New,Bank Transfer
+ORD-11360,2023-05-22,CUST-1514,Customer_1185,Clothing,Jacket,West,18,984.02,1.46,17453.76,New,Bank Transfer
+ORD-11361,2023-12-23,CUST-1923,Customer_1462,Office Supplies,Pens,north,10,905.67,12.8,7897.44,New,credit card
+ORD-11362,2024-02-12,CUST-1493,Customer_1497,furniture ,Desk,West,6,1160.97,1.32,6873.87,New,Debit Card
+ORD-11363,2024-11-27,CUST-1886,Customer_1699,Clothing,Jeans,West,4,161.29,4.18,618.19,,Bank Transfer
+ORD-11364,2025-10-13,CUST-1375,Customer_1813,Clothing,T-Shirt,East ,18,168.43,14.21,2600.93,Returning,Bank Transfer
+ORD-11365,2025-05-14,CUST-1068,Customer_1066,Electronics,Tablet,East ,16,607.98,27.58,7044.79,New,credit card
+ORD-11366,2023-02-19,CUST-1165,Customer_1088,furniture ,Chair,West,18,566.24,7.89,9388.15,New,Debit Card
+ORD-11367,2025-04-26,CUST-1118,Customer_1573,Electronics,Smartphone, South,5,457.51,22.4,1775.14,Returning,credit card
+ORD-11368,2025-01-31,CUST-1061,Customer_1522,Electronics,Laptop,East ,19,800.47,9.1,13824.92,New,paypal
+ORD-11369,2024-05-14,CUST-1881,Customer_1491,furniture ,Chair,West,16,723.31,2.97,11229.24,Returning,credit card
+ORD-11370,2023-10-27,CUST-1683,Customer_1130,furniture ,Desk,West,17,1484.9,2.18,24693.0,New,Debit Card
+ORD-11371,2025-04-26,CUST-1859,Customer_1640,Office Supplies,Pens,East ,14,98.91,12.96,1205.28,Returning,Bank Transfer
+ORD-11372,2023-02-26,CUST-1197,Customer_1687,Office Supplies,Binders,West,20,$1256.19,6.74,23430.46,New,Bank Transfer
+ORD-11373,2025-11-09,CUST-1910,Customer_1416,furniture ,Chair,East ,16,1161.92,12.98,16177.64,New,Bank Transfer
+ORD-11374,2023-05-16,CUST-1575,Customer_1086,furniture ,Desk,East ,9,595.97,13.94,4616.03,Returning,paypal
+ORD-11375,2024-10-31,CUST-1941,Customer_1315,Clothing,Sweater,West,19,1045.92,,14367.8,New,Bank Transfer
+ORD-11376,2024-11-21,CUST-1093,Customer_1708,Clothing,Jacket,north,9,947.39,28.02,6137.38,Returning,Debit Card
+ORD-11377,2024-10-03,CUST-1949,Customer_1927,Office Supplies,Pens, South,12 units,1458.79,,16497.16,Returning,Bank Transfer
+ORD-11378,2024-07-24,CUST-1270,Customer_1612,Clothing,Jeans, South,10,293.05,20.58,2327.4,Returning,Debit Card
+ORD-11379,2025-08-05,CUST-1595,Customer_1532,furniture ,Desk,East ,8,316.54,23.7,1932.16,Returning,Debit Card
+ORD-11380,2025-10-14,CUST-1383,Customer_1251,Clothing,Sweater,East ,19,694.03,10.24,11836.27,Returning,credit card
+ORD-11381,2024-06-01,CUST-1127,Customer_1989,Clothing,Sweater,north,3,291.5,28.02,629.47,Returning,Bank Transfer
+ORD-11382,2024-07-21,CUST-1523,Customer_1581,Clothing,Jeans,East ,2,1472.55,18.84,2390.24,Returning,credit card
+ORD-11383,2025-09-02,CUST-1447,Customer_1396,Office Supplies,Paper, South,6,193.15,22.8,894.67,New,credit card
+ORD-11384,2023-05-24,CUST-1284,Customer_1110,Office Supplies,Pens,north,14,315.29,26.74,3233.74,New,
+ORD-11385,2023-08-17,CUST-1345,Customer_2000,Office Supplies,Stapler,West,8,353.43,18.55,2302.95,Returning,paypal
+ORD-11386,2024-04-29,CUST-1155,Customer_1023,Office Supplies,Pens, South,13,312.68,18.49,3313.25,New,credit card
+ORD-11387,2024-07-06,CUST-1828,Customer_1497,Electronics,Laptop, South,14,339.25,13.79,4094.54,New,Debit Card
+ORD-11388,2024-03-27,CUST-1286,Customer_1109,Electronics,Smartphone,East ,14,873.66,17.99%,10030.84,Returning,Bank Transfer
+ORD-11389,2024-03-13,CUST-1237,Customer_1102,Electronics,Monitor,West,15,234.07,26.64,2575.71,Returning,credit card
+ORD-11390,2024-07-10,CUST-1210,Customer_1902,Clothing,Sweater,East ,11,40.87,15.23,381.1,Returning,Bank Transfer
+ORD-11391,2024-02-25,CUST-1381,Customer_1147,Electronics,Monitor, South,13,318.63,9.43,3751.58,Returning,paypal
+ORD-11392,2024-05-24,CUST-1732,Customer_1297,furniture ,Table,West,1,1032.87,16.9,858.31,New,Bank Transfer
+ORD-11393,2023-02-14,CUST-1398,Customer_1585,Office Supplies,Stapler,West,1,-100.0,21.73,580.4,Returning,credit card
+ORD-11394,2025-06-14,CUST-1261,Customer_1356,furniture ,Sofa,East ,9,723.01,5.06,6177.83,New,credit card
+ORD-11395,2025-02-20,CUST-1373,Customer_1049,furniture ,Desk, South,3,927.02,16.58,2319.96,Returning,credit card
+ORD-11396,2025-12-11,CUST-1954,Customer_1261,Clothing,Jeans,East ,5,1289.17,150.0,5906.98,New,Debit Card
+ORD-11397,2025-04-18,CUST-1319,Customer_1170,Electronics,Smartphone,north,20,87.7,19.64,1409.51,New,paypal
+ORD-11398,2025-08-21,CUST-1964,Customer_1433,furniture ,Chair,north,7,907.93,2.31,6208.7,New,paypal
+ORD-11399,2024-01-02,CUST-1546,Customer_1127,Clothing,Jacket, South,5,805.15,5.6,3800.31,New,paypal
+ORD-11400,2023-12-18,CUST-1784,Customer_1278,Electronics,Laptop,West,5,258.83,14.07,1112.06,New,Debit Card
+ORD-11401,2025-01-22,CUST-1587,Customer_1801,Office Supplies,Binders, South,15,270.97,3.3,3930.42,New,Debit Card
+ORD-11402,2023-03-28,CUST-1068,Customer_1386,furniture ,Desk,,15,798.05,14.7,10211.05,Returning,Bank Transfer
+ORD-11403,2025-12-11,CUST-1477,Customer_1985,Office Supplies,Binders,East ,17,1405.94,5.01,22703.54,Returning,Debit Card
+ORD-11404,2023-03-16,CUST-1211,Customer_1075,Office Supplies,Stapler,north,20,1357.21,11.48,24028.05,Returning,paypal
+ORD-11405,2023-02-18,CUST-1322,Customer_1498,furniture ,Desk, South,14,1164.86,22.51,12637.1,Returning,Debit Card
+ORD-11406,2024-09-10,CUST-1405,Customer_1250,furniture ,Desk, South,15,$386.85,11.98,5107.58,Returning,paypal
+ORD-11407,2024-02-24,CUST-1474,Customer_1133,Clothing,T-Shirt, South,5,1346.59,,4869.27,Returning,paypal
+ORD-11408,2023-04-19,CUST-1358,Customer_1476,Clothing,Sweater,north,20,447.99,24.63,6753.0,Returning,credit card
+ORD-11409,2025-09-08,CUST-1069,Customer_1360,Office Supplies,Pens,East ,17,257.26,29.76,3071.89,New,paypal
+ORD-11410,2023-05-03,CUST-1025,Customer_1521,furniture ,Sofa,north,15,611.08,23.96,6969.98,Returning,paypal
+ORD-11411,2024-10-30,CUST-1291,Customer_1376,Electronics,Laptop,West,16,655.78,15.42,8874.54,New,Debit Card
+ORD-11412,2025-02-12,CUST-1338,Customer_1676,Clothing,Jacket, South,5,1145.54,5.89,5390.34,Returning,paypal
+ORD-11413,2025-03-18,CUST-1225,Customer_1042,Electronics,Tablet,north,5,299.8,17.08,1242.97,Returning,Debit Card
+ORD-11414,2025-05-24,CUST-1560,Customer_1581,Office Supplies,Pens,north,3,253.45,1.12,751.83,Returning,credit card
+ORD-11415,2024-03-24,CUST-1479,Customer_1937,furniture ,Table,north,3,1007.43,24.35,2286.36,Returning,paypal
+ORD-11416,2025-08-18,CUST-1978,Customer_1979,Office Supplies,Stapler,,17,241.84,20.46,3270.11,Returning,Debit Card
+ORD-11417,2024-04-08,CUST-1834,Customer_1022,Clothing,Sweater,East ,11,1410.51,9.02,14116.1,Returning,credit card
+ORD-11418,2024-09-07,CUST-1820,Customer_1883,Office Supplies,Paper, South,18,343.2,23.5,4725.86,New,Bank Transfer
+ORD-11419,2023-11-10,CUST-1948,Customer_1100,Office Supplies,Binders,West,14,854.19,8.97,10885.97,New,Debit Card
+ORD-11420,31-12-2023,CUST-1971,Customer_1950,Electronics,Tablet,north,14,614.83,12.97,7491.21,Returning,Bank Transfer
+ORD-11421,2023-03-04,CUST-1341,Customer_1960,Office Supplies,Paper,East ,8,734.91,29.93%,4119.61,Returning,Debit Card
+ORD-11422,2025-04-10,CUST-1440,Customer_1869,furniture ,Sofa,,20,1208.75,10.08,21738.16,Returning,Bank Transfer
+ORD-11423,2023-06-19,CUST-1103,Customer_1084,Electronics,Laptop, South,18,648.53,26.9,8533.36,New,credit card
+ORD-11424,2023-01-05,CUST-1482,Customer_1181,Electronics,Smartphone,East ,12,1021.32,27.54,8880.58,Returning,credit card
+ORD-11425,2023-03-24,CUST-1169,Customer_1914,Office Supplies,Stapler,north,2,1494.51,2.47,2915.19,New,credit card
+ORD-11426,2024-01-29,CUST-1808,Customer_1174,Clothing,Sweater,,9,894.12,-10.0,6561.59,New,paypal
+ORD-11427,2023-10-11,CUST-1066,Customer_1473,Office Supplies,Pens,north,16,913.66,20.67,11596.9,New,Bank Transfer
+ORD-99999,2024-11-24,CUST-1680,Customer_1166,Clothing,Sweater,East ,17,466.53,19.6,6376.53,Returning,Bank Transfer
+ORD-11429,2024-04-26,CUST-1813,Customer_1867,Office Supplies,Stapler, South,8,697.32,21.1,4401.48,New,credit card
+ORD-11430,2023-05-01,CUST-1601,Customer_1896,Electronics,Smartphone,north,15,197.9,21.68,2324.93,Returning,paypal
+ORD-11431,2024-10-17,CUST-1593,Customer_1244,Clothing,Sweater,West,4,1395.51,20.05,4462.84,Returning,Debit Card
+ORD-11432,2025-08-27,CUST-1671,Customer_1034,Office Supplies,Pens,West,7,524.18,1.47,3615.32,Returning,Bank Transfer
+ORD-11433,2024-01-18,CUST-1832,Customer_1509,Clothing,Sweater,East ,15,208.03,9.81,2814.33,Returning,paypal
+ORD-11434,2024-01-12,CUST-1007,Customer_1890,furniture ,Sofa,West,3,735.47,29.65,1552.21,New,credit card
+ORD-11435,2023-10-15,CUST-1245,Customer_1525,Clothing,Jacket,,6,632.63,23.13,2917.82,Returning,paypal
+ORD-11436,2025-02-02,CUST-1345,Customer_1002,Electronics,Monitor, South,7,230.23,20.41,1282.68,Returning,Bank Transfer
+ORD-11437,2025-12-18,CUST-1604,Customer_1627,furniture ,Table,north,15,1446.57,17.73,17851.4,Returning,Bank Transfer
+ORD-11438,2023-04-02,CUST-1291,Customer_1340,Electronics,Monitor,north,16,1246.03,12.52,17440.43,Returning,Debit Card
+ORD-11439,2024-10-07,CUST-1854,Customer_1605,furniture ,Table,East ,10,1338.35,25.56,9962.68,New,paypal
+ORD-11440,2025-03-19,CUST-1271,Customer_1004,furniture ,Desk, South,15,366.08,0.07,5487.36,New,credit card
+ORD-11441,2024-07-14,CUST-1548,Customer_1833,Clothing,T-Shirt,East ,20,998.34,14.9,16991.75,New,paypal
+ORD-11442,2023-08-26,CUST-1875,Customer_1240,Clothing,Jacket, South,18,987.59,0.43,17700.18,Returning,credit card
+ORD-11443,2024-11-04,CUST-1662,Customer_1251,Clothing,T-Shirt,north,5,1397.31,21.93,5454.4,New,paypal
+ORD-11444,2024-06-10,CUST-1425,Customer_1165,Clothing,Jeans, South,12,155.43,27.95,1343.85,Returning,credit card
+ORD-11445,2023-06-06,CUST-1159,Customer_1894,Electronics,Laptop, South,3,1170.21,23.83,2674.05,Returning,Debit Card
+ORD-11446,2023-08-21,CUST-1783,Customer_1462,Office Supplies,Paper,West,0,191.93,20.04,2608.94,Returning,credit card
+ORD-11447,2024-12-30,CUST-1807,Customer_1094,Office Supplies,Pens,West,7,822.5,7.51,5325.11,New,credit card
+ORD-11448,2023-05-10,CUST-1166,Customer_1149,Office Supplies,Pens, South,16,1486.76,22.72,18383.49,Returning,credit card
+ORD-11449,2024-11-27,CUST-1873,Customer_1398,Clothing,T-Shirt,West,7,259.61,18.63,1478.71,Returning,credit card
+ORD-11450,2024-04-09,CUST-1854,Customer_1672,Clothing,Sweater,West,11,967.37,5.97,10005.8,New,credit card
+ORD-11451,2025-07-16,CUST-1192,Customer_1003,Office Supplies,Paper,East ,11,629.15,25.13,5181.49,Returning,Bank Transfer
+ORD-11452,2023-06-24,CUST-1137,Customer_1863,Electronics,Laptop, South,16,746.57,29.88,8375.92,Returning,credit card
+ORD-11453,2024/15/30,CUST-1805,Customer_1855,Office Supplies,Pens,East ,18,1235.03,8.8,20274.25,New,
+ORD-11454,2024-09-06,CUST-1680,Customer_1987,furniture ,Sofa,,5,428.2,25.49,1595.26,New,paypal
+ORD-11455,2023-06-03,CUST-1510,Customer_1315,Office Supplies,Binders,north,1,1472.07,9.83,1327.37,New,Debit Card
+ORD-11456,2025-12-11,CUST-1617,Customer_1613,Electronics,Tablet,north,4,1462.21,23.04,4501.27,Returning,credit card
+ORD-11457,2024-01-10,CUST-1590,Customer_1217,Electronics,Smartphone,north,9,474.12,22.82,3293.33,New,paypal
+ORD-11458,2024-09-01,CUST-1102,Customer_1916,Clothing,T-Shirt,East ,14,148.52,10.0,1871.35,New,Debit Card
+ORD-11459,2023-05-21,CUST-1096,Customer_1971,Electronics,Laptop,West,2,709.14,10.83,1264.68,New,paypal
+ORD-11460,2023-11-22,CUST-1605,Customer_1962,furniture ,Desk,East ,6,285.84,27.54,1242.72,New,credit card
+ORD-11461,Not a date,CUST-1223,Customer_1746,furniture ,Chair, South,14,17.88,15.69,211.04,Returning,Debit Card
+ORD-11462,2025-10-05,CUST-1560,Customer_1243,Electronics,Monitor, South,20,1003.65,5.77,18914.79,Returning,paypal
+ORD-11463,2023-10-06,CUST-1414,Customer_1997,Clothing,Jacket,East ,8,928.41,26.69,5444.94,Returning,paypal
+ORD-11464,2025-10-16,CUST-1001,Customer_1117,Clothing,Jeans,East ,5,869.16,24.43,3284.12,New,Debit Card
+ORD-11465,2023-09-29,CUST-1728,Customer_1041,furniture ,Chair,,3,1029.26,3.99,2964.58,New,paypal
+ORD-11466,2023-08-19,CUST-1588,Customer_1002,furniture ,Desk,north,14,169.36,,2224.27,New,Debit Card
+ORD-11467,2023-09-10,CUST-1889,Customer_1377,Office Supplies,Binders,West,17,1023.67,13.3,15087.87,New,Debit Card
+ORD-11468,2024-02-28,CUST-1398,Customer_1361,furniture ,Chair,West,16,-100.0,13.12,19797.8,Returning,credit card
+ORD-11469,2025-06-06,CUST-1474,Customer_1162,Electronics,Laptop,West,17,440.72,12.4,6563.2,Returning,Debit Card
+ORD-11470,2024-08-03,CUST-1286,Customer_1181,Clothing,T-Shirt,West,17,107.29,13.63,1575.33,Returning,Debit Card
+ORD-11471,2025-07-09,CUST-1205,Customer_1704,Office Supplies,Binders,West,9,249.08,6.62,2093.32,New,credit card
+ORD-11472,2024-04-25,CUST-1660,Customer_1497,Clothing,Jeans, South,4,408.84,11.13,1453.34,Returning,credit card
+ORD-11473,2024-07-10,CUST-1882,Customer_1674,Office Supplies,Binders,north,3,855.06,26.54,1884.38,New,paypal
+ORD-11474,2024-05-31,CUST-1829,Customer_1250,furniture ,Table,north,5,1438.35,9.82,6485.52,Returning,paypal
+ORD-11475,2023-01-03,CUST-1492,Customer_1198,furniture ,Desk,East ,14,384.24,24.14,4080.78,New,Bank Transfer
+ORD-11476,2024-12-31,CUST-1098,Customer_1389,Clothing,Jeans, South,11,78.25,10.08,773.99,,Debit Card
+ORD-11477,2025-12-26,CUST-1341,Customer_1504,furniture ,Table,north,3,163.76,26.88,359.22,New,Bank Transfer
+ORD-11478,2023-03-31,CUST-1209,Customer_1478,Clothing,T-Shirt,north,18,667.51,4.07,11526.16,New,Debit Card
+ORD-11479,2025-01-29,CUST-1099,Customer_1037,Office Supplies,Paper,West,4,1487.06,19.29,4800.82,Returning,Debit Card
+ORD-11480,2023-07-11,CUST-1348,Customer_1945,furniture ,Desk,north,9,1188.74,16.11,8975.11,New,credit card
+ORD-11481,2025-09-01,CUST-1705,Customer_1283,furniture ,Desk,West,7,1195.63,26.62,6141.47,New,credit card
+ORD-11482,2025-10-28,CUST-1596,Customer_1234,Office Supplies,Paper,West,12,1402.64,22.6,13027.72,New,credit card
+ORD-11483,2023-07-19,CUST-1642,Customer_1585,Electronics,Tablet,,6,1235.25,7.03,6890.47,New,Debit Card
+ORD-11484,2024-02-06,CUST-1847,Customer_1214,furniture ,Chair,East ,15,101.3,13.48,1314.67,New,credit card
+ORD-11485,2023-08-30,CUST-1743,Customer_1934,furniture ,Sofa,East ,14,239.35,1.9,3287.23,New,Bank Transfer
+ORD-11486,2025-02-13,CUST-1007,Customer_1175,Office Supplies,Paper, South,14,171.7,22.93,1852.61,New,credit card
+ORD-11487,2023-11-11,CUST-1425,Customer_1111,Clothing,Jeans, South,9,1073.41,,7592.34,,Bank Transfer
+ORD-11488,2023-11-19,CUST-1848,Customer_1608,furniture ,Table,West,6,920.31,23.84,4205.45,Returning,paypal
+ORD-11489,2024-06-16,CUST-1620,Customer_1219,Electronics,Smartphone,West,10,569.53,16.06,4780.63,New,credit card
+ORD-11490,2023-09-17,CUST-1922,Customer_1055,furniture ,Desk,West,13,1364.91,17.42,14652.85,New,credit card
+ORD-11491,2025-11-26,CUST-1184,Customer_1551,furniture ,Chair, South,2,767.54,18.21,1255.54,New,Debit Card
+ORD-11492,2023-06-21,CUST-1347,Customer_1537,Electronics,Tablet,East ,11,827.87,24.84,6844.5,New,Bank Transfer
+ORD-11493,2025-10-01,CUST-1870,Customer_1858,furniture ,Chair, South,3,781.75,18.75,1905.52,New,Bank Transfer
+ORD-11494,2023-06-14,CUST-1755,Customer_1778,Office Supplies,Binders, South,9,1489.2,10.13,12045.1,New,credit card
+ORD-11495,2023-02-25,CUST-1793,Customer_1680,Electronics,Laptop,north,11,255.74,22.27,2186.65,New,credit card
+ORD-11496,2024-01-25,CUST-1492,Customer_1975,Electronics,Monitor,East ,2,1183.32,22.45,1835.33,New,Debit Card
+ORD-11497,2024-12-24,CUST-1320,Customer_1388,Electronics,Tablet,East ,9,247.32,16.37,1861.5,New,Bank Transfer
+ORD-11498,2024-08-11,CUST-1502,Customer_1534,Electronics,Smartphone, South,10,757.11,,5780.53,Returning,Bank Transfer
+ORD-11499,2025-08-18,CUST-1041,Customer_1519,Clothing,Sweater,north,2,902.83,0.08,1804.22,Returning,Debit Card
+ORD-11500,2025-02-12,CUST-1353,Customer_1651,Office Supplies,Paper,East ,17,$419.87,4.5,6816.59,Returning,credit card
+ORD-11501,2024-04-27,CUST-1422,Customer_1152,Office Supplies,Pens,East ,12,995.37,10.99,10631.75,New,Bank Transfer
+ORD-11502,2023-03-27,CUST-1565,Customer_1731,Electronics,Monitor,,14,319.8,12.31,3926.06,Returning,paypal
+ORD-11503,2023-02-04,CUST-1790,Customer_1639,furniture ,Chair,north,2,409.04,1.41,806.55,New,Bank Transfer
+ORD-11504,2024-06-01,CUST-1854,Customer_1541,Electronics,Laptop,East ,9,1443.61,19.31,10483.64,Returning,Bank Transfer
+ORD-11505,2024-05-24,CUST-1528,Customer_1198,Clothing,Jeans,north,-5,409.02,4.65,5070.01,New,Debit Card
+ORD-11506,2025-03-30,CUST-1633,Customer_1694,Office Supplies,Pens,East ,14,453.4,0.62,6308.24,Returning,Debit Card
+ORD-11507,2025-01-24,CUST-1739,Customer_1742,Clothing,Jeans,north,10,1441.55,,13325.69,Returning,credit card
+ORD-11508,2025-03-10,CUST-1298,Customer_1968,Clothing,Jeans,East ,12,1138.91,25.99,10114.89,New,Debit Card
+ORD-11509,2025-04-05,CUST-1807,Customer_1234,Office Supplies,Stapler, South,10,295.59,25.96,2188.55,New,credit card
+ORD-11510,2025-08-20,CUST-1386,Customer_1315,Clothing,Jacket,East ,17,867.81,24.44,11147.19,New,Debit Card
+ORD-11511,2023-08-12,CUST-1377,Customer_1247,furniture ,Sofa,East ,5,703.87,24.95,2641.27,New,paypal
+ORD-11512,2023-03-18,CUST-1296,Customer_1703,Electronics,Tablet, South,7,1375.56,6.27,9025.19,Returning,Debit Card
+ORD-11513,2025-12-13,CUST-1263,Customer_1601,Office Supplies,Paper,,8,1211.99,24.18,7351.45,New,credit card
+ORD-11514,2025-07-20,CUST-1538,Customer_1477,Electronics,Laptop, South,8,894.04,18.93,5798.39,New,Bank Transfer
+ORD-11515,2024-03-19,CUST-1137,Customer_1414,Office Supplies,Pens,,14,1283.67,21.7,14071.59,New,Bank Transfer
+ORD-11516,2024-11-01,CUST-1398,Customer_1097,Clothing,Sweater,north,1,1368.15,6.26,1282.5,New,credit card
+ORD-11517,2023-08-07,CUST-1342,Customer_1797,Clothing,T-Shirt, South,20,790.57,,15749.74,Returning,paypal
+ORD-11518,2025-08-25,CUST-1652,Customer_1719,Clothing,Jacket,East ,20,$188.35,21.74,2948.05,Returning,credit card
+ORD-11519,2024-03-13,CUST-1401,Customer_1376,Office Supplies,Pens,north,3,473.73,2.13,1390.92,New,
+ORD-11520,2023-08-11,CUST-1552,Customer_1299,furniture ,Chair,West,17,721.25,25.14,9178.77,New,Bank Transfer
+ORD-11521,2024-02-03,CUST-1174,Customer_1834,furniture ,Chair, South,3,367.81,8.25,1012.4,Returning,Bank Transfer
+ORD-11522,2023-06-07,CUST-1094,Customer_1261,Electronics,Tablet, South,17,808.8,28.22,9869.46,New,paypal
+ORD-11523,2023-02-13,CUST-1796,Customer_1811,Office Supplies,Pens,West,-5,648.72,28.99,5988.53,New,credit card
+ORD-99999,2023-08-27,CUST-1764,Customer_1131,Clothing,T-Shirt,north,7,1313.5,1.66,9041.87,New,paypal
+ORD-11525,2025-03-10,CUST-1407,Customer_1905,Electronics,Laptop,West,5,1030.51,2.18,5040.22,,credit card
+ORD-11526,2023-12-26,CUST-1786,Customer_1223,Office Supplies,Stapler,East ,2,1227.92,15.27,2080.83,New,Bank Transfer
+ORD-11527,2023-08-11,CUST-1497,Customer_1641,Clothing,Sweater, South,5000,99999.99,15.73,5463.73,Returning,paypal
+ORD-11528,2023-03-24,CUST-1118,Customer_1247,Office Supplies,Paper,West,7,520.49,7.12,3384.02,New,Bank Transfer
+ORD-11529,2023-04-05,CUST-1217,Customer_1239,Office Supplies,Paper,north,4,1003.87,13.55,3471.38,New,credit card
+ORD-11530,2025-11-05,CUST-1377,Customer_1578,Electronics,Tablet,East ,19,280.85,0.47,5311.07,Returning,
+ORD-11531,2023-12-06,CUST-1412,Customer_1774,Clothing,Sweater,East ,18,966.21,22.78,13429.93,Returning,credit card
+ORD-11532,2025-12-05,CUST-1302,Customer_1148,Office Supplies,Binders, South,5,502.23,3.09,2433.56,New,paypal
+ORD-11533,2024-02-03,CUST-1976,Customer_1179,furniture ,Desk, South,8,448.7,4.24,3437.4,Returning,Bank Transfer
+ORD-11534,2023-04-23,CUST-1417,Customer_1637,Electronics,Monitor, South,5000,99999.99,13.72,10812.16,Returning,credit card
+ORD-11535,2025-06-24,CUST-1178,Customer_1767,furniture ,Sofa, South,17,914.03,9.77,14020.4,Returning,Debit Card
+ORD-11536,2025-12-01,CUST-1141,Customer_1673,Electronics,Tablet,north,12,1440.43,26.62,12683.85,New,Debit Card
+ORD-11537,2025-06-08,CUST-1349,Customer_1030,furniture ,Table,East ,18,1018.07,13.02%,15939.31,Returning,credit card
+ORD-11538,2025-02-22,CUST-1586,Customer_1387,Office Supplies,Binders,north,7,32.25,14.46,193.11,Returning,credit card
+ORD-11539,2023-10-26,CUST-1784,Customer_1194,Office Supplies,Stapler,north,9,1266.53,23.32,8740.58,Returning,Debit Card
+ORD-11540,2024-05-07,CUST-1601,Customer_1815,Office Supplies,Stapler,north,1,1250.47,4.93,1188.82,New,credit card
+ORD-11541,2023-01-14,CUST-1683,Customer_1872,Clothing,Sweater,West,3,1497.68,3.5,4335.78,Returning,Debit Card
+ORD-11542,2023-06-03,CUST-1083,Customer_1684,furniture ,Sofa,north,2,1418.56,11.26,2517.66,,paypal
+ORD-11543,2023-06-14,CUST-1300,Customer_1644,Electronics,Tablet,north,15,617.61,5.32,8771.3,New,Bank Transfer
+ORD-11544,2025-04-22,CUST-1642,Customer_1147,Electronics,Tablet, South,9,412.48,26.87,2714.82,Returning,Bank Transfer
+ORD-11545,2024-07-30,CUST-1400,Customer_1166,Electronics,Monitor, South,13,1146.82,12.35,13067.44,New,Debit Card
+ORD-11546,2024-12-06,CUST-1019,Customer_1568,Electronics,Monitor,West,13,$1385.4,29.46,12704.4,New,paypal
+ORD-11547,2023-02-16,CUST-1406,Customer_1959,Office Supplies,Paper, South,7,311.97,6.96,2031.8,,paypal
+ORD-11548,2025-01-02,CUST-1732,Customer_1952,furniture ,Chair,,13,171.98,16.34,1870.42,New,Bank Transfer
+ORD-11549,2023-01-22,CUST-1209,Customer_1869,furniture ,Desk,north,20,253.44,11.39,4491.46,New,Bank Transfer
+ORD-11550,2024-05-02,CUST-1844,Customer_1525,Office Supplies,Pens,West,16,823.71,29.29,9319.13,Returning,
+ORD-11551,2024-01-25,CUST-1223,Customer_1458,Electronics,Tablet,East ,9,892.91,21.78,6285.91,New,paypal
+ORD-11552,2023-04-08,CUST-1144,Customer_1884,Clothing,Jacket,north,4,652.43,8.54,2386.85,New,
+ORD-11553,2025-07-14,CUST-1209,Customer_1698,Office Supplies,Paper,West,16,$805.93,27.83,9306.23,Returning,Bank Transfer
+ORD-11554,2025-11-17,CUST-1174,Customer_1937,furniture ,Desk,north,6,962.2,26.35,4251.96,New,credit card
+ORD-11555,2024-02-01,CUST-1267,Customer_1531,Clothing,Jeans,East ,16,1178.75,20.6,14974.84,Returning,Debit Card
+ORD-11556,2025-05-22,CUST-1887,Customer_1846,furniture ,Chair,north,17,274.05,20.45,3706.12,,Bank Transfer
+ORD-11557,2023-03-01,CUST-1346,Customer_1234,Clothing,T-Shirt,West,19,821.45,19.1,12626.51,Returning,credit card
+ORD-11558,2025-07-17,CUST-1489,Customer_1716,Electronics,Monitor,West,8,1351.47,15.55,9130.53,New,credit card
+ORD-11559,2025-01-17,CUST-1782,Customer_1002,Clothing,Jeans,north,6,278.87,18.88,1357.32,Returning,Debit Card
+ORD-11560,2023-06-26,CUST-1402,Customer_1695,Office Supplies,Paper,East ,18,1483.42,28.11,19195.75,Returning,Bank Transfer
+ORD-11561,2023-11-04,CUST-1750,Customer_1074,furniture ,Desk, South,11,856.12,,6679.71,New,paypal
+ORD-11562,2024-04-26,CUST-1440,Customer_1638,Office Supplies,Paper, South,5,1339.34,1.13,6621.03,Returning,credit card
+ORD-11563,2024-04-15,CUST-1678,Customer_1861,Clothing,Jacket,East ,5,454.22,18.17,1858.44,New,credit card
+ORD-11564,2024-08-03,CUST-1355,Customer_1462,Clothing,T-Shirt,West,3,541.84,5.37,1538.23,Returning,Bank Transfer
+ORD-11565,2025-03-10,CUST-1489,Customer_1200,furniture ,Desk,West,9,576.87,2.34,5070.34,New,Bank Transfer
+ORD-11566,2025-10-10,CUST-1625,Customer_1544,Clothing,Sweater, South,20,866.14,13.09,15055.25,Returning,Debit Card
+ORD-11567,2023-09-23,CUST-1327,Customer_1528,furniture ,Table,north,18,484.2,15.73,7344.64,Returning,Debit Card
+ORD-11568,2024-05-01,CUST-1377,Customer_1053,Office Supplies,Paper,East ,13,577.6,18.59,6112.91,Returning,credit card
+ORD-11569,2023-03-04,CUST-1689,Customer_1127,furniture ,Sofa, South,11,1280.2,8.05,12948.58,New,Bank Transfer
+ORD-11570,2025-08-01,CUST-1607,Customer_1403,furniture ,Chair,East ,20,448.3,19.15,7249.01,,paypal
+ORD-11571,2025-03-12,CUST-1850,Customer_1887,furniture ,Chair,north,11,613.3,7.82,6218.74,Returning,Debit Card
+ORD-11572,2025-12-27,CUST-1779,Customer_1345,Clothing,Jeans,East ,13,259.84,17.26,2794.89,Returning,Debit Card
+ORD-11573,2024-03-31,CUST-1351,Customer_1542,Office Supplies,Paper, South,17,168.25,21.32,2250.44,Returning,paypal
+ORD-11574,2023-02-22,CUST-1974,Customer_1661,Clothing,Jacket,West,18,493.32,18.3,7254.76,Returning,paypal
+ORD-11575,2024-06-19,CUST-1229,Customer_1007,furniture ,Sofa,north,17,1238.25,2.24,20578.72,New,
+ORD-11576,2025-09-18,CUST-1168,Customer_1048,furniture ,Sofa,,9,1192.24,2.58,10453.32,,Debit Card
+ORD-11577,2025-03-18,CUST-1314,Customer_1090,Office Supplies,Stapler,West,0,496.88,9.83,1792.15,New,Debit Card
+ORD-11578,2023-12-22,CUST-1374,Customer_1634,furniture ,Table,West,17,155.09,23.96,2004.82,Returning,paypal
+ORD-11579,2023-04-04,CUST-1016,Customer_1982,Office Supplies,Pens,north,10,1426.08,23.77,10871.01,New,paypal
+ORD-11580,2023-12-30,CUST-1467,Customer_1392,Electronics,Monitor,north,20,1101.43,3.95,21158.47,Returning,credit card
+ORD-11581,2024-07-10,CUST-1369,Customer_1132,furniture ,Sofa,West,6,1336.38,28.06,5768.35,Returning,Bank Transfer
+ORD-11582,2023-04-30,CUST-1978,Customer_1332,Clothing,Sweater,West,9,454.99,5.03,3888.94,Returning,
+ORD-11583,2025-11-10,CUST-1345,Customer_1758,Office Supplies,Stapler,West,12,1196.94,9.52,12995.9,Returning,Debit Card
+ORD-11584,2025-10-25,CUST-1131,Customer_1311,Electronics,Laptop,West,11,47.84,27.98,379.0,New,credit card
+ORD-11585,2023-03-29,CUST-1159,Customer_1820,Office Supplies,Stapler, South,19,974.54,6.96%,17227.53,New,Debit Card
+ORD-11586,2023-08-26,CUST-1818,Customer_1333,Office Supplies,Paper, South,1,492.73,14.42,421.68,New,Bank Transfer
+ORD-11587,2024-01-09,CUST-1698,Customer_1102,Office Supplies,Stapler,East ,17,791.94,11.49,11916.08,Returning,Debit Card
+ORD-11588,2025-10-20,CUST-1986,Customer_1870,furniture ,Table,West,15,1081.85,8.78,14802.95,Returning,Debit Card
+ORD-11589,2023-01-14,CUST-1132,Customer_1375,furniture ,Sofa,East ,7,$1425.06,2.09,9766.93,New,Debit Card
+ORD-11590,2023-08-05,CUST-1754,Customer_1136,furniture ,Desk, South,7,913.8,26.36,4710.46,New,paypal
+ORD-11591,2023-07-09,CUST-1060,Customer_1386,Electronics,Laptop, South,14 units,400.96,4.8,5343.99,Returning,paypal
+ORD-11592,2023-02-19,CUST-1545,Customer_1169,Clothing,Sweater,north,15,273.64,5.42,3882.13,Returning,Bank Transfer
+ORD-11593,2025-08-08,CUST-1328,Customer_1266,Office Supplies,Stapler,West,5,574.58,25.88,2129.39,New,paypal
+ORD-11594,2023-10-19,CUST-1633,Customer_1092,Clothing,Sweater, South,4,594.82,16.48,1987.17,New,Bank Transfer
+ORD-11595,2023-09-05,CUST-1660,Customer_1480,furniture ,Desk,West,7,305.5,23.62,1633.39,New,Debit Card
+ORD-11596,2023-03-01,CUST-1333,Customer_1186,furniture ,Chair, South,14,1323.52,28.66,13218.79,Returning,paypal
+ORD-11597,2023-06-04,CUST-1655,Customer_1310,furniture ,Chair, South,6,494.4,10.91,2642.77,New,Debit Card
+ORD-11598,2024-10-17,CUST-1569,Customer_1962,Office Supplies,Stapler,West,4,738.76,19.34,2383.54,Returning,Debit Card
+ORD-11599,2023-11-27,CUST-1827,Customer_1402,Office Supplies,Pens,north,19,505.61,25.96,7112.72,Returning,credit card
+ORD-10075,2023-12-25,CUST-1481,Customer_1531,Clothing,Jacket, South,19,659.47,24.43,9468.87,New,Bank Transfer
+ORD-11284,2024-02-10,CUST-1154,Customer_1421,Office Supplies,Binders, South,5,1146.3,14.6,4894.7,New,credit card
+ORD-10408,2023-11-13,CUST-1436,Customer_1667,Office Supplies,Stapler,West,19,554.81,8.27,9669.62,Returning,Debit Card
+ORD-11282,2023-08-11,CUST-1555,Customer_1667,Clothing,Jacket,West,2,307.12,10.13,552.02,New,Bank Transfer
+ORD-11447,2024-12-30,CUST-1807,Customer_1094,Office Supplies,Pens,West,7,822.5,7.51,5325.11,New,credit card
+ORD-11144,2024-12-08,CUST-1085,Customer_1212,Office Supplies,Stapler,East ,11,682.73,14.02,6457.12,New,Debit Card
+ORD-11381,2024-06-01,CUST-1127,Customer_1989,Clothing,Sweater,north,3,291.5,28.02%,629.47,Returning,Bank Transfer
+ORD-10181,2024-06-25,CUST-1624,Customer_1495,furniture ,Chair,East ,18,454.76,28.24,5874.04,Returning,paypal
+ORD-11183,2023-11-07,CUST-1894,Customer_1154,Office Supplies,Pens,north,15,375.39,17.18,4663.47,Returning,
+ORD-11103,2023-07-12,CUST-1932,Customer_1377,Office Supplies,Paper,East ,2,974.35,,1573.58,Returning,credit card
+ORD-11156,2025-01-14,CUST-1409,Customer_1733,Clothing,Sweater,north,4,$227.52,7.87,838.46,New,Debit Card
+ORD-10248,2025-09-29,CUST-1295,Customer_1143,furniture ,Sofa,West,20,89.88,10.77,1604.0,New,Bank Transfer
+ORD-11315,2025-08-27,CUST-1064,Customer_1018,Clothing,Jacket,West,8,322.09,9.79,2324.46,New,paypal
+ORD-11407,2024-02-24,CUST-1474,Customer_1133,Clothing,T-Shirt, South,5,1346.59,,4869.27,Returning,paypal
+ORD-10292,2025-06-06,CUST-1841,Customer_1741,Clothing,Sweater,north,13,1027.99,5.18,12671.62,New,Debit Card
+ORD-10060,2024-11-19,CUST-1029,Customer_1506,Office Supplies,Pens,West,7,538.69,7.75,3478.59,Returning,paypal
+ORD-10870,2023-08-13,CUST-1980,Customer_1110,Electronics,Smartphone, South,12,755.0,23.02,6974.39,New,credit card
+ORD-11487,Not a date,CUST-1425,Customer_1111,Clothing,Jeans, South,9,1073.41,,7592.34,,Bank Transfer
+ORD-11519,2024-03-13,CUST-1401,Customer_1376,Office Supplies,Pens,north,3,473.73,2.13,1390.92,New,
+ORD-10478,2024-05-12,CUST-1971,Customer_1635,furniture ,Sofa,north,11,1043.75,3.34,11097.78,Returning,Bank Transfer
+ORD-10669,2023-11-06,CUST-1569,Customer_1873,Clothing,T-Shirt, South,5,91.31,5.49,431.49,Returning,paypal
+ORD-10575,2023-08-02,CUST-1758,Customer_1053,furniture ,Chair,north,16,777.21,2.13,12170.49,New,Bank Transfer
+ORD-10194,2024-08-27,CUST-1376,Customer_1629,furniture ,Chair, South,16,238.25,,2956.97,Returning,Bank Transfer
+ORD-11081,2025-11-15,CUST-1761,Customer_1023,Office Supplies,Stapler,West,7,158.52,29.08,786.96,Returning,Bank Transfer
+ORD-10790,2024-09-23,CUST-1454,Customer_1053,Electronics,Laptop,West,7,1393.94,11.24,8660.83,New,Debit Card
+ORD-11325,2024-10-07,CUST-1851,Customer_1737,Clothing,T-Shirt,West,11,599.35,9.8,5946.75,New,paypal
+ORD-10301,2023-05-29,CUST-1382,Customer_1721,Clothing,T-Shirt,East ,10,490.68,,3470.09,Returning,Bank Transfer
+ORD-11416,2025-08-18,CUST-1978,Customer_1979,Office Supplies,Stapler,,17,241.84,20.46,3270.11,Returning,Debit Card
+ORD-10528,2023-05-26,CUST-1811,Customer_1309,Clothing,Sweater,West,8,935.1,16.44,6250.96,Returning,Bank Transfer
+ORD-11082,2024-08-19,CUST-1439,Customer_1095,furniture ,Table,East ,16,433.79,,5476.86,New,Bank Transfer
+ORD-10351,2023-12-16,CUST-1336,Customer_1366,Clothing,Jacket,north,12,1224.3,5.49,13885.03,Returning,Bank Transfer
+ORD-10970,2023-12-15,CUST-1090,Customer_1195,Office Supplies,Paper,north,9,1326.15,1.29,11781.38,New,paypal
+ORD-10321,2025-08-31,CUST-1942,Customer_1275,Office Supplies,Paper,East ,10,473.31,,3536.1,New,Debit Card
+ORD-11578,2023-12-22,CUST-1374,Customer_1634,furniture ,Table,West,17,155.09,23.96,2004.82,Returning,paypal
+ORD-11022,2024-06-22,CUST-1668,Customer_1030,Electronics,Tablet,West,9,308.76,26.64,2038.56,New,Debit Card
+ORD-11029,2023-03-31,CUST-1321,Customer_1358,furniture ,Sofa, South,20,602.75,19.73,9676.55,New,credit card
+ORD-11098,2023-06-09,CUST-1917,Customer_1993,Electronics,Smartphone,West,14,1000.61,9.81,12634.3,New,Debit Card
+ORD-10008,2025-10-19,CUST-1405,Customer_1905,Clothing,Jeans,East ,5,377.47,16.84,1569.52,Returning,Bank Transfer
+ORD-11433,2024/15/30,CUST-1832,Customer_1509,Clothing,Sweater,East ,15,208.03,9.81,2814.33,Returning,paypal
+ORD-10158,2024-06-17,CUST-1720,Customer_1456,furniture ,Sofa,West,7,192.73,25.58,1004.01,Returning,Debit Card
+ORD-11249,2025-10-20,CUST-1092,Customer_1188,Office Supplies,Binders, South,8,533.29,19.42,3437.8,New,paypal
+ORD-11497,2024-12-24,CUST-1320,Customer_1388,Electronics,Tablet,East ,9,247.32,16.37,1861.5,New,Bank Transfer
+ORD-11241,2023-08-03,CUST-1826,Customer_1846,furniture ,Sofa, South,15,411.01,25.1,4617.7,Returning,Bank Transfer
+ORD-11439,2024-10-07,CUST-1854,Customer_1605,furniture ,Table,East ,10,1338.35,25.56,9962.68,New,paypal
+ORD-11560,2023-06-26,CUST-1402,Customer_1695,Office Supplies,Paper,East ,18,1483.42,28.11,19195.75,Returning,Bank Transfer
+ORD-11455,2023-06-03,CUST-1510,Customer_1315,Office Supplies,Binders,north,1,1472.07,9.83,1327.37,New,Debit Card
+ORD-11367,2025-04-26,CUST-1118,Customer_1573,Electronics,Smartphone, South,5,457.51,22.4,1775.14,Returning,credit card
+ORD-11340,2023-06-05,CUST-1286,Customer_1427,Electronics,Tablet,north,4,460.05,7.88,1695.19,New,credit card
+ORD-99999,2023-05-11,CUST-1487,Customer_1459,Office Supplies,Paper,West,17,340.11,18.45,4715.11,Returning,Bank Transfer
+ORD-11308,2025-08-03,CUST-1332,Customer_1945,Clothing,Sweater,West,15,237.5,22.14,2773.76,Returning,Bank Transfer
